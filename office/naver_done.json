@@ -42,5 +42,9 @@
   "year-end-tax-disabled-deduction-2026": {
     "at": "2026-11-26T09:56:46+09:00",
     "machine": "HK-QC-1-PC"
+  },
+  "year-end-tax-deduction-items-2026": {
+    "at": "2026-11-30T09:45:43+09:00",
+    "machine": "HK-QC-1-PC"
   }
 }
