@@ -18,7 +18,74 @@ ROOT = Path(__file__).resolve().parent.parent
 HIST = ROOT / 'office' / 'style_history.json'
 OUT = ROOT / 'office' / 'work'
 
+# 글 전체 모양을 바꾸는 '레이아웃 유형'. 각 유형은 꼭 들어가야 하는 부품(HTML)과 표시(marker)가 있다 → style_check가 검사.
+LAYOUTS = {
+    '매거진형': {
+        'how': '맨 위에 핵심 숫자 카드 3칸 → 큰 인용문 1개 → 소제목마다 얇은 줄로 구분 → 긴 설명·FAQ는 접기(<details>).',
+        'marker': 'ly-magazine',
+        'parts': ['<div class="ly-magazine" style="display:flex;flex-wrap:wrap;gap:10px;margin:18px 0;">'
+                  '<div style="flex:1 1 150px;border:1px solid {c1};border-radius:12px;padding:12px 14px;"><div style="font-size:13px;color:#666;">항목</div>'
+                  '<div style="font-size:26px;font-weight:700;color:{h2};">숫자</div></div> …(3칸)</div>',
+                  '<blockquote style="border:0;margin:22px 0;padding:0 8px;font-size:21px;font-weight:700;color:{h2};text-align:center;">“핵심 한 문장”</blockquote>',
+                  '<details style="margin:10px 0;"><summary style="font-weight:700;cursor:pointer;">질문 또는 더 보기</summary><p>내용</p></details>'],
+        'faq': '<details> 접기 안에 넣는다',
+    },
+    '대화형': {
+        'how': '본문 대부분을 묻고 답하는 말풍선으로. 질문 말풍선(왼쪽·회색)과 답 말풍선(오른쪽·주색). 소제목은 질문형. 별도 FAQ 섹션 없이 대화 속에 녹인다.',
+        'marker': 'ly-chat',
+        'parts': ['<div class="ly-chat" style="margin:14px 0;"><p style="background:#f1f3f5;border-radius:16px 16px 16px 4px;padding:10px 14px;max-width:80%;margin:6px 0;">🙋 질문</p>'
+                  '<p style="background:{bg};border:1px solid {c1};border-radius:16px 16px 4px 16px;padding:10px 14px;max-width:85%;margin:6px 0 6px auto;">답</p></div>'],
+        'faq': '대화 안에 녹인다(별도 FAQ 소제목 없음)',
+    },
+    '가이드북형': {
+        'how': 'STEP 카드로 진행. 카드 위에 "STEP 1/4" 진행 표시, 카드 안에 체크 항목. 마지막에 전체 체크리스트.',
+        'marker': 'ly-guide',
+        'parts': ['<div class="ly-guide" style="border:2px solid {c1};border-radius:14px;margin:18px 0;overflow:hidden;">'
+                  '<div style="background:{c1};color:#fff;font-weight:700;padding:8px 14px;">STEP 1/4 · 제목</div>'
+                  '<div style="padding:12px 16px;"><p>설명</p><p>☑ 확인할 것</p></div></div>'],
+        'faq': '맨 끝에 짧게(3개)',
+    },
+    '리포트형': {
+        'how': '처음에 비교표 → 2단 카드(좋은 점 / 주의할 점) → "결론" 상자 → 기준일 배지. 담백한 보고서 말투.',
+        'marker': 'ly-report',
+        'parts': ['<p class="ly-report" style="display:inline-block;background:{bg};color:{h2};font-size:13px;font-weight:700;padding:3px 10px;border-radius:999px;">기준일 2026-00-00 · 출처 기관</p>',
+                  '<div style="display:flex;flex-wrap:wrap;gap:12px;margin:16px 0;"><div style="flex:1 1 220px;border-top:4px solid #2b8a3e;padding:10px 12px;background:#f4faf5;"><b>좋은 점</b>…</div>'
+                  '<div style="flex:1 1 220px;border-top:4px solid #e8590c;padding:10px 12px;background:#fff6ef;"><b>주의할 점</b>…</div></div>',
+                  '<div style="border:2px solid {h2};padding:12px 16px;margin:18px 0;"><b>결론</b> …</div>'],
+        'faq': '결론 상자 다음에',
+    },
+    '스토리형': {
+        'how': '가상 인물 1명(가상이라고 밝힘)의 상황 카드 → 시간 순서 타임라인 → 영수증 모양 계산표 → 배운 점 상자.',
+        'marker': 'ly-story',
+        'parts': ['<div class="ly-story" style="display:flex;gap:12px;align-items:center;background:{bg};border-radius:12px;padding:12px 14px;margin:16px 0;">'
+                  '<div style="font-size:34px;">🧑‍💼</div><div><b>가상 인물 A씨(35세, 직장인)</b><br>상황 한 줄</div></div>',
+                  '<div style="border-left:3px solid {c1};padding-left:14px;margin:16px 0;"><p><b>1월</b> …</p><p><b>3월</b> …</p></div>',
+                  '<div style="border:1px dashed #999;font-family:monospace;padding:12px 16px;max-width:420px;margin:16px auto;">항목 ……… 금액<br>합계 ……… 금액</div>'],
+        'faq': '맨 끝에(4개)',
+    },
+    '카드뉴스형': {
+        'how': '앞부분을 번호 카드 6~8장으로 요약(카드마다 큰 번호 + 2~3줄). 그 뒤에 자세한 설명 소제목들.',
+        'marker': 'ly-cards',
+        'parts': ['<div class="ly-cards" style="display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:10px;margin:18px 0;">'
+                  '<div style="border:1px solid {c1};border-radius:10px;padding:12px;"><div style="font-size:28px;font-weight:800;color:{c1};">01</div><p style="margin:4px 0;">2~3줄</p></div> …</div>'],
+        'faq': '끝에',
+    },
+    '한눈요약형': {
+        'how': '맨 위에 "한눈에 보기" 표 하나로 조건·금액·기한을 모두 → 아래는 소제목마다 짧게, 긴 설명은 <details> 접기.',
+        'marker': 'ly-oneview',
+        'parts': ['<table class="ly-oneview" style="width:100%;border-collapse:collapse;margin:16px 0;"><caption style="text-align:left;font-weight:700;color:{h2};padding:6px 0;">한눈에 보기</caption>'
+                  '<tr><th style="background:{bg};border:1px solid #ddd;padding:8px;">항목</th><td style="border:1px solid #ddd;padding:8px;">내용</td></tr></table>',
+                  '<details style="margin:10px 0;"><summary style="font-weight:700;cursor:pointer;">자세히 보기</summary><p>내용</p></details>'],
+        'faq': '끝에(<details> 접기)',
+    },
+}
+
 DICE = {
+    'layout': [(k, v['how']) for k, v in LAYOUTS.items()],
+    'skin': [('clean', '흰 바탕·가로 막대'), ('card', '파스텔 카드·큰 숫자 타일'), ('editorial', '종이·명조·롤리팝 차트'),
+             ('blueprint', '어두운 모눈·빗금 막대')],   # pop(예전 모양)은 '늘 같은 그림' 원인이라 뺀다
+    'toc': [('목차 있음', 'toc'), ('목차 없음', '')],
+    'related': [('카드형', '관련 글 2~3개를 테두리 카드로'), ('목록형', '관련 글을 짧은 목록으로'), ('문장형', '본문 끝 문단 속에 자연스러운 링크로')],
     'intro': [
         ('질문형', '독자가 지금 궁금해할 질문 2개로 시작하고, 3줄 안에 답(핵심 숫자)을 준다.'),
         ('사례형', '"월급 300만원 직장인 A씨는…"처럼 구체적인 한 사람의 상황으로 시작한다(가상 인물은 가상이라고 밝힌다).'),
@@ -111,13 +178,16 @@ def brief(slug, pick):
     box = pick['box'][1].format(**pal)
     font = pick['font'][1]
     fstyle = f'font-family:{font};' if font else ''
+    lay = LAYOUTS[pick['layout'][0]]
+    parts = '\n'.join(f'- `{p.format(**pal)}`' for p in lay['parts'])
     return f"""# {slug} 이번 글 설계서 (스타일 주사위)
 
-작가·디자이너는 이 설계서를 그대로 따른다. 규칙(질문형 소제목 2개 이상, 소제목 바로 아래 결론 문장, 정의 문장, 3,500자 이상,
+작가·디자이너는 이 설계서를 그대로 따른다. **레이아웃 유형이 글 전체 모양을 정한다** — 예전 글의 뼈대(질문 소제목 줄줄이 → 상자 → FAQ)를 쓰지 않는다. 규칙(질문형 소제목 2개 이상, 소제목 바로 아래 결론 문장, 정의 문장, 3,500자 이상,
 '함께 보면 좋은 글', 강조는 span)은 항상 지킨다. 예전 글과 같은 순서·같은 상자·같은 마무리를 그대로 베끼지 않는다.
 
 | 항목 | 이번 선택 | 쓰는 법 |
 |---|---|---|
+| **레이아웃** | **{pick['layout'][0]}** | {pick['layout'][1]} |
 | 도입 | {pick['intro'][0]} | {pick['intro'][1]} |
 | 흐름 | {pick['flow'][0]} | {pick['flow'][1]} |
 | 소제목 | {pick['heading'][0]} | {pick['heading'][1]} |
@@ -127,7 +197,22 @@ def brief(slug, pick):
 | Q&A | {pick['qa']}개 | |
 | 색 | {pick['palette'][0]} | 주색 {pal['c1']}, 배경 {pal['bg']}, 소제목 글자색 {pal['h2']}, 강조 형광 {pal['mark']} |
 | 글꼴 | {pick['font'][0]} | 소제목·상자 제목에만 적용 |
-| 그림 | {pick['figures'][0]} | pop_style: {', '.join(pick['figures'][1])} 순서(그림 수 = 이 개수) |
+| 그림 | {pick['figures'][0]} | 그림 수 = {len(pick['figures'][1])}장, 순서 {', '.join(pick['figures'][1])} |
+| **그림 스킨** | **{pick['skin'][0]}** | {pick['skin'][1]} — 썸네일·본문 그림 모두 이 스킨 |
+| 목차 | {pick['toc'][0]} | |
+| 관련 글 | {pick['related'][0]} | {pick['related'][1]} |
+| FAQ 위치 | {LAYOUTS[pick['layout'][0]]['faq']} | |
+
+## 레이아웃 부품(꼭 쓴다 — 바깥 상자에 class="{LAYOUTS[pick['layout'][0]]['marker']}"를 그대로 둔다)
+{parts}
+
+## 그림·썸네일 만드는 법(디자이너)
+```python
+from blog_automation import fig_skins as fs
+sk = fs.skin('{pick['skin'][0]}', accent='{pal['c1']}', theme='<테마>')
+sk.thumbnail('<slug>', ['첫 줄', '둘째 줄'], '<life|chart>', '메모')   # assets/thumbnails/<slug>.png
+sk.bars('<slug>-1', '제목', '부제', [(이름, 값, 작은글), ...], '자료: …', unit='원')     # compare / steps 도 같은 방식
+```
 
 ## 그대로 붙여 쓰는 코드
 - 소제목: `<h2 style="color:{pal['h2']};{fstyle}">…</h2>`

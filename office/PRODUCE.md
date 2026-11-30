@@ -46,18 +46,25 @@ python -m blog_automation.office --set writer blocked "출처 2곳 확인 실패
 
 ## ② 작가 ∥ 디자이너 (동시, 목표 10분)
 **Task 두 개를 한 메시지에서** 띄운다. 각 설명에 slug, 제목, 리서치 노트·스타일 설계서·GUIDE.md 경로를 넣는다.
-- **작가**: 스타일 설계서의 도입·흐름·소제목·말투·상자·색·글꼴·마무리·Q&A 수를 **그대로** 따른다(예전 글 구조 베끼기 금지).
+- **작가**: 스타일 설계서의 **레이아웃 유형**(매거진형·대화형·가이드북형·리포트형·스토리형·카드뉴스형·한눈요약형)이 글 전체 모양을 정한다.
+  설계서의 **레이아웃 부품 HTML을 그대로 넣고**(class="ly-…" 유지), 도입·흐름·소제목·말투·상자·색·글꼴·마무리·Q&A 수·FAQ 위치·목차·관련 글 모양을 따른다.
+  예전 글의 뼈대(번호 붙은 질문 소제목 줄줄이 → 점선 상자 → '자주 묻는 질문' → 마무리)를 쓰지 않는다. 예전 글을 열어 구조를 따라 하지 않는다.
   참고 원고는 front matter 형식 확인용으로 stock_drafts/발행완료/annual-leave-pay-calculation-2026.md 앞 40줄만.
   그림 자리: `<figure><img src="https://raw.githubusercontent.com/leoleo0813/blog-automation/main/assets/figures/<slug>-N.png" alt="..."><figcaption>...</figcaption></figure>`(N=그림 수).
-  끝내기 전에 `python -m blog_automation.lint_draft stock_drafts/<slug>.md`를 **직접 돌려 OK·WARN 0**으로 만든다. 그다음 `--set writer done "N자, lint OK"`.
-- **디자이너**: 스타일 설계서의 '그림' 종류·순서대로 pop_style 그림(assets/figures/<slug>-N.png, svg 지움), 테마는 navy→forest→plum→charcoal 다음 색.
-  threads_carousel.make_carousel 6장, `python -m blog_automation.ensure_thumbnail` 썸네일.
+  끝내기 전에 두 검사를 **직접 돌려 둘 다 OK**로 만든다:
+  `python -m blog_automation.lint_draft stock_drafts/<slug>.md` (OK·WARN 0) 그리고
+  `python -m blog_automation.style_check stock_drafts/<slug>.md` (레이아웃 부품 있음 + 직전 3편과 뼈대 겹침 70% 미만).
+  그다음 `--set writer done "N자, lint·스타일 OK"`.
+- **디자이너**: 설계서의 **그림 스킨**(clean·card·editorial·blueprint)으로 썸네일과 본문 그림을 모두 만든다 — `blog_automation.fig_skins`
+  (설계서의 '그림·썸네일 만드는 법' 코드 그대로, accent는 설계서 주색). 그림 종류·순서·장 수는 설계서 '그림' 칸대로(assets/figures/<slug>-N.png, svg 지움).
+  썸네일은 sk.thumbnail로 assets/thumbnails/<slug>.png를 만든다(pop_style·ensure_thumbnail로 만들지 않는다). front matter에 skin: <스킨>, theme: 다음 색(navy→forest→plum→charcoal).
+  threads_carousel.make_carousel 6장(쓰레드용).
   생활정보면 네이버 묶음(naver_pack.naver_html 원고 — 티스토리와 다른 순서·문장, 공식 링크 2~3개; naver_style 카드 6장·그림 3장; make_video)을 naver_packs/<slug>/에, 원고는 naver_drafts/에도.
   그림마다 Read로 열어 겹침·잘림 수정. 장마다 `--log designer`. 끝나면 `--set designer done`.
 - 두 Task가 끝나면 `--set reviewer working "검수·배포"`.
 
 ## ③ 검수·배포 (reviewer, 목표 3분)
-- lint 한 번 더(OK 확인), 본문 숫자 3개를 리서치 노트와 대조, 금지 표현 확인.
+- lint·style_check 한 번 더(둘 다 OK), 본문 숫자 3개를 리서치 노트와 대조, 금지 표현 확인. 썸네일이 설계서 스킨인지 Read로 한 번 본다.
 - 시리즈 JSON에 다음 id(status drafted, gate_pass true, made_at 오늘, track, keyword, monthly_search_volume, draft_path, style: 설계서 요약 한 줄).
 - threads/<slug>.txt([본문] + [첫 댓글] https://sensitiveboss3.tistory.com/entry/<slug>), office/result.json(`{"slug","title","threads","naver","at"}`), office/style_history.json.
 - 한 번에 커밋·푸시(거절되면 `git pull --rebase` 후 다시). 커밋 끝 "Co-Authored-By: Claude <noreply@anthropic.com>", 모델 이름 금지. office/work/는 커밋 안 함.
