@@ -4285,6 +4285,22 @@
       "draft_path": "stock_drafts/child-tax-credit-2026.md",
       "style": "숫자형 도입·비교 중심·번호+질문 소제목·옆자리 선배 말투·표 위주·다음 단계 마무리·Q&A3·바다 색(본고딕)·막대+단계",
       "made_at": "2026-11-26"
+    },
+    {
+      "id": 223,
+      "order": 223,
+      "title": "상한가 계산 방법, 호가단위 절사까지",
+      "slug": "upper-price-limit-calculation",
+      "keyword": "상한가",
+      "type": "주식",
+      "track": "chart",
+      "monthly_search_volume": "2540 (PC 740 / 모바일 1800)",
+      "gate1_pass": true,
+      "gate_pass": true,
+      "status": "drafted",
+      "draft_path": "stock_drafts/upper-price-limit-calculation.md",
+      "style": "질문형 도입·단계 따라가기·번호+질문 소제목·담백한 설명체·표 위주·요약표 마무리·Q&A6·숲 색(본명조)·비교+단계+막대",
+      "made_at": "2026-11-30"
     }
   ],
   "backlog": {
