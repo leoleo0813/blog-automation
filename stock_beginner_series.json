@@ -4381,6 +4381,22 @@
       "draft_path": "stock_drafts/marriage-tax-credit-2026.md",
       "style": "스토리형·사례형 도입·질문 사다리·질문 위주 소제목·옆자리 선배체·목록 위주(표1)·체크리스트 마무리·Q&A4·숲색·clean 스킨",
       "made_at": "2026-11-30"
+    },
+    {
+      "id": 229,
+      "order": 229,
+      "title": "내일배움카드 2026 신청 방법과 한도 300만원",
+      "slug": "national-tomorrow-learning-card-2026",
+      "keyword": "국민내일배움카드",
+      "type": "주식",
+      "track": "life",
+      "monthly_search_volume": "38100 (PC 11500 / 모바일 26600)",
+      "gate1_pass": true,
+      "gate_pass": true,
+      "status": "drafted",
+      "draft_path": "stock_drafts/national-tomorrow-learning-card-2026.md",
+      "style": "대화형·대화 도입·단계 따라가기·질문 위주 소제목·다정한 해요체·문단 위주(표1)·다음 단계 마무리·Q&A3(대화 속)·노을색·editorial 스킨",
+      "made_at": "2026-11-30"
     }
   ],
   "backlog": {
