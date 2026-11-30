@@ -127,5 +127,10 @@
     "mode": "schedule",
     "at": "2026-11-30T10:25",
     "machine": "HK-QC-1-PC"
+  },
+  "lower-price-limit-consecutive": {
+    "mode": "schedule",
+    "at": "2026-11-30T10:40",
+    "machine": "HK-QC-1-PC"
   }
 }
