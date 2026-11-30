@@ -4349,6 +4349,22 @@
       "draft_path": "stock_drafts/earned-income-deduction-calculation-2026.md",
       "style": "카드뉴스형·실수형 도입·결론 먼저·키워드+질문 소제목·다정한 해요체·문단 위주(표1)·한 줄 정리 마무리·Q&A5·바다 색·card 스킨",
       "made_at": "2026-11-30"
+    },
+    {
+      "id": 227,
+      "order": 227,
+      "title": "하한가 연속 시 하락률, 회복 상승률 계산",
+      "slug": "lower-price-limit-consecutive",
+      "keyword": "하한가",
+      "type": "주식",
+      "track": "chart",
+      "monthly_search_volume": "780 (PC 180 / 모바일 600)",
+      "gate1_pass": true,
+      "gate_pass": true,
+      "status": "drafted",
+      "draft_path": "stock_drafts/lower-price-limit-consecutive.md",
+      "style": "리포트형·질문형 도입·사례 3개·번호+질문 소제목·담백한 설명체·표 위주·요약표 마무리·Q&A6·보라 색·blueprint 스킨",
+      "made_at": "2026-11-30"
     }
   ],
   "backlog": {
