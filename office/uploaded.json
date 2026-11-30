@@ -122,5 +122,10 @@
     "mode": "schedule",
     "at": "2026-11-30T09:53",
     "machine": "HK-QC-1-PC"
+  },
+  "earned-income-deduction-calculation-2026": {
+    "mode": "schedule",
+    "at": "2026-11-30T10:25",
+    "machine": "HK-QC-1-PC"
   }
 }
