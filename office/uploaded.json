@@ -74,9 +74,10 @@
     "machine": "HK-QC-1-PC"
   },
   "year-end-tax-education-expense-2026": {
-    "mode": "schedule",
+    "mode": "public",
     "at": "2026-11-26T09:11",
-    "machine": "HK-QC-1-PC"
+    "machine": "HK-QC-1-PC",
+    "public_at": "2026-11-30 09:59"
   },
   "year-end-tax-disabled-deduction-2026": {
     "mode": "schedule",
