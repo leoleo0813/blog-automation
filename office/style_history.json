@@ -178,5 +178,20 @@
   "qa": 4,
   "figures": "비교+막대",
   "tone": "담백한 설명체"
+ },
+ {
+  "slug": "sme-youth-income-tax-reduction-2026",
+  "at": "2026-11-30T09:48",
+  "intro": "숫자형",
+  "flow": "비교 중심",
+  "heading": "번호+질문",
+  "box": "점선 메모",
+  "palette": "노을",
+  "font": "나눔명조",
+  "list_style": "목록 위주",
+  "ending": "다음 단계",
+  "qa": 3,
+  "figures": "막대+비교+단계",
+  "tone": "옆자리 선배"
  }
 ]
