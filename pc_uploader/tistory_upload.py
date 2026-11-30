@@ -524,6 +524,8 @@ def choose_open(page, want):
             x = pos['x'] if i % 2 == 0 else pos['left'] - 14   # 글자 가운데 → 왼쪽 동그라미
             page.mouse.click(x, pos['y'])
             log(f'{want} 클릭(마우스 {int(x)},{int(pos["y"])})')
+            time.sleep(0.3)
+            shot(page, f'open-click-{i}')
         else:
             click_first(page, [f'label:visible:text-is("{want}")', f'text="{want}"'], f'{want} 선택')
         time.sleep(0.7)
@@ -533,6 +535,33 @@ def choose_open(page, want):
         return True
     log(f'공개 범위 {want} 선택 실패 — 버튼 {bt!r} (logs/open-info.html 기록)')
     return False
+
+
+def diag_push(slug):
+    """예약 실패 진단 자료를 저장소 office/diag/<slug>/에 올린다(발행 창 사진·구조, 업로드 기록 마지막 80줄).
+    글 관리 목록 사진은 올리지 않는다(관리 화면). 비밀번호·쿠키는 들어 있지 않다."""
+    import shutil
+    import subprocess
+    d = REPO / 'office' / 'diag' / slug
+    d.mkdir(parents=True, exist_ok=True)
+    for name in ('open-info.html', 'schedule-info.json'):
+        if (LOGS / name).exists():
+            shutil.copy(LOGS / name, d / name)
+    for name in ('open-click-0', 'open-click-1', 'schedule', 'publish-layer', '4-saved'):   # 사진은 '시각-이름.png'로 저장되므로 가장 최근 것
+        hits = sorted(LOGS.glob(f'*-{name}.png'))
+        if hits:
+            shutil.copy(hits[-1], d / f'{name}.png')
+    try:
+        lines = (LOGS / 'upload.log').read_text(encoding='utf-8').splitlines()[-80:]
+        (d / 'upload-tail.log').write_text('\n'.join(lines) + '\n', encoding='utf-8')
+    except Exception:
+        pass
+    g = lambda *a: subprocess.run(['git', '-C', str(REPO), *a], capture_output=True, text=True)
+    g('pull', '--rebase', '--autostash', '-q')
+    g('add', str(d))
+    g('commit', '-q', '-m', f'예약 실패 진단 자료: {slug}')
+    r = g('push', '-q')
+    log('진단 자료 올림: office/diag/' + slug + ('' if r.returncode == 0 else ' (올리기 실패 — 나중에 git push)'))
 
 
 def verify_in_manage(page, title, slug):
@@ -795,6 +824,7 @@ def run(mode, slug=None, keep_open=False, at_txt=None):
         elif mode == 'schedule':
             log(f'⚠ 예약이 되지 않았어요(실제 상태: {real or "비공개 저장"}). 티스토리에서 직접 예약해 주세요.')
             schedule_failed = True
+            diag_push(s)
         if mode in ('private', 'schedule'):   # 시험(임시저장)은 기록하지 않는다 → 나중에 자동 실행 때 다시 올라간다
             st['done'][s] = {'mode': mode, 'at': datetime.datetime.now().isoformat(timespec='minutes')}
             save_state(st)
