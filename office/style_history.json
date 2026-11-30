@@ -193,5 +193,24 @@
   "qa": 3,
   "figures": "막대+비교+단계",
   "tone": "옆자리 선배"
+ },
+ {
+  "slug": "earned-income-deduction-calculation-2026",
+  "at": "2026-11-30T10:10",
+  "layout": "카드뉴스형",
+  "skin": "card",
+  "toc": "목차 없음",
+  "related": "카드형",
+  "intro": "실수형",
+  "flow": "결론 먼저",
+  "heading": "키워드+질문",
+  "box": "그림자 카드",
+  "palette": "바다",
+  "font": "본고딕",
+  "list_style": "문단 위주",
+  "ending": "한 줄 정리",
+  "qa": 5,
+  "figures": "단계+막대+비교",
+  "tone": "다정한 해요체"
  }
 ]
