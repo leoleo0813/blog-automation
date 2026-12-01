@@ -142,5 +142,10 @@
     "mode": "private",
     "at": "2026-12-01T16:46",
     "machine": "HK-QC-1-PC"
+  },
+  "cash-receipt-income-deduction-2026": {
+    "mode": "private",
+    "at": "2026-12-01T16:51",
+    "machine": "HK-QC-1-PC"
   }
 }
