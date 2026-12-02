@@ -4509,6 +4509,22 @@
       "draft_path": "stock_drafts/national-employment-support-2026.md",
       "style": "스토리형·실수형 도입·사례 3개·질문 위주·다정한 해요체·표 위주·체크리스트 마무리·Q&A4·숲·clean 스킨(plum)",
       "made_at": "2026-12-02"
+    },
+    {
+      "id": 237,
+      "order": 237,
+      "title": "첫만남이용권 금액 2026, 첫째 200만원 둘째 300만원",
+      "slug": "first-meeting-voucher-2026",
+      "keyword": "첫만남이용권",
+      "type": "생활",
+      "track": "life",
+      "monthly_search_volume": "26310 (PC 3710 / 모바일 22600)",
+      "gate1_pass": true,
+      "gate_pass": true,
+      "status": "drafted",
+      "draft_path": "stock_drafts/first-meeting-voucher-2026.md",
+      "style": "카드뉴스형·질문형 도입·결론 먼저·질문 위주·다정한 해요체·문단 위주·다음 단계 마무리·Q&A3·노을·editorial 스킨(charcoal)",
+      "made_at": "2026-12-02"
     }
   ],
   "backlog": {
