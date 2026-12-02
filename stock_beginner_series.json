@@ -4525,6 +4525,22 @@
       "draft_path": "stock_drafts/first-meeting-voucher-2026.md",
       "style": "카드뉴스형·질문형 도입·결론 먼저·질문 위주·다정한 해요체·문단 위주·다음 단계 마무리·Q&A3·노을·editorial 스킨(charcoal)",
       "made_at": "2026-12-02"
+    },
+    {
+      "id": 238,
+      "order": 238,
+      "title": "시가총액 뜻과 계산, 주가 × 주식 수로 보는 회사 크기",
+      "slug": "market-cap-meaning-calculation",
+      "keyword": "시가총액 뜻",
+      "type": "개념",
+      "track": "chart",
+      "monthly_search_volume": "1080 (PC 210 / 모바일 870)",
+      "gate1_pass": true,
+      "gate_pass": true,
+      "status": "drafted",
+      "draft_path": "stock_drafts/market-cap-meaning-calculation.md",
+      "style": "대화형·숫자형 도입·비교 중심·키워드+질문 소제목·옆자리 선배·목록 위주·한 줄 정리·Q&A5·바다·card 스킨(navy)",
+      "made_at": "2026-12-02"
     }
   ],
   "backlog": {
