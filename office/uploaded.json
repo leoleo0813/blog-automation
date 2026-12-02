@@ -150,9 +150,10 @@
     "public_at": "2026-12-02 13:02"
   },
   "credit-balance-meaning-margin-call": {
-    "mode": "private",
+    "mode": "public",
     "at": "2026-12-02T08:19",
-    "machine": "HK-QC-1-PC"
+    "machine": "HK-QC-1-PC",
+    "public_at": "2026-12-02 13:02"
   },
   "yellow-umbrella-deduction-2026": {
     "mode": "public",
