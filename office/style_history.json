@@ -326,5 +326,24 @@
   "qa": 4,
   "figures": "막대+단계",
   "tone": "옆자리 선배"
+ },
+ {
+  "slug": "housing-pension-eligibility-2026",
+  "at": "2026-12-02T11:20",
+  "layout": "한눈요약형",
+  "skin": "editorial",
+  "toc": "목차 없음",
+  "related": "카드형",
+  "intro": "대화형",
+  "flow": "단계 따라가기",
+  "heading": "질문 위주",
+  "box": "그림자 카드",
+  "palette": "노을",
+  "font": "나눔고딕",
+  "list_style": "문단 위주",
+  "ending": "다음 단계",
+  "qa": 3,
+  "figures": "비교+막대",
+  "tone": "다정한 해요체"
  }
 ]

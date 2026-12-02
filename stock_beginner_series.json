@@ -4445,6 +4445,22 @@
       "draft_path": "stock_drafts/yellow-umbrella-deduction-2026.md",
       "style": "매거진형·사례형 도입·질문 사다리·키워드+질문 소제목·옆자리 선배·표 위주·체크리스트 마무리·Q&A4·보라(plum)·clean 스킨",
       "made_at": "2026-12-02"
+    },
+    {
+      "id": 233,
+      "order": 233,
+      "title": "주택연금 가입 조건 2026, 나이 55세 공시가격 12억",
+      "slug": "housing-pension-eligibility-2026",
+      "keyword": "주택연금 가입 조건",
+      "type": "생활",
+      "track": "life",
+      "monthly_search_volume": "330 (PC 90 / 모바일 240)",
+      "gate1_pass": true,
+      "gate_pass": true,
+      "status": "drafted",
+      "draft_path": "stock_drafts/housing-pension-eligibility-2026.md",
+      "style": "한눈요약형·대화형 도입·단계 따라가기·질문 소제목·다정한 해요체·문단 위주·다음 단계 마무리·Q&A3·노을·editorial 스킨(charcoal)",
+      "made_at": "2026-12-02"
     }
   ],
   "backlog": {
