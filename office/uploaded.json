@@ -134,9 +134,10 @@
     "machine": "HK-QC-1-PC"
   },
   "marriage-tax-credit-2026": {
-    "mode": "private",
+    "mode": "public",
     "at": "2026-11-30T10:51",
-    "machine": "HK-QC-1-PC"
+    "machine": "HK-QC-1-PC",
+    "public_at": "2026-12-02 13:02"
   },
   "national-tomorrow-learning-card-2026": {
     "mode": "public",
