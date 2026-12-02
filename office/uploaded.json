@@ -160,9 +160,10 @@
     "public_at": "2026-12-02 11:56"
   },
   "housing-pension-eligibility-2026": {
-    "mode": "private",
+    "mode": "public",
     "at": "2026-12-02T11:25",
-    "machine": "HK-QC-1-PC"
+    "machine": "HK-QC-1-PC",
+    "public_at": "2026-12-02 13:01"
   },
   "rsi-divergence-meaning": {
     "mode": "public",
