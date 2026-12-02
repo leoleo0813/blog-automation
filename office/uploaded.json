@@ -119,9 +119,10 @@
     "machine": "HK-QC-1-PC"
   },
   "sme-youth-income-tax-reduction-2026": {
-    "mode": "schedule",
+    "mode": "public",
     "at": "2026-11-30T09:53",
-    "machine": "HK-QC-1-PC"
+    "machine": "HK-QC-1-PC",
+    "public_at": "2026-12-02 13:02"
   },
   "earned-income-deduction-calculation-2026": {
     "mode": "public",
