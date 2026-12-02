@@ -189,5 +189,10 @@
     "at": "2026-12-02T15:03",
     "machine": "HK-QC-1-PC",
     "public_at": "2026-12-02 15:06"
+  },
+  "first-meeting-voucher-2026": {
+    "mode": "private",
+    "at": "2026-12-02T15:11",
+    "machine": "HK-QC-1-PC"
   }
 }
