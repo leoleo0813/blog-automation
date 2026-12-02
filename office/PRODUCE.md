@@ -59,7 +59,11 @@ python -m blog_automation.office --set writer blocked "출처 2곳 확인 실패
   (설계서의 '그림·썸네일 만드는 법' 코드 그대로, accent는 설계서 주색). 그림 종류·순서·장 수는 설계서 '그림' 칸대로(assets/figures/<slug>-N.png, svg 지움).
   썸네일은 sk.thumbnail로 assets/thumbnails/<slug>.png를 만든다(pop_style·ensure_thumbnail로 만들지 않는다). front matter에 skin: <스킨>, theme: 다음 색(navy→forest→plum→charcoal).
   threads_carousel.make_carousel 6장(쓰레드용).
-  생활정보면 네이버 묶음(naver_pack.naver_html 원고 — 티스토리와 다른 순서·문장, 공식 링크 2~3개; naver_style 카드 6장·그림 3장; make_video)을 naver_packs/<slug>/에, 원고는 naver_drafts/에도.
+  생활정보면 네이버 묶음: 먼저 `python -m blog_automation.naver_dice <slug>`(같은 글 티스토리 설계서 다음에) →
+  office/work/<slug>-naver-style.md의 **네이버 레이아웃 순서**대로 블록을 짜서
+  `naver_pack.naver_html(title, blocks, out, tags, style=naver_dice.load('<slug>'))`(티스토리와 다른 순서·문장, 공식 링크 2~3개).
+  그림 3장은 설계서의 **네이버 그림 스킨**(티스토리 스킨과 다름), 영상 카드 6장은 `naver_style.set_palette(설계서 색)` 후 make_cards → make_video(bg=ns.PAPER).
+  모두 naver_packs/<slug>/에, 원고는 naver_drafts/에도.
   그림마다 Read로 열어 겹침·잘림 수정. 장마다 `--log designer`. 끝나면 `--set designer done`.
 - 두 Task가 끝나면 `--set reviewer working "검수·배포"`.
 

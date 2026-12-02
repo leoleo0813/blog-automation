@@ -48,8 +48,16 @@ def make_video(slug, out_mp4, theme='navy', sec=3.5, fade=0.5, card_dir=CAROUSEL
     return str(out_mp4)
 
 
-def naver_html(title, blocks, out_html, tags=()):
-    """브라우저에서 열어 전체 복사 → 네이버 스마트에디터에 붙여 넣는 미리보기. 그림·영상 자리는 노란 상자로 표시."""
+def naver_html(title, blocks, out_html, tags=(), style=None):
+    """브라우저에서 열어 전체 복사 → 네이버 스마트에디터에 붙여 넣는 미리보기. 그림·영상 자리는 노란 상자로 표시.
+    style: naver_dice.load(slug) — 소제목 표시·색·크기, 구분선, 핵심 문장, 목록 기호, 강조, 도입 정렬(붙여넣어도 남는 것만)."""
+    st = style or {'head_mark': '▶ ', 'head_size': 21, 'color': '#03a94f', 'sep': '', 'quote': '<blockquote>{t}</blockquote>',
+                   'bullet': '', 'intro_center': False, 'em': 'bold'}
+    c = st['color']
+    import re as _re
+    em = (lambda t: _re.sub(r'<b>', f'<b style="color:{c}">', t)) if st.get('em') == 'color' else (lambda t: t)
+    hn = [0]
+    first_p = [True]
     s = ['<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">',
          f'<title>{_esc(title)}</title>',
          '<style>body{font-family:"Noto Sans KR",sans-serif;max-width:720px;margin:0 auto;padding:16px;line-height:1.9;font-size:17px;color:#222}'
@@ -63,16 +71,32 @@ def naver_html(title, blocks, out_html, tags=()):
     for b in blocks:
         k = b[0]
         if k == 'p':
-            s.append(f'<p>{b[1]}</p>')
+            center = ' style="text-align:center"' if first_p[0] and st.get('intro_center') else ''
+            first_p[0] = False
+            s.append(f'<p{center}>{em(b[1])}</p>')
         elif k == 'h':
-            s.append(f'<h2 style="color:#03a94f;font-weight:700"><span style="color:#03a94f">▶ {_esc(b[1])}</span></h2>')
+            hn[0] += 1
+            mark = st.get('head_mark', '')
+            text = _esc(b[1])
+            label = mark.format(text, n=hn[0]) if '{}' in mark else mark.format(n=hn[0]) + text
+            if st.get('sep') and hn[0] > 1:
+                s.append(st['sep'])
+            s.append(f'<h2 style="color:{c};font-weight:700;font-size:{st.get("head_size", 21)}px">'
+                     f'<span style="color:{c};font-size:{st.get("head_size", 21)}px">{label}</span></h2>')
         elif k == 'q':
-            s.append(f'<blockquote>{b[1]}</blockquote>')
+            s.append(st.get('quote', '<blockquote>{t}</blockquote>').replace('{t}', b[1]))
         elif k == 'ul':
-            s.append('<ul>' + ''.join(f'<li>{x}</li>' for x in b[1]) + '</ul>')
+            bl = st.get('bullet', '')
+            if not bl:
+                s.append('<ul>' + ''.join(f'<li>{em(x)}</li>' for x in b[1]) + '</ul>')
+            else:   # 기호를 글자로(붙여넣어도 남게). ①이면 번호 동그라미
+                nums = '①②③④⑤⑥⑦⑧⑨⑩'
+                for i, x in enumerate(b[1]):
+                    mk = nums[i % 10] if bl == '①' else bl
+                    s.append(f'<p>{mk} {em(x)}</p>')
         elif k == 'table':
             head, *rows = b[1]
-            s.append('<table><tr>' + ''.join(f'<th>{_esc(h)}</th>' for h in head) + '</tr>'
+            s.append('<table><tr>' + ''.join(f'<th style="background:{c};color:#fff">{_esc(h)}</th>' for h in head) + '</tr>'
                      + ''.join('<tr>' + ''.join(f'<td>{c}</td>' for c in r) + '</tr>' for r in rows) + '</table>')
         elif k == 'img':
             s.append(f'<div class="slot">🖼 여기에 그림 넣기: <b>{_esc(b[1])}</b> — {_esc(b[2])}</div>')

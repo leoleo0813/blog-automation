@@ -30,8 +30,23 @@ MARK2 = '#ffe58a'         # 형광펜(노랑)
 NOTE = '#fff3a8'
 SERIF, SANS, HAND = 'Noto Serif CJK KR', 'Noto Sans CJK KR', 'Gaegu'
 
+# 2026-12-02 네이버 랜덤: 공책 카드·그림의 색 조합(naver_dice가 고름). 함수들이 모듈 전역을 그때그때 읽으므로 바꾸면 바로 적용.
+PALETTES = {
+    '공책': dict(PAPER='#fbf8f1', GRID='#e7e2d6', MARGIN='#e8a0a0', INK='#1f1f1f', SOFT='#5b5b5b', GREEN='#0a7d48', MARK='#c9f2a8', MARK2='#ffe58a', NOTE='#fff3a8'),
+    '모눈 파랑': dict(PAPER='#f5f9ff', GRID='#dce6f5', MARGIN='#8fb3e8', INK='#1b2a41', SOFT='#52627a', GREEN='#1c64d1', MARK='#cfe3ff', MARK2='#ffe7a3', NOTE='#e3f0ff'),
+    '크라프트': dict(PAPER='#efe3cf', GRID='#e0d2b8', MARGIN='#c98b5a', INK='#3b2a1a', SOFT='#6b5640', GREEN='#a2541c', MARK='#f4d9a8', MARK2='#ffd27a', NOTE='#fff1c7'),
+    '분홍 메모': dict(PAPER='#fff6f8', GRID='#f6dfe5', MARGIN='#f08aa5', INK='#2a1d22', SOFT='#6e5a61', GREEN='#c2255c', MARK='#ffd6e3', MARK2='#ffe9a8', NOTE='#ffeaf0'),
+    '칠판': dict(PAPER='#23392f', GRID='#2f4a3e', MARGIN='#6fbf8f', INK='#f4f4ec', SOFT='#c8d5cd', GREEN='#ffd43b', MARK='#3d6b55', MARK2='#7a6a2a', NOTE='#fff3a8'),
+}
 
-def _t(x, y, text, size, fill=INK, font=SANS, weight=400, anchor='start', extra=''):
+
+def set_palette(name):
+    """공책 카드·그림 색 조합 바꾸기: 공책 / 모눈 파랑 / 크라프트 / 분홍 메모 / 칠판"""
+    globals().update(PALETTES.get(name, PALETTES['공책']))
+
+
+def _t(x, y, text, size, fill=None, font=SANS, weight=400, anchor='start', extra=''):
+    fill = fill or INK   # 색 조합(set_palette)을 그때그때 반영
     return (f'<text x="{x:.0f}" y="{y:.0f}" font-family="{font}" font-size="{size}" font-weight="{weight}" '
             f'fill="{fill}" text-anchor="{anchor}" {extra}>{_esc(text)}</text>')
 
@@ -51,7 +66,7 @@ def _paper(tag, page=''):
     s.append(f'<line x1="104" y1="0" x2="104" y2="{H}" stroke="{MARGIN}" stroke-width="3"/>')
     # 위쪽 띠: 작은 태그 + 쪽수
     s.append(f'<rect x="140" y="56" width="{_w(tag, 26) + 44:.0f}" height="46" rx="4" fill="{INK}"/>')
-    s.append(_t(162, 88, tag, 26, '#ffffff', SANS, 700))
+    s.append(_t(162, 88, tag, 26, PAPER, SANS, 700))   # 태그 글자는 종이 색(칠판에서도 보이게)
     if page:
         s.append(_t(W - 70, 90, page, 30, SOFT, SERIF, 700, 'end'))
     return s

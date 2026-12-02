@@ -356,6 +356,7 @@ def naver_page(slug):
         return f'<div class="slot" contenteditable="false">{m.group(0)[18:-6]}</div>'
     body = _re.sub(r'<div class="slot">.*?<b>(.*?)</b>.*?</div>', slot, body, flags=_re.S)
     # 소제목에 색: 네이버 에디터는 붙여넣을 때 CSS를 버리고 글자 색·굵기만 남기므로 글자에 직접 색을 입힌다
+    # 소제목 색: 원고가 이미 스타일을 가지고 있으면(네이버 주사위) 그대로, 예전 원고(<h2> 맨몸)만 기본 색
     body = _re.sub(r'<h2>(.*?)</h2>', lambda m: f'<h2 style="color:#03a94f;font-weight:700"><span style="color:#03a94f">▶ {m.group(1)}</span></h2>', body, flags=_re.S)
     body = _re.sub(r'<h3>(.*?)</h3>', lambda m: f'<h3 style="color:#1e7f4f;font-weight:700"><span style="color:#1e7f4f">· {m.group(1)}</span></h3>', body, flags=_re.S)
     files = sorted(f.name for f in d.iterdir() if f.suffix.lower() in ('.png', '.jpg', '.mp4'))
