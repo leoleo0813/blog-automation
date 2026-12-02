@@ -4461,6 +4461,22 @@
       "draft_path": "stock_drafts/housing-pension-eligibility-2026.md",
       "style": "한눈요약형·대화형 도입·단계 따라가기·질문 소제목·다정한 해요체·문단 위주·다음 단계 마무리·Q&A3·노을·editorial 스킨(charcoal)",
       "made_at": "2026-12-02"
+    },
+    {
+      "id": 234,
+      "order": 234,
+      "title": "다이버전스 뜻과 RSI 보는 법",
+      "slug": "rsi-divergence-meaning",
+      "keyword": "다이버전스",
+      "type": "차트",
+      "track": "chart",
+      "monthly_search_volume": "1150 (PC 400 / 모바일 750)",
+      "gate1_pass": true,
+      "gate_pass": true,
+      "status": "drafted",
+      "draft_path": "stock_drafts/rsi-divergence-meaning.md",
+      "style": "대화형·숫자형 도입·비교 중심·키워드+질문 소제목·옆자리 선배·목록 위주·한 줄 정리·Q&A 대화 속·바다·card 스킨(navy)",
+      "made_at": "2026-12-02"
     }
   ],
   "backlog": {
