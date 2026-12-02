@@ -307,5 +307,24 @@
   "qa": 6,
   "figures": "비교+단계+막대",
   "tone": "담백한 설명체"
+ },
+ {
+  "slug": "yellow-umbrella-deduction-2026",
+  "at": "2026-12-02T09:20",
+  "layout": "매거진형",
+  "skin": "clean",
+  "toc": "목차 있음",
+  "related": "문장형",
+  "intro": "질문형",
+  "flow": "결론 먼저",
+  "heading": "번호+질문",
+  "box": "제목 띠 상자",
+  "palette": "보라",
+  "font": "기본(스킨 글꼴)",
+  "list_style": "표 위주",
+  "ending": "체크리스트",
+  "qa": 4,
+  "figures": "막대+단계",
+  "tone": "옆자리 선배"
  }
 ]

@@ -4429,6 +4429,22 @@
       "draft_path": "stock_drafts/credit-balance-meaning-margin-call.md",
       "style": "카드뉴스형·실수형 도입·사례 3개·번호+질문 소제목·담백한 설명체·표 위주·요약표 마무리·Q&A6·먹색·blueprint 스킨",
       "made_at": "2026-12-02"
+    },
+    {
+      "id": 232,
+      "order": 232,
+      "title": "노란우산공제 소득공제 한도 2026, 구간별 얼마?",
+      "slug": "yellow-umbrella-deduction-2026",
+      "keyword": "노란우산공제",
+      "type": "생활",
+      "track": "life",
+      "monthly_search_volume": "69100 (PC 33600 / 모바일 35500)",
+      "gate1_pass": true,
+      "gate_pass": true,
+      "status": "drafted",
+      "draft_path": "stock_drafts/yellow-umbrella-deduction-2026.md",
+      "style": "매거진형·사례형 도입·질문 사다리·키워드+질문 소제목·옆자리 선배·표 위주·체크리스트 마무리·Q&A4·보라(plum)·clean 스킨",
+      "made_at": "2026-12-02"
     }
   ],
   "backlog": {
