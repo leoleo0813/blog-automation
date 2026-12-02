@@ -70,5 +70,9 @@
   "housing-pension-eligibility-2026": {
     "at": "2026-12-02T11:54:39+09:00",
     "machine": "HK-QC-1-PC"
+  },
+  "cash-receipt-income-deduction-2026": {
+    "at": "2026-12-02T11:56:19+09:00",
+    "machine": "HK-QC-1-PC"
   }
 }
