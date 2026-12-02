@@ -78,5 +78,9 @@
   "marriage-tax-credit-2026": {
     "at": "2026-12-02T11:57:12+09:00",
     "machine": "HK-QC-1-PC"
+  },
+  "national-employment-support-2026": {
+    "at": "2026-12-02T13:00:47+09:00",
+    "machine": "HK-QC-1-PC"
   }
 }
