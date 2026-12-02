@@ -197,8 +197,9 @@
     "public_at": "2026-12-02 15:12"
   },
   "market-cap-meaning-calculation": {
-    "mode": "schedule",
+    "mode": "public",
     "at": "2026-12-02T15:25",
-    "machine": "HK-QC-1-PC"
+    "machine": "HK-QC-1-PC",
+    "public_at": "2026-12-02 15:26"
   }
 }
