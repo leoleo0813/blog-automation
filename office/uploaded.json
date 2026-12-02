@@ -171,8 +171,9 @@
     "public_at": "2026-12-02 11:56"
   },
   "copayment-cap-refund-2026": {
-    "mode": "private",
+    "mode": "public",
     "at": "2026-12-02T12:28",
-    "machine": "HK-QC-1-PC"
+    "machine": "HK-QC-1-PC",
+    "public_at": "2026-12-02 13:01"
   }
 }
