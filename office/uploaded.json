@@ -162,5 +162,10 @@
     "mode": "private",
     "at": "2026-12-02T11:25",
     "machine": "HK-QC-1-PC"
+  },
+  "rsi-divergence-meaning": {
+    "mode": "private",
+    "at": "2026-12-02T11:51",
+    "machine": "HK-QC-1-PC"
   }
 }
