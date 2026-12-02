@@ -150,7 +150,7 @@ def lint(path, series):
     # AI 검색(AEO/GEO) 구조. 2026-11-05 사용자 요청. AI는 문단 단위로 잘라 인용하므로
     # ① 소제목 일부를 사람들이 묻는 질문형으로 ② 소제목 바로 아래 첫 블록은 결론 문장(<p>)으로
     # ③ 핵심 키워드를 "A는 B예요"처럼 한 문장으로 정의. 효과가 검증된 규칙은 아니라 경고만 낸다.
-    secs = re.findall(r'<h2[^>]*\bid="sec-\d+"[^>]*>(.*?)</h2>(.*?)(?=<h2|$)', html, re.S)
+    secs = re.findall(r'<h2[^>]*\bid="sec-[\w-]+"[^>]*>(.*?)</h2>(.*?)(?=<h2|$)', html, re.S)
     secs = [(re.sub(r'<[^>]+>', '', h).strip(), b) for h, b in secs]
     secs = [(h, b) for h, b in secs if 'Q&amp;A' not in h and 'Q&A' not in h]
     q_re = re.compile(r'(\?|나요|까요|가요|인가|할까|될까|나왔나|받나|얼마|언제|어떻게|몇)\s*$')

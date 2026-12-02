@@ -383,5 +383,24 @@
   "qa": 6,
   "figures": "비교+단계+막대",
   "tone": "담백한 설명체"
+ },
+ {
+  "slug": "national-employment-support-2026",
+  "at": "2026-12-02T12:09",
+  "layout": "스토리형",
+  "skin": "clean",
+  "toc": "목차 있음",
+  "related": "문장형",
+  "intro": "실수형",
+  "flow": "사례 3개",
+  "heading": "질문 위주",
+  "box": "제목 띠 상자",
+  "palette": "숲",
+  "font": "기본(스킨 글꼴)",
+  "list_style": "표 위주",
+  "ending": "체크리스트",
+  "qa": 4,
+  "figures": "단계+막대+비교",
+  "tone": "다정한 해요체"
  }
 ]

@@ -4493,6 +4493,22 @@
       "draft_path": "stock_drafts/copayment-cap-refund-2026.md",
       "style": "가이드북형·사례형 도입·질문 사다리·담백한 설명체·목록 위주·요약표 마무리·Q&A3·먹색·blueprint 스킨(forest)",
       "made_at": "2026-12-02"
+    },
+    {
+      "id": 236,
+      "order": 236,
+      "title": "국민취업지원제도 신청 조건 2026",
+      "slug": "national-employment-support-2026",
+      "keyword": "국민취업지원제도",
+      "type": "생활",
+      "track": "life",
+      "monthly_search_volume": "91000 (PC 23200 / 모바일 67800)",
+      "gate1_pass": true,
+      "gate_pass": true,
+      "status": "drafted",
+      "draft_path": "stock_drafts/national-employment-support-2026.md",
+      "style": "스토리형·실수형 도입·사례 3개·질문 위주·다정한 해요체·표 위주·체크리스트 마무리·Q&A4·숲·clean 스킨(plum)",
+      "made_at": "2026-12-02"
     }
   ],
   "backlog": {
