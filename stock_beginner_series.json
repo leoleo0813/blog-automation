@@ -4477,6 +4477,22 @@
       "draft_path": "stock_drafts/rsi-divergence-meaning.md",
       "style": "대화형·숫자형 도입·비교 중심·키워드+질문 소제목·옆자리 선배·목록 위주·한 줄 정리·Q&A 대화 속·바다·card 스킨(navy)",
       "made_at": "2026-12-02"
+    },
+    {
+      "id": 235,
+      "order": 235,
+      "title": "본인부담상한제 환급 2026, 상한액 표와 신청 방법",
+      "slug": "copayment-cap-refund-2026",
+      "keyword": "본인부담상한제 환급",
+      "type": "생활",
+      "track": "life",
+      "monthly_search_volume": "4570 (PC 920 / 모바일 3650)",
+      "gate1_pass": true,
+      "gate_pass": true,
+      "status": "drafted",
+      "draft_path": "stock_drafts/copayment-cap-refund-2026.md",
+      "style": "가이드북형·사례형 도입·질문 사다리·담백한 설명체·목록 위주·요약표 마무리·Q&A3·먹색·blueprint 스킨(forest)",
+      "made_at": "2026-12-02"
     }
   ],
   "backlog": {
