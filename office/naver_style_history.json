@@ -58,5 +58,17 @@
   "bullet": "점",
   "skin": "blueprint",
   "cards": "분홍 메모"
+ },
+ {
+  "slug": "youth-tomorrow-savings-account-2026",
+  "at": "2026-12-03T13:50",
+  "layout": "체크리스트형",
+  "head": "Q",
+  "color": "보라",
+  "sep": "선",
+  "quote": "굵은 줄",
+  "bullet": "동그라미 번호",
+  "skin": "notebook",
+  "cards": "크라프트"
  }
 ]

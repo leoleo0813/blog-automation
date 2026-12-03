@@ -4589,6 +4589,22 @@
       "draft_path": "stock_drafts/dead-cross-meaning-lag.md",
       "style": "매거진형·숫자형 도입·단계 따라가기·번호+질문 소제목·옆자리 선배 해요체·표 위주·노을 주황·card 스킨(charcoal)",
       "made_at": "2026-12-03"
+    },
+    {
+      "id": 242,
+      "order": 242,
+      "title": "청년내일저축계좌 조건, 월 10만원 넣으면 1,440만원",
+      "slug": "youth-tomorrow-savings-account-2026",
+      "keyword": "청년내일저축계좌",
+      "type": "제도",
+      "track": "life",
+      "monthly_search_volume": "17930 (PC 3630 / 모바일 14300)",
+      "gate1_pass": true,
+      "gate_pass": true,
+      "status": "drafted",
+      "draft_path": "stock_drafts/youth-tomorrow-savings-account-2026.md",
+      "style": "카드뉴스형·질문형 도입·질문 사다리·질문 위주 소제목·담백한 설명체·문단 위주·요약표·Q&A4·먹색·blueprint 스킨(navy)",
+      "made_at": "2026-12-03"
     }
   ],
   "backlog": {
