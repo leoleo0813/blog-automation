@@ -207,5 +207,10 @@
     "at": "2026-12-03T13:07",
     "machine": "HK-QC-1-PC",
     "public_at": "2026-12-03 13:07"
+  },
+  "national-pension-voluntary-enrollment-2026": {
+    "mode": "private",
+    "at": "2026-12-03T13:28",
+    "machine": "HK-QC-1-PC"
   }
 }
