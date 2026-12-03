@@ -98,5 +98,9 @@
   "copayment-cap-refund-2026": {
     "at": "2026-12-03T13:46:31+09:00",
     "machine": "HK-QC-1-PC"
+  },
+  "earned-income-deduction-calculation-2026": {
+    "at": "2026-12-03T13:47:49+09:00",
+    "machine": "HK-QC-1-PC"
   }
 }
