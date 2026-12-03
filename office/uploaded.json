@@ -201,5 +201,10 @@
     "at": "2026-12-02T15:25",
     "machine": "HK-QC-1-PC",
     "public_at": "2026-12-02 15:26"
+  },
+  "long-term-care-grade-2026": {
+    "mode": "schedule",
+    "at": "2026-12-03T13:07",
+    "machine": "HK-QC-1-PC"
   }
 }
