@@ -497,5 +497,40 @@
   "qa": 3,
   "figures": "막대+단계",
   "tone": "다정한 해요체"
+ },
+ {
+  "slug": "dead-cross-meaning-lag",
+  "at": "2026-12-03T13:32",
+  "layout": "매거진형",
+  "skin": "card",
+  "toc": "목차 있음",
+  "related": "문장형",
+  "intro": "숫자형",
+  "flow": "단계 따라가기",
+  "heading": "번호+질문",
+  "box": "왼쪽 줄 상자",
+  "palette": "노을",
+  "font": "나눔명조",
+  "list_style": "표 위주",
+  "ending": "한 줄 정리",
+  "qa": 5,
+  "figures": "비교+막대",
+  "tone": "옆자리 선배"
+ },
+ {
+  "slug": "dead-cross-meaning-lag",
+  "at": "2026-12-03T13:38",
+  "layout": "매거진형",
+  "intro": "숫자형",
+  "flow": "단계 따라가기",
+  "heading": "번호+질문",
+  "palette": "노을",
+  "font": "나눔명조",
+  "list_style": "표 위주",
+  "ending": "한 줄 정리",
+  "qa": 5,
+  "figures": "비교+막대",
+  "tone": "옆자리 선배",
+  "skin": "card"
  }
 ]

@@ -4573,6 +4573,22 @@
       "draft_path": "stock_drafts/national-pension-voluntary-enrollment-2026.md",
       "style": "리포트형·실수형 도입·결론 먼저·키워드+질문 소제목·다정한 해요체·목록 위주·Q&A3·보라·editorial 스킨(plum)",
       "made_at": "2026-12-03"
+    },
+    {
+      "id": 241,
+      "order": 241,
+      "title": "데드크로스 뜻, 신호가 뜬 날 가격은 이미 5.1% 내려와 있었다",
+      "slug": "dead-cross-meaning-lag",
+      "keyword": "데드크로스",
+      "type": "계산",
+      "track": "chart",
+      "monthly_search_volume": "530 (PC 150 / 모바일 380)",
+      "gate1_pass": true,
+      "gate_pass": true,
+      "status": "drafted",
+      "draft_path": "stock_drafts/dead-cross-meaning-lag.md",
+      "style": "매거진형·숫자형 도입·단계 따라가기·번호+질문 소제목·옆자리 선배 해요체·표 위주·노을 주황·card 스킨(charcoal)",
+      "made_at": "2026-12-03"
     }
   ],
   "backlog": {
