@@ -46,5 +46,17 @@
   "bullet": "대시",
   "skin": "card",
   "cards": "칠판"
+ },
+ {
+  "slug": "national-pension-voluntary-enrollment-2026",
+  "at": "2026-12-03T13:12",
+  "layout": "묻고 답하기",
+  "head": "삼각형",
+  "color": "주황",
+  "sep": "없음",
+  "quote": "따옴표",
+  "bullet": "점",
+  "skin": "blueprint",
+  "cards": "분홍 메모"
  }
 ]

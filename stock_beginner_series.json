@@ -4557,6 +4557,22 @@
       "draft_path": "stock_drafts/long-term-care-grade-2026.md",
       "style": "가이드북형·사례형 도입·사례 3개·질문 소제목·담백한 설명체·표 위주·체크리스트·Q&A4·숲·clean 스킨(forest)",
       "made_at": "2026-12-03"
+    },
+    {
+      "id": 240,
+      "order": 240,
+      "title": "국민연금 임의가입 조건과 보험료 2026",
+      "slug": "national-pension-voluntary-enrollment-2026",
+      "keyword": "국민연금 임의가입",
+      "type": "제도",
+      "track": "life",
+      "monthly_search_volume": "5920 (PC 1480 / 모바일 4440)",
+      "gate1_pass": true,
+      "gate_pass": true,
+      "status": "drafted",
+      "draft_path": "stock_drafts/national-pension-voluntary-enrollment-2026.md",
+      "style": "리포트형·실수형 도입·결론 먼저·키워드+질문 소제목·다정한 해요체·목록 위주·Q&A3·보라·editorial 스킨(plum)",
+      "made_at": "2026-12-03"
     }
   ],
   "backlog": {
