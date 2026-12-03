@@ -67,6 +67,8 @@ class Skin:
         s.append('</svg>')
 
     def _out(self, path, s):
+        if 'naver' in str(path):   # 네이버용 그림에는 티스토리 블로그 이름을 넣지 않는다(2026-12-03 사용자 요청)
+            s = [x if BRAND not in x else x.replace(' · ' + _esc(BRAND), '').replace(_esc(BRAND), '') for x in s]
         return _pop._render(path, s)
 
     # ---- 그림 3종(기본 구현: 가로 막대 / 카드 / 세로 단계)
