@@ -4541,6 +4541,22 @@
       "draft_path": "stock_drafts/market-cap-meaning-calculation.md",
       "style": "대화형·숫자형 도입·비교 중심·키워드+질문 소제목·옆자리 선배·목록 위주·한 줄 정리·Q&A5·바다·card 스킨(navy)",
       "made_at": "2026-12-02"
+    },
+    {
+      "id": 239,
+      "order": 239,
+      "title": "장기요양등급 신청 조건과 한도 2026",
+      "slug": "long-term-care-grade-2026",
+      "keyword": "장기요양등급",
+      "type": "제도",
+      "track": "life",
+      "monthly_search_volume": "18610",
+      "gate1_pass": true,
+      "gate_pass": true,
+      "status": "drafted",
+      "draft_path": "stock_drafts/long-term-care-grade-2026.md",
+      "style": "가이드북형·사례형 도입·사례 3개·질문 소제목·담백한 설명체·표 위주·체크리스트·Q&A4·숲·clean 스킨(forest)",
+      "made_at": "2026-12-03"
     }
   ],
   "backlog": {
