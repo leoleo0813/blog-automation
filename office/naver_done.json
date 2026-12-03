@@ -86,5 +86,9 @@
   "first-meeting-voucher-2026": {
     "at": "2026-12-02T15:06:17+09:00",
     "machine": "HK-QC-1-PC"
+  },
+  "national-pension-voluntary-enrollment-2026": {
+    "at": "2026-12-03T13:28:06+09:00",
+    "machine": "HK-QC-1-PC"
   }
 }
