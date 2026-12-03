@@ -213,5 +213,10 @@
     "at": "2026-12-03T13:28",
     "machine": "HK-QC-1-PC",
     "public_at": "2026-12-03 13:41"
+  },
+  "dead-cross-meaning-lag": {
+    "mode": "private",
+    "at": "2026-12-03T13:44",
+    "machine": "HK-QC-1-PC"
   }
 }
