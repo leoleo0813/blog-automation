@@ -1,20 +1,5 @@
 [
  {
-  "slug": "minimum-wage-2027-monthly",
-  "at": "2026-11-26T10:40",
-  "intro": "실수형",
-  "flow": "단계 따라가기",
-  "heading": "번호+질문",
-  "box": "제목 띠 상자",
-  "palette": "먹색",
-  "font": "기본",
-  "list_style": "문단 위주",
-  "ending": "한 줄 정리",
-  "qa": 5,
-  "figures": "비교+단계+막대",
-  "tone": "다정한 해요체"
- },
- {
   "slug": "glasses-medical-expense-tax-credit-2026",
   "at": "2026-11-26T09:45",
   "intro": "질문형",
@@ -529,5 +514,24 @@
   "qa": 5,
   "figures": "비교+막대",
   "tone": "옆자리 선배"
+ },
+ {
+  "slug": "youth-leap-account-ended-2026",
+  "at": "2026-12-04T10:37",
+  "layout": "매거진형",
+  "skin": "blueprint",
+  "toc": "목차 있음",
+  "related": "목록형",
+  "intro": "질문형",
+  "flow": "질문 사다리",
+  "heading": "질문 위주",
+  "box": "왼쪽 줄 상자",
+  "palette": "먹색",
+  "font": "나눔명조",
+  "list_style": "목록 위주",
+  "ending": "요약표",
+  "qa": 4,
+  "figures": "비교+단계+막대",
+  "tone": "담백한 설명체"
  }
 ]

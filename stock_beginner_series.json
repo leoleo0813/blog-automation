@@ -4653,6 +4653,22 @@
       "draft_path": "stock_drafts/housing-benefit-rent-2026.md",
       "style": "리포트형·사례형 도입·단계 따라가기·번호+질문 소제목·옆자리 선배 해요체·표 위주·점선 메모·Q&A5·노을(주황)·card 스킨(charcoal)",
       "made_at": "2026-12-04"
+    },
+    {
+      "id": 246,
+      "order": 246,
+      "title": "청년도약계좌 가입 종료, 기존 가입자 선택지 2026",
+      "slug": "youth-leap-account-ended-2026",
+      "keyword": "청년도약계좌",
+      "type": "제도",
+      "track": "life",
+      "monthly_search_volume": "42390 (PC 8390 / 모바일 34000)",
+      "gate1_pass": true,
+      "gate_pass": true,
+      "status": "drafted",
+      "draft_path": "stock_drafts/youth-leap-account-ended-2026.md",
+      "style": "매거진형·질문형 도입·질문 사다리·질문 위주 소제목·담백한 설명체·목록 위주·요약표·Q&A4·먹색·blueprint 스킨(navy)",
+      "made_at": "2026-12-04"
     }
   ],
   "backlog": {
