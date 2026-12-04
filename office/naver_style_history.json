@@ -70,5 +70,17 @@
   "bullet": "동그라미 번호",
   "skin": "notebook",
   "cards": "크라프트"
+ },
+ {
+  "slug": "health-insurance-dependent-conditions",
+  "at": "2026-12-04T09:18",
+  "layout": "단계 따라가기",
+  "head": "체크",
+  "color": "먹색",
+  "sep": "마름모",
+  "quote": "전구",
+  "bullet": "체크",
+  "skin": "editorial",
+  "cards": "모눈 파랑"
  }
 ]
