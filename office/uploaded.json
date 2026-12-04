@@ -238,5 +238,10 @@
     "at": "2026-12-04T09:43",
     "machine": "HK-QC-1-PC",
     "public_at": "2026-12-04 10:09"
+  },
+  "housing-benefit-rent-2026": {
+    "mode": "private",
+    "at": "2026-12-04T10:33",
+    "machine": "HK-QC-1-PC"
   }
 }
