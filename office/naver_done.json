@@ -114,5 +114,9 @@
   "housing-benefit-rent-2026": {
     "at": "2026-12-04T10:35:49+09:00",
     "machine": "HK-QC-1-PC"
+  },
+  "comprehensive-real-estate-tax-payment-2026": {
+    "at": "2026-12-04T11:04:29+09:00",
+    "machine": "HK-QC-1-PC"
   }
 }
