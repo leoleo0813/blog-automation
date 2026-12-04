@@ -227,8 +227,9 @@
     "public_at": "2026-12-03 14:10"
   },
   "health-insurance-dependent-conditions": {
-    "mode": "private",
+    "mode": "public",
     "at": "2026-12-04T09:27",
-    "machine": "HK-QC-1-PC"
+    "machine": "HK-QC-1-PC",
+    "public_at": "2026-12-04 09:35"
   }
 }
