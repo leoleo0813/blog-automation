@@ -248,5 +248,10 @@
     "mode": "private",
     "at": "2026-12-04T10:44",
     "machine": "HK-QC-1-PC"
+  },
+  "stock-stop-loss-recovery-rate": {
+    "mode": "private",
+    "at": "2026-12-04T10:51",
+    "machine": "HK-QC-1-PC"
   }
 }
