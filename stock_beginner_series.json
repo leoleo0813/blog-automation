@@ -4685,6 +4685,18 @@
       "draft_path": "stock_drafts/stock-stop-loss-recovery-rate.md",
       "style": "카드뉴스형·실수형 도입·사례 3개·번호+질문 소제목·담백한 설명체·표 위주·다음 단계 마무리·Q&A6·보라·editorial 스킨(charcoal)",
       "made_at": "2026-12-04"
+    },
+    {
+      "id": 248,
+      "track": "life",
+      "keyword": "종합부동산세 납부",
+      "slug": "comprehensive-real-estate-tax-payment-2026",
+      "status": "drafted",
+      "gate_pass": true,
+      "made_at": "2026-12-04",
+      "monthly_search_volume": "1630 (PC 1040 / 모바일 590)",
+      "draft_path": "stock_drafts/comprehensive-real-estate-tax-payment-2026.md",
+      "style": "대화형·비교 중심·키워드+질문·다정한 해요체·숲 색·card 스킨·체크리스트 마무리·Q&A 5"
     }
   ],
   "backlog": {
