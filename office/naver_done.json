@@ -106,5 +106,9 @@
   "health-insurance-dependent-conditions": {
     "at": "2026-12-04T09:29:46+09:00",
     "machine": "HK-QC-1-PC"
+  },
+  "youth-tomorrow-savings-account-2026": {
+    "at": "2026-12-04T09:34:51+09:00",
+    "machine": "HK-QC-1-PC"
   }
 }
