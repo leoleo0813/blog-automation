@@ -4621,6 +4621,22 @@
       "draft_path": "stock_drafts/health-insurance-dependent-conditions.md",
       "style": "한눈요약형·실수형 도입·결론 먼저·키워드+질문 소제목·다정한 해요체·목록 위주·둥근 상자·Q&A6·보라·clean 스킨(forest)",
       "made_at": "2026-12-04"
+    },
+    {
+      "id": 244,
+      "order": 244,
+      "title": "삼각수렴 뜻과 돌파 확인법 2026, 대칭·상승·하락 삼각형 체크리스트",
+      "slug": "triangle-convergence-pattern",
+      "keyword": "삼각수렴",
+      "type": "제도",
+      "track": "chart",
+      "monthly_search_volume": "510 (PC 170 / 모바일 340)",
+      "gate1_pass": true,
+      "gate_pass": true,
+      "status": "drafted",
+      "draft_path": "stock_drafts/triangle-convergence-pattern.md",
+      "style": "가이드북형·대화형 도입·비교 중심·키워드+질문 소제목·다정한 해요체·문단 위주·체크리스트 마무리·Q&A3·숲 색·editorial 스킨(plum)",
+      "made_at": "2026-12-04"
     }
   ],
   "backlog": {

@@ -525,5 +525,20 @@
   "qa": 6,
   "figures": "막대+비교+단계",
   "tone": "다정한 해요체"
+ },
+ {
+  "slug": "triangle-convergence-pattern",
+  "at": "2026-12-04T10:30",
+  "intro": "대화형",
+  "flow": "비교 중심",
+  "heading": "키워드+질문",
+  "box": "그림자 카드",
+  "palette": "숲",
+  "font": "본고딕",
+  "list_style": "문단 위주",
+  "ending": "체크리스트",
+  "qa": 3,
+  "figures": "막대+단계",
+  "tone": "다정한 해요체"
  }
 ]
