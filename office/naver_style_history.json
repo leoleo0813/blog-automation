@@ -82,5 +82,17 @@
   "bullet": "체크",
   "skin": "editorial",
   "cards": "모눈 파랑"
+ },
+ {
+  "slug": "housing-benefit-rent-2026",
+  "at": "2026-12-04T10:21",
+  "layout": "표 먼저",
+  "head": "없음",
+  "color": "파랑",
+  "sep": "점",
+  "quote": "막대",
+  "bullet": "대시",
+  "skin": "clean",
+  "cards": "공책"
  }
 ]

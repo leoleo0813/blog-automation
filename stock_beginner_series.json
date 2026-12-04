@@ -4637,6 +4637,22 @@
       "draft_path": "stock_drafts/triangle-convergence-pattern.md",
       "style": "가이드북형·대화형 도입·비교 중심·키워드+질문 소제목·다정한 해요체·문단 위주·체크리스트 마무리·Q&A3·숲 색·editorial 스킨(plum)",
       "made_at": "2026-12-04"
+    },
+    {
+      "id": 245,
+      "order": 245,
+      "title": "주거급여 신청 조건 2026, 1인 소득인정액 123만원 이하·서울 월세 지원 상한 36만 9천원",
+      "slug": "housing-benefit-rent-2026",
+      "keyword": "주거급여",
+      "type": "제도",
+      "track": "life",
+      "monthly_search_volume": "13620 (PC 2520 / 모바일 11100)",
+      "gate1_pass": true,
+      "gate_pass": true,
+      "status": "drafted",
+      "draft_path": "stock_drafts/housing-benefit-rent-2026.md",
+      "style": "리포트형·사례형 도입·단계 따라가기·번호+질문 소제목·옆자리 선배 해요체·표 위주·점선 메모·Q&A5·노을(주황)·card 스킨(charcoal)",
+      "made_at": "2026-12-04"
     }
   ],
   "backlog": {
