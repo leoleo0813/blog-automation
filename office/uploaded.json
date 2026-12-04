@@ -254,5 +254,10 @@
     "at": "2026-12-04T10:51",
     "machine": "HK-QC-1-PC",
     "public_at": "2026-12-04 10:52"
+  },
+  "comprehensive-real-estate-tax-payment-2026": {
+    "mode": "private",
+    "at": "2026-12-04T11:02",
+    "machine": "HK-QC-1-PC"
   }
 }
