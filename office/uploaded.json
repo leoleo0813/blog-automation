@@ -240,9 +240,10 @@
     "public_at": "2026-12-04 10:09"
   },
   "housing-benefit-rent-2026": {
-    "mode": "private",
+    "mode": "public",
     "at": "2026-12-04T10:33",
-    "machine": "HK-QC-1-PC"
+    "machine": "HK-QC-1-PC",
+    "public_at": "2026-12-04 11:04"
   },
   "youth-leap-account-ended-2026": {
     "mode": "public",
