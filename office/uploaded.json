@@ -294,8 +294,9 @@
     "public_at": "2026-12-07 13:28"
   },
   "designated-stock-criteria-2026": {
-    "mode": "private",
+    "mode": "public",
     "at": "2026-12-07T13:40",
-    "machine": "HK-QC-1-PC"
+    "machine": "HK-QC-1-PC",
+    "public_at": "2026-12-07 13:40"
   }
 }
