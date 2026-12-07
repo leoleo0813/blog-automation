@@ -300,8 +300,9 @@
     "public_at": "2026-12-07 13:40"
   },
   "mid-year-resignation-year-end-tax-2026": {
-    "mode": "private",
+    "mode": "public",
     "at": "2026-12-07T14:19",
-    "machine": "HK-QC-1-PC"
+    "machine": "HK-QC-1-PC",
+    "public_at": "2026-12-07 14:53"
   }
 }
