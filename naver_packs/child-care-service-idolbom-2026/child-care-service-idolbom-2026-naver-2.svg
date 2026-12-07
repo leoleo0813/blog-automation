@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760">
+<rect width="1200" height="760" fill="#faf7f0"/>
+<rect x="64" y="40" width="1072" height="6" fill="#1b1b1b"/>
+<text x="64" y="116" font-family="Noto Serif CJK KR" font-size="50" font-weight="900" fill="#1b1b1b" text-anchor="start" >3시간 이용하면</text>
+<text x="66" y="160" font-family="Noto Sans CJK KR" font-size="26" font-weight="400" fill="#5c5c5c" text-anchor="start" >가형·나형·다형 A형 본인부담 합계</text>
+<rect x="64" y="182" width="1072" height="2" fill="#1b1b1b"/>
+<text x="64" y="262" font-family="Noto Serif CJK KR" font-size="32" font-weight="700" fill="#1b1b1b" text-anchor="start" >가형</text>
+<text x="64" y="296" font-family="Noto Sans CJK KR" font-size="22" font-weight="400" fill="#5c5c5c" text-anchor="start" >1,918원×3</text>
+<line x1="360" y1="250" x2="980" y2="250" stroke="#d8d2c4" stroke-width="2" stroke-dasharray="4 8"/>
+<line x1="360" y1="250" x2="493" y2="250" stroke="#1b1b1b" stroke-width="5"/>
+<circle cx="493" cy="250" r="16" fill="#1b1b1b"/>
+<text x="523" y="262" font-family="Noto Serif CJK KR" font-size="32" font-weight="900" fill="#1b1b1b" text-anchor="start" >5,754원</text>
+<text x="64" y="372" font-family="Noto Serif CJK KR" font-size="32" font-weight="700" fill="#1b1b1b" text-anchor="start" >나형</text>
+<text x="64" y="406" font-family="Noto Sans CJK KR" font-size="22" font-weight="400" fill="#5c5c5c" text-anchor="start" >5,116원×3</text>
+<line x1="360" y1="360" x2="980" y2="360" stroke="#d8d2c4" stroke-width="2" stroke-dasharray="4 8"/>
+<line x1="360" y1="360" x2="714" y2="360" stroke="#1b1b1b" stroke-width="5"/>
+<circle cx="714" cy="360" r="16" fill="#1b1b1b"/>
+<text x="744" y="372" font-family="Noto Serif CJK KR" font-size="32" font-weight="900" fill="#1b1b1b" text-anchor="start" >15,348원</text>
+<text x="64" y="482" font-family="Noto Serif CJK KR" font-size="32" font-weight="700" fill="#1b1b1b" text-anchor="start" >다형</text>
+<text x="64" y="516" font-family="Noto Sans CJK KR" font-size="22" font-weight="400" fill="#5c5c5c" text-anchor="start" >8,952원×3</text>
+<line x1="360" y1="470" x2="980" y2="470" stroke="#d8d2c4" stroke-width="2" stroke-dasharray="4 8"/>
+<line x1="360" y1="470" x2="980" y2="470" stroke="#1b1b1b" stroke-width="5"/>
+<circle cx="980" cy="470" r="16" fill="#e8590c"/>
+<text x="1010" y="482" font-family="Noto Serif CJK KR" font-size="32" font-weight="900" fill="#e8590c" text-anchor="start" >26,856원</text>
+<text x="64" y="732" font-family="Noto Sans CJK KR" font-size="21" font-weight="400" fill="#5c5c5c" text-anchor="start" >자료: 법제처 생활법령정보·인천시 복지 안내 (2026년)</text>
+<text x="1136" y="732" font-family="Noto Sans CJK KR" font-size="21" font-weight="500" fill="#5c5c5c" text-anchor="end" ></text>
+</svg>

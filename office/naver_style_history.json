@@ -178,5 +178,17 @@
   "bullet": "체크",
   "skin": "clean",
   "cards": "크라프트"
+ },
+ {
+  "slug": "child-care-service-idolbom-2026",
+  "at": "2026-12-07T13:15",
+  "layout": "사례로 풀기",
+  "head": "체크",
+  "color": "주황",
+  "sep": "점",
+  "quote": "전구",
+  "bullet": "점",
+  "skin": "editorial",
+  "cards": "칠판"
  }
 ]

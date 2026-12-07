@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760">
+<rect width="1200" height="760" fill="#27183e"/>
+<defs><pattern id="g" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#3d2562" stroke-width="1.5"/></pattern><pattern id="h" width="14" height="14" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="5" height="14" fill="#a98ad8"/></pattern></defs>
+<rect width="1200" height="760" fill="url(#g)"/>
+<rect x="56" y="52" width="672" height="72" fill="none" stroke="#ffffff" stroke-width="3"/>
+<text x="76" y="104" font-family="Do Hyeon" font-size="48" font-weight="400" fill="#ffffff" text-anchor="start" >소득유형별 시간당 본인부담</text>
+<text x="58" y="160" font-family="Noto Sans CJK KR" font-size="27" font-weight="400" fill="#c3aee4" text-anchor="start" >기본형 12,790원 기준, 출생 시기(A·B형)에 따라 다름</text>
+<rect x="64" y="230" width="247" height="430" fill="none" stroke="#ffffff" stroke-width="3" stroke-dasharray="10 6"/>
+<text x="188" y="330" font-family="Do Hyeon" font-size="64" font-weight="400" fill="#a98ad8" text-anchor="middle" >1,918원</text>
+<text x="188" y="390" font-family="Do Hyeon" font-size="34" font-weight="400" fill="#ffffff" text-anchor="middle" >가형</text>
+<text x="188" y="442" font-family="Noto Sans CJK KR" font-size="26" font-weight="500" fill="#c3aee4" text-anchor="middle" >A형 1,918원</text>
+<text x="188" y="482" font-family="Noto Sans CJK KR" font-size="26" font-weight="500" fill="#c3aee4" text-anchor="middle" >B형 2,558원</text>
+<rect x="339" y="230" width="247" height="430" fill="none" stroke="#ffffff" stroke-width="3" stroke-dasharray="10 6"/>
+<text x="462" y="330" font-family="Do Hyeon" font-size="64" font-weight="400" fill="#a98ad8" text-anchor="middle" >5,116원</text>
+<text x="462" y="390" font-family="Do Hyeon" font-size="34" font-weight="400" fill="#ffffff" text-anchor="middle" >나형</text>
+<text x="462" y="442" font-family="Noto Sans CJK KR" font-size="26" font-weight="500" fill="#c3aee4" text-anchor="middle" >A형 5,116원</text>
+<text x="462" y="482" font-family="Noto Sans CJK KR" font-size="26" font-weight="500" fill="#c3aee4" text-anchor="middle" >B형 6,394원</text>
+<rect x="614" y="230" width="247" height="430" fill="none" stroke="#ffffff" stroke-width="3" stroke-dasharray="10 6"/>
+<text x="738" y="330" font-family="Do Hyeon" font-size="64" font-weight="400" fill="#a98ad8" text-anchor="middle" >8,952원</text>
+<text x="738" y="390" font-family="Do Hyeon" font-size="34" font-weight="400" fill="#ffffff" text-anchor="middle" >다형</text>
+<text x="738" y="442" font-family="Noto Sans CJK KR" font-size="26" font-weight="500" fill="#c3aee4" text-anchor="middle" >A형 8,952원</text>
+<text x="738" y="482" font-family="Noto Sans CJK KR" font-size="26" font-weight="500" fill="#c3aee4" text-anchor="middle" >B형 9,592원</text>
+<rect x="889" y="230" width="247" height="430" fill="none" stroke="#ffffff" stroke-width="3" stroke-dasharray="10 6"/>
+<text x="1012" y="330" font-family="Do Hyeon" font-size="64" font-weight="400" fill="#a98ad8" text-anchor="middle" >10,870원</text>
+<text x="1012" y="390" font-family="Do Hyeon" font-size="34" font-weight="400" fill="#ffffff" text-anchor="middle" >라형</text>
+<text x="1012" y="442" font-family="Noto Sans CJK KR" font-size="26" font-weight="500" fill="#c3aee4" text-anchor="middle" >A형 10,870원</text>
+<text x="1012" y="482" font-family="Noto Sans CJK KR" font-size="26" font-weight="500" fill="#c3aee4" text-anchor="middle" >B형 11,510원</text>
+<text x="64" y="732" font-family="Noto Sans CJK KR" font-size="21" font-weight="400" fill="#c3aee4" text-anchor="start" >자료: 법제처 생활법령정보·인천시 복지 안내 (2026년)</text>
+<text x="1136" y="732" font-family="Noto Sans CJK KR" font-size="21" font-weight="500" fill="#c3aee4" text-anchor="end" >나도!지식 한입만</text>
+</svg>

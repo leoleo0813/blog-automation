@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760">
+<rect width="1200" height="760" fill="#faf7f0"/>
+<rect x="64" y="40" width="1072" height="6" fill="#1b1b1b"/>
+<text x="64" y="116" font-family="Noto Serif CJK KR" font-size="50" font-weight="900" fill="#1b1b1b" text-anchor="start" >이용까지 순서</text>
+<text x="66" y="160" font-family="Noto Sans CJK KR" font-size="26" font-weight="400" fill="#5c5c5c" text-anchor="start" >가~라형 기준</text>
+<rect x="64" y="182" width="1072" height="2" fill="#1b1b1b"/>
+<line x1="120" y1="250" x2="120" y2="550.0" stroke="#d8d2c4" stroke-width="6"/>
+<circle cx="120" cy="250.0" r="26" fill="#5c5c5c"/>
+<text x="120" y="260" font-family="Noto Serif CJK KR" font-size="28" font-weight="700" fill="#ffffff" text-anchor="middle" >1</text>
+<text x="176" y="254" font-family="Noto Serif CJK KR" font-size="34" font-weight="700" fill="#1b1b1b" text-anchor="start" >1단계</text>
+<text x="176" y="294" font-family="Noto Sans CJK KR" font-size="26" font-weight="400" fill="#5c5c5c" text-anchor="start" >주민센터·복지로 신청</text>
+<circle cx="120" cy="400.0" r="26" fill="#5c5c5c"/>
+<text x="120" y="410" font-family="Noto Serif CJK KR" font-size="28" font-weight="700" fill="#ffffff" text-anchor="middle" >2</text>
+<text x="176" y="404" font-family="Noto Serif CJK KR" font-size="34" font-weight="700" fill="#1b1b1b" text-anchor="start" >2단계</text>
+<text x="176" y="444" font-family="Noto Sans CJK KR" font-size="26" font-weight="400" fill="#5c5c5c" text-anchor="start" >소득조사 후 결정(14일 이내)</text>
+<circle cx="120" cy="550.0" r="26" fill="#e8590c"/>
+<text x="120" y="560" font-family="Noto Serif CJK KR" font-size="28" font-weight="700" fill="#ffffff" text-anchor="middle" >3</text>
+<text x="176" y="554" font-family="Noto Serif CJK KR" font-size="34" font-weight="700" fill="#e8590c" text-anchor="start" >3단계</text>
+<text x="176" y="594" font-family="Noto Sans CJK KR" font-size="26" font-weight="400" fill="#5c5c5c" text-anchor="start" >제공기관에 서비스 신청</text>
+<text x="64" y="732" font-family="Noto Sans CJK KR" font-size="21" font-weight="400" fill="#5c5c5c" text-anchor="start" >자료: 법제처 생활법령정보·인천시 복지 안내 (2026년)</text>
+<text x="1136" y="732" font-family="Noto Sans CJK KR" font-size="21" font-weight="500" fill="#5c5c5c" text-anchor="end" ></text>
+</svg>
