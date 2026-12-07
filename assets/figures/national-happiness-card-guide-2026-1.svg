@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760">
+<rect width="1200" height="760" fill="#faf7f0"/>
+<rect x="64" y="40" width="1072" height="6" fill="#1b1b1b"/>
+<text x="64" y="116" font-family="Noto Serif CJK KR" font-size="50" font-weight="900" fill="#1b1b1b" text-anchor="start" >임신·출산 진료비, 내 경우엔 얼마?</text>
+<text x="66" y="160" font-family="Noto Sans CJK KR" font-size="26" font-weight="400" fill="#5c5c5c" text-anchor="start" >임신 1회 기준 지원금</text>
+<rect x="64" y="182" width="1072" height="2" fill="#1b1b1b"/>
+<text x="64" y="262" font-family="Noto Serif CJK KR" font-size="32" font-weight="700" fill="#1b1b1b" text-anchor="start" >단태아</text>
+<text x="64" y="296" font-family="Noto Sans CJK KR" font-size="22" font-weight="400" fill="#5c5c5c" text-anchor="start" >기본 100만 원</text>
+<line x1="360" y1="250" x2="980" y2="250" stroke="#d8d2c4" stroke-width="2" stroke-dasharray="4 8"/>
+<line x1="360" y1="250" x2="670" y2="250" stroke="#1b1b1b" stroke-width="5"/>
+<circle cx="670" cy="250" r="16" fill="#1b1b1b"/>
+<text x="700" y="262" font-family="Noto Serif CJK KR" font-size="32" font-weight="900" fill="#1b1b1b" text-anchor="start" >100만원</text>
+<text x="64" y="372" font-family="Noto Serif CJK KR" font-size="32" font-weight="700" fill="#1b1b1b" text-anchor="start" >단태아+분만취약지</text>
+<text x="64" y="406" font-family="Noto Sans CJK KR" font-size="22" font-weight="400" fill="#5c5c5c" text-anchor="start" >+20만 원</text>
+<line x1="360" y1="360" x2="980" y2="360" stroke="#d8d2c4" stroke-width="2" stroke-dasharray="4 8"/>
+<line x1="360" y1="360" x2="732" y2="360" stroke="#1b1b1b" stroke-width="5"/>
+<circle cx="732" cy="360" r="16" fill="#1b1b1b"/>
+<text x="762" y="372" font-family="Noto Serif CJK KR" font-size="32" font-weight="900" fill="#1b1b1b" text-anchor="start" >120만원</text>
+<text x="64" y="482" font-family="Noto Serif CJK KR" font-size="32" font-weight="700" fill="#1b1b1b" text-anchor="start" >쌍둥이</text>
+<text x="64" y="516" font-family="Noto Sans CJK KR" font-size="22" font-weight="400" fill="#5c5c5c" text-anchor="start" >태아당 100만 원</text>
+<line x1="360" y1="470" x2="980" y2="470" stroke="#d8d2c4" stroke-width="2" stroke-dasharray="4 8"/>
+<line x1="360" y1="470" x2="980" y2="470" stroke="#1b1b1b" stroke-width="5"/>
+<circle cx="980" cy="470" r="16" fill="#e0662f"/>
+<text x="1010" y="482" font-family="Noto Serif CJK KR" font-size="32" font-weight="900" fill="#e0662f" text-anchor="start" >200만원</text>
+<text x="64" y="732" font-family="Noto Sans CJK KR" font-size="21" font-weight="400" fill="#5c5c5c" text-anchor="start" >자료: 국민건강보험공단·생활법령정보(2026-12 확인), 단순 계산</text>
+<text x="1136" y="732" font-family="Noto Sans CJK KR" font-size="21" font-weight="500" fill="#5c5c5c" text-anchor="end" >나도!지식 한입만</text>
+</svg>

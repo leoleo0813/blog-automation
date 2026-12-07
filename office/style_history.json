@@ -1,35 +1,5 @@
 [
  {
-  "slug": "year-end-income-deduction-items-2026",
-  "at": "2026-11-26T11:06",
-  "intro": "실수형",
-  "flow": "결론 먼저",
-  "heading": "키워드+질문",
-  "box": "제목 띠 상자",
-  "palette": "보라",
-  "font": "나눔고딕",
-  "list_style": "문단 위주",
-  "ending": "한 줄 정리",
-  "qa": 5,
-  "figures": "단계+막대+비교",
-  "tone": "다정한 해요체"
- },
- {
-  "slug": "upper-price-limit-calculation",
-  "at": "2026-11-30T09:32",
-  "intro": "질문형",
-  "flow": "단계 따라가기",
-  "heading": "번호+질문",
-  "box": "왼쪽 줄 상자",
-  "palette": "숲",
-  "font": "본명조",
-  "list_style": "표 위주",
-  "ending": "요약표",
-  "qa": 6,
-  "figures": "비교+단계+막대",
-  "tone": "담백한 설명체"
- },
- {
   "slug": "year-end-tax-deduction-items-2026",
   "at": "2026-11-30T09:33",
   "intro": "대화형",
@@ -556,5 +526,24 @@
   "qa": 5,
   "figures": "단계+막대+비교",
   "tone": "다정한 해요체"
+ },
+ {
+  "slug": "national-happiness-card-guide-2026",
+  "at": "2026-12-07T10:54",
+  "layout": "가이드북형",
+  "skin": "editorial",
+  "toc": "목차 있음",
+  "related": "카드형",
+  "intro": "사례형",
+  "flow": "결론 먼저",
+  "heading": "질문 위주",
+  "box": "둥근 상자",
+  "palette": "노을",
+  "font": "나눔명조",
+  "list_style": "목록 위주",
+  "ending": "요약표",
+  "qa": 4,
+  "figures": "막대+단계",
+  "tone": "옆자리 선배"
  }
 ]
