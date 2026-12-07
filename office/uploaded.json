@@ -276,8 +276,9 @@
     "public_at": "2026-12-07 11:23"
   },
   "vi-trigger-volatility-interruption": {
-    "mode": "private",
+    "mode": "public",
     "at": "2026-12-07T11:37",
-    "machine": "HK-QC-1-PC"
+    "machine": "HK-QC-1-PC",
+    "public_at": "2026-12-07 11:38"
   }
 }
