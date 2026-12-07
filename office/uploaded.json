@@ -282,8 +282,9 @@
     "public_at": "2026-12-07 11:38"
   },
   "year-end-tax-irp-contribution-2026": {
-    "mode": "private",
+    "mode": "public",
     "at": "2026-12-07T11:55",
-    "machine": "HK-QC-1-PC"
+    "machine": "HK-QC-1-PC",
+    "public_at": "2026-12-07 11:56"
   }
 }
