@@ -4711,6 +4711,19 @@
       "draft_path": "stock_drafts/national-happiness-card-guide-2026.md",
       "style": "가이드북형·사례형 도입·결론 먼저·질문 소제목·옆자리 선배 해요체·노을 색·editorial 스킨·요약표 마무리·FAQ 4",
       "title": "국민행복카드 발급 방법 2026, 임신·출산 진료비 100만원 쓰는 법과 사용기한"
+    },
+    {
+      "id": 250,
+      "track": "life",
+      "keyword": "기후동행카드",
+      "slug": "climate-companion-pass-2026",
+      "status": "drafted",
+      "gate_pass": true,
+      "made_at": "2026-12-07",
+      "monthly_search_volume": "29210 (PC 4210 / 모바일 25000)",
+      "draft_path": "stock_drafts/climate-companion-pass-2026.md",
+      "style": "카드뉴스형·실수형 도입·단계 따라가기·질문+키워드 혼합 소제목·담백한 설명체·보라 색·본고딕·blueprint 스킨·한 줄 정리+문의 6개·목록형 관련 글",
+      "title": "기후동행카드 기후동행패스 요금과 환급 2026"
     }
   ],
   "backlog": {

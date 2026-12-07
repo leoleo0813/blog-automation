@@ -142,5 +142,17 @@
   "bullet": "동그라미 번호",
   "skin": "blueprint",
   "cards": "공책"
+ },
+ {
+  "slug": "climate-companion-pass-2026",
+  "at": "2026-12-07T11:18",
+  "layout": "체크리스트형",
+  "head": "괄호",
+  "color": "파랑",
+  "sep": "없음",
+  "quote": "따옴표",
+  "bullet": "대시",
+  "skin": "card",
+  "cards": "모눈 파랑"
  }
 ]
