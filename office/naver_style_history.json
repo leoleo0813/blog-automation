@@ -190,5 +190,29 @@
   "bullet": "점",
   "skin": "editorial",
   "cards": "칠판"
+ },
+ {
+  "slug": "mid-year-resignation-year-end-tax-2026",
+  "at": "2026-12-07T13:45",
+  "layout": "체크리스트형",
+  "head": "괄호",
+  "color": "보라",
+  "sep": "없음",
+  "quote": "막대",
+  "bullet": "동그라미 번호",
+  "skin": "blueprint",
+  "cards": "모눈 파랑"
+ },
+ {
+  "slug": "heating-cost-support-2026",
+  "at": "2026-12-07T14:58",
+  "layout": "단계 따라가기",
+  "head": "없음",
+  "color": "초록",
+  "sep": "선",
+  "quote": "굵은 줄",
+  "bullet": "화살표",
+  "skin": "card",
+  "cards": "공책"
  }
 ]

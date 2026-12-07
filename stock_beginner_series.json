@@ -4789,6 +4789,19 @@
       "draft_path": "stock_drafts/mid-year-resignation-year-end-tax-2026.md",
       "style": "가이드북형·실수형 도입·비교 중심·질문 소제목(번호 없음)·다정한 해요체·노을 색·본명조·card 스킨·체크리스트 마무리+FAQ 3개",
       "title": "중도퇴사 연말정산 5월 신고 방법"
+    },
+    {
+      "id": 256,
+      "track": "life",
+      "keyword": "난방비 지원",
+      "slug": "heating-cost-support-2026",
+      "status": "drafted",
+      "gate_pass": true,
+      "made_at": "2026-12-07",
+      "monthly_search_volume": "2150 (PC 460 / 모바일 1690)",
+      "draft_path": "stock_drafts/heating-cost-support-2026.md",
+      "style": "리포트형·대화형 도입·질문 사다리·옆자리 선배 해요체·숲 색·나눔명조·editorial 스킨·요약표 마무리+Q&A 4개",
+      "title": "난방비 지원 2026 종류 비교, 중복 되는 것 안 되는 것"
     }
   ],
   "backlog": {
