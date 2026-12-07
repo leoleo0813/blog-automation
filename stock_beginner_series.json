@@ -4737,6 +4737,19 @@
       "draft_path": "stock_drafts/vi-trigger-volatility-interruption.md",
       "style": "스토리형·숫자형 도입·질문 사다리·질문 위주 소제목·옆자리 선배 말투·바다 색·나눔고딕·clean 스킨·다음 단계 3단계+FAQ 4개·문장형 관련 글",
       "title": "VI 발동 뜻과 기준, 동적 3%·6% 정적 10%"
+    },
+    {
+      "id": 252,
+      "track": "life",
+      "keyword": "연말정산 IRP",
+      "slug": "year-end-tax-irp-contribution-2026",
+      "status": "drafted",
+      "gate_pass": true,
+      "made_at": "2026-12-07",
+      "monthly_search_volume": "880 (PC 340 / 모바일 540)",
+      "draft_path": "stock_drafts/year-end-tax-irp-contribution-2026.md",
+      "style": "매거진형·사례형 도입·사례 3개·키워드+질문 소제목·옆자리 선배 말투·숲 색·나눔명조·editorial 스킨·요약표 마무리+FAQ 4개(접기)·카드형 관련 글",
+      "title": "연말정산 IRP 12월 31일 전 얼마 넣나, 900만 원 한도 계산"
     }
   ],
   "backlog": {

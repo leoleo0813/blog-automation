@@ -154,5 +154,29 @@
   "bullet": "대시",
   "skin": "card",
   "cards": "모눈 파랑"
+ },
+ {
+  "slug": "spouse-deduction-income-limit-2026",
+  "at": "2026-12-07T11:41",
+  "layout": "요약 먼저",
+  "head": "네모",
+  "color": "청록",
+  "sep": "선",
+  "quote": "굵은 줄",
+  "bullet": "화살표",
+  "skin": "notebook",
+  "cards": "분홍 메모"
+ },
+ {
+  "slug": "year-end-tax-irp-contribution-2026",
+  "at": "2026-12-07T11:51",
+  "layout": "묻고 답하기",
+  "head": "삼각형",
+  "color": "먹색",
+  "sep": "긴 줄",
+  "quote": "인용",
+  "bullet": "체크",
+  "skin": "clean",
+  "cards": "크라프트"
  }
 ]
