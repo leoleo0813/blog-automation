@@ -4724,6 +4724,19 @@
       "draft_path": "stock_drafts/climate-companion-pass-2026.md",
       "style": "카드뉴스형·실수형 도입·단계 따라가기·질문+키워드 혼합 소제목·담백한 설명체·보라 색·본고딕·blueprint 스킨·한 줄 정리+문의 6개·목록형 관련 글",
       "title": "기후동행카드 기후동행패스 요금과 환급 2026"
+    },
+    {
+      "id": 251,
+      "track": "chart",
+      "keyword": "VI 발동",
+      "slug": "vi-trigger-volatility-interruption",
+      "status": "drafted",
+      "gate_pass": true,
+      "made_at": "2026-12-07",
+      "monthly_search_volume": "1800 (PC 390 / 모바일 1410)",
+      "draft_path": "stock_drafts/vi-trigger-volatility-interruption.md",
+      "style": "스토리형·숫자형 도입·질문 사다리·질문 위주 소제목·옆자리 선배 말투·바다 색·나눔고딕·clean 스킨·다음 단계 3단계+FAQ 4개·문장형 관련 글",
+      "title": "VI 발동 뜻과 기준, 동적 3%·6% 정적 10%"
     }
   ],
   "backlog": {
