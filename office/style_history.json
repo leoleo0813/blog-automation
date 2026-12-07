@@ -1,24 +1,5 @@
 [
  {
-  "slug": "cash-receipt-income-deduction-2026",
-  "at": "2026-12-01T14:31",
-  "layout": "가이드북형",
-  "skin": "card",
-  "toc": "목차 있음",
-  "related": "목록형",
-  "intro": "숫자형",
-  "flow": "비교 중심",
-  "heading": "키워드+질문",
-  "box": "둥근 상자",
-  "palette": "바다",
-  "font": "나눔명조",
-  "list_style": "목록 위주",
-  "ending": "한 줄 정리",
-  "qa": 5,
-  "figures": "단계+막대+비교",
-  "tone": "옆자리 선배"
- },
- {
   "slug": "credit-balance-meaning-margin-call",
   "at": "2026-12-02T08:14",
   "layout": "카드뉴스형",
@@ -553,5 +534,24 @@
   "qa": 3,
   "figures": "비교+단계+막대",
   "tone": "담백한 설명체"
+ },
+ {
+  "slug": "mid-year-resignation-year-end-tax-2026",
+  "at": "2026-12-07T13:45",
+  "layout": "가이드북형",
+  "skin": "card",
+  "toc": "목차 있음",
+  "related": "문장형",
+  "intro": "실수형",
+  "flow": "비교 중심",
+  "heading": "번호+질문",
+  "box": "점선 메모",
+  "palette": "노을",
+  "font": "본명조",
+  "list_style": "표 위주",
+  "ending": "체크리스트",
+  "qa": 5,
+  "figures": "막대+비교+단계",
+  "tone": "다정한 해요체"
  }
 ]
