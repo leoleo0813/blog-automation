@@ -316,5 +316,10 @@
     "at": "2026-12-09T09:29",
     "machine": "HK-QC-1-PC",
     "public_at": "2026-12-09 09:46"
+  },
+  "birth-credit-pension-2026": {
+    "mode": "private",
+    "at": "2026-12-09T09:51",
+    "machine": "HK-QC-1-PC"
   }
 }
