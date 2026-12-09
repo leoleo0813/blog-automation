@@ -214,5 +214,17 @@
   "bullet": "화살표",
   "skin": "card",
   "cards": "공책"
+ },
+ {
+  "slug": "birth-credit-pension-2026",
+  "at": "2026-12-09T09:41",
+  "layout": "요약 먼저",
+  "head": "번호",
+  "color": "청록",
+  "sep": "긴 줄",
+  "quote": "따옴표",
+  "bullet": "체크",
+  "skin": "notebook",
+  "cards": "분홍 메모"
  }
 ]
