@@ -312,8 +312,9 @@
     "public_at": "2026-12-07 15:04"
   },
   "take-profit-meaning-split-selling": {
-    "mode": "private",
+    "mode": "public",
     "at": "2026-12-09T09:29",
-    "machine": "HK-QC-1-PC"
+    "machine": "HK-QC-1-PC",
+    "public_at": "2026-12-09 09:46"
   }
 }
