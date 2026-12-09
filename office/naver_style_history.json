@@ -226,5 +226,17 @@
   "bullet": "체크",
   "skin": "notebook",
   "cards": "분홍 메모"
+ },
+ {
+  "slug": "reduced-work-hours-childcare-pay-2026",
+  "at": "2026-12-09T09:54",
+  "layout": "사례로 풀기",
+  "head": "삼각형",
+  "color": "주황",
+  "sep": "마름모",
+  "quote": "인용",
+  "bullet": "대시",
+  "skin": "clean",
+  "cards": "크라프트"
  }
 ]
