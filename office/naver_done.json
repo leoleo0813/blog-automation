@@ -150,5 +150,9 @@
   "heating-cost-support-2026": {
     "at": "2026-12-07T15:04:51+09:00",
     "machine": "HK-QC-1-PC"
+  },
+  "reduced-work-hours-childcare-pay-2026": {
+    "at": "2026-12-09T11:06:42+09:00",
+    "machine": "HK-QC-1-PC"
   }
 }
