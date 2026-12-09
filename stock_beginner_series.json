@@ -4802,6 +4802,19 @@
       "draft_path": "stock_drafts/heating-cost-support-2026.md",
       "style": "리포트형·대화형 도입·질문 사다리·옆자리 선배 해요체·숲 색·나눔명조·editorial 스킨·요약표 마무리+Q&A 4개",
       "title": "난방비 지원 2026 종류 비교, 중복 되는 것 안 되는 것"
+    },
+    {
+      "id": 257,
+      "track": "chart",
+      "keyword": "익절",
+      "slug": "take-profit-meaning-split-selling",
+      "status": "drafted",
+      "gate_pass": true,
+      "made_at": "2026-12-09",
+      "monthly_search_volume": "1950 (PC 480 / 모바일 1470)",
+      "draft_path": "stock_drafts/take-profit-meaning-split-selling.md",
+      "style": "카드뉴스형·질문형 도입·사례 3개·해요체·보라색·blueprint 스킨·한 줄 정리 마무리+Q&A 6개",
+      "title": "익절 뜻과 분할 익절 계산, 세금 빼면 얼마 남나"
     }
   ],
   "backlog": {
