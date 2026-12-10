@@ -334,5 +334,10 @@
     "at": "2026-12-10T13:32",
     "machine": "HK-QC-1-PC",
     "public_at": "2026-12-10 14:22"
+  },
+  "nhis-premium-refund-2026": {
+    "mode": "private",
+    "at": "2026-12-10T14:30",
+    "machine": "HK-QC-1-PC"
   }
 }
