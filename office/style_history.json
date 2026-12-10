@@ -1,24 +1,5 @@
 [
  {
-  "slug": "copayment-cap-refund-2026",
-  "at": "2026-12-02T12:00",
-  "layout": "가이드북형",
-  "skin": "blueprint",
-  "toc": "목차 없음",
-  "related": "목록형",
-  "intro": "사례형",
-  "flow": "질문 사다리",
-  "heading": "번호+질문",
-  "box": "둥근 상자",
-  "palette": "먹색",
-  "font": "본명조",
-  "list_style": "목록 위주",
-  "ending": "요약표",
-  "qa": 6,
-  "figures": "비교+단계+막대",
-  "tone": "담백한 설명체"
- },
- {
   "slug": "national-employment-support-2026",
   "at": "2026-12-02T12:09",
   "layout": "스토리형",
@@ -553,5 +534,24 @@
   "qa": 5,
   "figures": "막대+비교+단계",
   "tone": "담백한 설명체"
+ },
+ {
+  "slug": "bonus-issue-free-shares-ex-rights",
+  "at": "2026-12-10T13:27",
+  "layout": "리포트형",
+  "skin": "editorial",
+  "toc": "목차 없음",
+  "related": "카드형",
+  "intro": "사례형",
+  "flow": "비교 중심",
+  "heading": "키워드+질문",
+  "box": "그림자 카드",
+  "palette": "바다",
+  "font": "나눔명조",
+  "list_style": "목록 위주",
+  "ending": "요약표",
+  "qa": 4,
+  "figures": "단계+막대+비교",
+  "tone": "옆자리 선배"
  }
 ]
