@@ -4854,6 +4854,19 @@
       "draft_path": "stock_drafts/bonus-issue-free-shares-ex-rights.md",
       "style": "리포트형·사례형 도입·비교 중심·해요체·바다색·editorial 스킨·결론 상자 뒤 FAQ 4개",
       "title": "무상증자 뜻과 권리락 기준가 계산"
+    },
+    {
+      "id": 261,
+      "track": "life",
+      "keyword": "건강보험료 환급금",
+      "slug": "nhis-premium-refund-2026",
+      "status": "drafted",
+      "gate_pass": true,
+      "made_at": "2026-12-10",
+      "monthly_search_volume": "3300 (PC 900 / 모바일 2400)",
+      "draft_path": "stock_drafts/nhis-premium-refund-2026.md",
+      "style": "한눈요약형·질문형 도입·사례 3개·해요체·보라·blueprint 스킨·끝에 FAQ 6개(접기)",
+      "title": "건강보험료 환급금 조회 2026, 3년 지나면 사라져요 신청 방법과 계좌 미리 등록"
     }
   ],
   "backlog": {

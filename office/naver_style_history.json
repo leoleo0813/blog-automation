@@ -238,5 +238,17 @@
   "bullet": "대시",
   "skin": "clean",
   "cards": "크라프트"
+ },
+ {
+  "slug": "nhis-premium-refund-2026",
+  "at": "2026-12-10T14:25",
+  "layout": "표 먼저",
+  "head": "네모",
+  "color": "파랑",
+  "sep": "점",
+  "quote": "막대",
+  "bullet": "동그라미 번호",
+  "skin": "editorial",
+  "cards": "모눈 파랑"
  }
 ]

@@ -1,24 +1,5 @@
 [
  {
-  "slug": "national-employment-support-2026",
-  "at": "2026-12-02T12:09",
-  "layout": "스토리형",
-  "skin": "clean",
-  "toc": "목차 있음",
-  "related": "문장형",
-  "intro": "실수형",
-  "flow": "사례 3개",
-  "heading": "질문 위주",
-  "box": "제목 띠 상자",
-  "palette": "숲",
-  "font": "기본(스킨 글꼴)",
-  "list_style": "표 위주",
-  "ending": "체크리스트",
-  "qa": 4,
-  "figures": "단계+막대+비교",
-  "tone": "다정한 해요체"
- },
- {
   "slug": "first-meeting-voucher-2026",
   "at": "2026-12-02T13:39",
   "layout": "카드뉴스형",
@@ -553,5 +534,24 @@
   "qa": 4,
   "figures": "단계+막대+비교",
   "tone": "옆자리 선배"
+ },
+ {
+  "slug": "nhis-premium-refund-2026",
+  "at": "2026-12-10T14:25",
+  "layout": "한눈요약형",
+  "skin": "blueprint",
+  "toc": "목차 있음",
+  "related": "문장형",
+  "intro": "질문형",
+  "flow": "사례 3개",
+  "heading": "질문 위주",
+  "box": "둥근 상자",
+  "palette": "보라",
+  "font": "기본(스킨 글꼴)",
+  "list_style": "문단 위주",
+  "ending": "한 줄 정리",
+  "qa": 6,
+  "figures": "막대+단계",
+  "tone": "다정한 해요체"
  }
 ]
