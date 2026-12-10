@@ -328,5 +328,10 @@
     "at": "2026-12-09T10:00",
     "machine": "HK-QC-1-PC",
     "public_at": "2026-12-09 11:01"
+  },
+  "bonus-issue-free-shares-ex-rights": {
+    "mode": "private",
+    "at": "2026-12-10T13:32",
+    "machine": "HK-QC-1-PC"
   }
 }
