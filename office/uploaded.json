@@ -372,8 +372,9 @@
     "public_at": "2026-12-11 11:44"
   },
   "dc-pension-year-end-tax-2026": {
-    "mode": "private",
+    "mode": "public",
     "at": "2026-12-11T11:50",
-    "machine": "HK-QC-1-PC"
+    "machine": "HK-QC-1-PC",
+    "public_at": "2026-12-11 11:53"
   }
 }
