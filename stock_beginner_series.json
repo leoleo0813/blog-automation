@@ -4997,6 +4997,19 @@
    "draft_path": "stock_drafts/jeonse-guarantee-fee-support-2026.md",
    "style": "대화형·단계 따라가기·담백한 설명체·forest·card 스킨·Q&A 3개",
    "title": "전세보증금 반환보증 가입 조건과 보증료 환급 2026"
+  },
+  {
+   "id": 272,
+   "track": "chart",
+   "keyword": "투자주의종목",
+   "slug": "investment-caution-stock-designation-2026",
+   "status": "drafted",
+   "gate_pass": true,
+   "made_at": "2026-12-11",
+   "monthly_search_volume": "620 (PC 110 / 모바일 510)",
+   "draft_path": "stock_drafts/investment-caution-stock-designation-2026.md",
+   "style": "매거진형·사례형 도입·결론 먼저·옆자리 선배·charcoal·blueprint 스킨·FAQ 5개 접기",
+   "title": "투자주의종목 지정 조건, 소수계좌 거래집중이란"
   }
  ],
  "backlog": {
