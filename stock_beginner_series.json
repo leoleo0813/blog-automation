@@ -4984,6 +4984,19 @@
    "draft_path": "stock_drafts/sickness-benefit-pilot-2026.md",
    "style": "한눈요약형·사례형 도입·결론 먼저·옆자리 선배 해요체·plum·blueprint 스킨·Q&A 5개",
    "title": "상병수당 2026, 하루 49,540원 대기 7일 후 최대 150일 신청 조건과 계산"
+  },
+  {
+   "id": 271,
+   "track": "life",
+   "keyword": "전세보증금 반환보증",
+   "slug": "jeonse-guarantee-fee-support-2026",
+   "status": "drafted",
+   "gate_pass": true,
+   "made_at": "2026-12-11",
+   "monthly_search_volume": "3790 (PC 1140 / 모바일 2650)",
+   "draft_path": "stock_drafts/jeonse-guarantee-fee-support-2026.md",
+   "style": "대화형·단계 따라가기·담백한 설명체·forest·card 스킨·Q&A 3개",
+   "title": "전세보증금 반환보증 가입 조건과 보증료 환급 2026"
   }
  ],
  "backlog": {

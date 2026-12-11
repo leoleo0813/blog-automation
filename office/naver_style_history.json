@@ -346,5 +346,17 @@
   "bullet": "점",
   "skin": "editorial",
   "cards": "공책"
+ },
+ {
+  "slug": "jeonse-guarantee-fee-support-2026",
+  "at": "2026-12-11T13:42",
+  "layout": "요약 먼저",
+  "head": "없음",
+  "color": "청록",
+  "sep": "없음",
+  "quote": "인용",
+  "bullet": "체크",
+  "skin": "clean",
+  "cards": "모눈 파랑"
  }
 ]
