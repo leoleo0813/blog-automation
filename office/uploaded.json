@@ -382,5 +382,10 @@
     "at": "2026-12-11T13:17",
     "machine": "HK-QC-1-PC",
     "public_at": "2026-12-11 13:17"
+  },
+  "penny-stock-delisting-1000won-2026": {
+    "mode": "private",
+    "at": "2026-12-11T13:25",
+    "machine": "HK-QC-1-PC"
   }
 }
