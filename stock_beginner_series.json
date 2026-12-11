@@ -4880,6 +4880,19 @@
       "draft_path": "stock_drafts/year-end-tax-amended-claim-2026.md",
       "style": "매거진형·숫자형 도입·질문 사다리·담백한 설명체·charcoal·card 스킨·FAQ 5개(접기)",
       "title": "연말정산 경정청구 방법, 5년 안에 놓친 공제 돌려받는 순서와 5월 신고와의 차이"
+    },
+    {
+      "id": 263,
+      "track": "chart",
+      "keyword": "시간외단일가",
+      "slug": "after-hours-single-price-ended-2026",
+      "status": "drafted",
+      "gate_pass": true,
+      "made_at": "2026-12-11",
+      "monthly_search_volume": "730 (PC 180 / 모바일 550)",
+      "draft_path": "stock_drafts/after-hours-single-price-ended-2026.md",
+      "style": "가이드북형·실수형 도입·비교 중심·옆자리 선배·navy·editorial 스킨·FAQ 3개",
+      "title": "시간외단일가 폐지, 애프터마켓 16~20시 달라진 점"
     }
   ],
   "backlog": {

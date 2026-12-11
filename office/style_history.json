@@ -1,24 +1,5 @@
 [
  {
-  "slug": "special-copay-exemption-2026",
-  "at": "2026-12-02T15:16",
-  "layout": "한눈요약형",
-  "skin": "blueprint",
-  "toc": "목차 있음",
-  "related": "목록형",
-  "intro": "대화형",
-  "flow": "질문 사다리",
-  "heading": "번호+질문",
-  "box": "그림자 카드",
-  "palette": "먹색",
-  "font": "본고딕",
-  "list_style": "문단 위주",
-  "ending": "요약표",
-  "qa": 6,
-  "figures": "막대+비교+단계",
-  "tone": "담백한 설명체"
- },
- {
   "slug": "long-term-care-grade-2026",
   "at": "2026-12-03T13:00",
   "layout": "가이드북형",
@@ -553,5 +534,24 @@
   "qa": 5,
   "figures": "비교+단계+막대",
   "tone": "담백한 설명체"
+ },
+ {
+  "slug": "after-hours-single-price-ended-2026",
+  "at": "2026-12-11T11:17",
+  "layout": "가이드북형",
+  "skin": "editorial",
+  "toc": "목차 없음",
+  "related": "카드형",
+  "intro": "실수형",
+  "flow": "비교 중심",
+  "heading": "키워드+질문",
+  "box": "그림자 카드",
+  "palette": "바다",
+  "font": "나눔고딕",
+  "list_style": "목록 위주",
+  "ending": "요약표",
+  "qa": 4,
+  "figures": "단계+막대+비교",
+  "tone": "옆자리 선배"
  }
 ]
