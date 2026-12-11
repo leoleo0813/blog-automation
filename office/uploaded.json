@@ -342,8 +342,9 @@
     "public_at": "2026-12-10 14:31"
   },
   "year-end-tax-amended-claim-2026": {
-    "mode": "private",
+    "mode": "public",
     "at": "2026-12-11T11:13",
-    "machine": "HK-QC-1-PC"
+    "machine": "HK-QC-1-PC",
+    "public_at": "2026-12-11 11:14"
   }
 }
