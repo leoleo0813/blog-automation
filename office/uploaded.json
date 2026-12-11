@@ -348,8 +348,9 @@
     "public_at": "2026-12-11 11:14"
   },
   "after-hours-single-price-ended-2026": {
-    "mode": "private",
+    "mode": "public",
     "at": "2026-12-11T11:24",
-    "machine": "HK-QC-1-PC"
+    "machine": "HK-QC-1-PC",
+    "public_at": "2026-12-11 11:25"
   }
 }
