@@ -4893,6 +4893,19 @@
       "draft_path": "stock_drafts/after-hours-single-price-ended-2026.md",
       "style": "가이드북형·실수형 도입·비교 중심·옆자리 선배·navy·editorial 스킨·FAQ 3개",
       "title": "시간외단일가 폐지, 애프터마켓 16~20시 달라진 점"
+    },
+    {
+      "id": 264,
+      "track": "life",
+      "keyword": "건강보험 임의계속가입",
+      "slug": "health-insurance-voluntary-continuation-2026",
+      "status": "drafted",
+      "gate_pass": true,
+      "made_at": "2026-12-11",
+      "monthly_search_volume": "5370 (PC 1450 / 모바일 3920)",
+      "draft_path": "stock_drafts/health-insurance-voluntary-continuation-2026.md",
+      "style": "한눈요약형·질문형 도입·사례 3개·담백한 설명체·forest·blueprint 스킨·FAQ 6개",
+      "title": "건강보험 임의계속가입, 퇴직 후 최대 36개월 신청 마감과 보험료"
     }
   ],
   "backlog": {

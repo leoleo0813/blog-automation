@@ -274,5 +274,17 @@
   "bullet": "점",
   "skin": "notebook",
   "cards": "칠판"
+ },
+ {
+  "slug": "health-insurance-voluntary-continuation-2026",
+  "at": "2026-12-11T11:28",
+  "layout": "체크리스트형",
+  "head": "Q",
+  "color": "청록",
+  "sep": "긴 줄",
+  "quote": "전구",
+  "bullet": "대시",
+  "skin": "clean",
+  "cards": "크라프트"
  }
 ]
