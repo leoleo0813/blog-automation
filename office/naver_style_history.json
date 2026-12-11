@@ -310,5 +310,29 @@
   "bullet": "체크",
   "skin": "card",
   "cards": "분홍 메모"
+ },
+ {
+  "slug": "early-reemployment-allowance-2026",
+  "at": "2026-12-11T11:52",
+  "layout": "묻고 답하기",
+  "head": "체크",
+  "color": "보라",
+  "sep": "마름모",
+  "quote": "굵은 줄",
+  "bullet": "화살표",
+  "skin": "notebook",
+  "cards": "칠판"
+ },
+ {
+  "slug": "maternity-leave-pay-2026",
+  "at": "2026-12-11T13:14",
+  "layout": "표 먼저",
+  "head": "괄호",
+  "color": "빨강",
+  "sep": "선",
+  "quote": "전구",
+  "bullet": "대시",
+  "skin": "blueprint",
+  "cards": "크라프트"
  }
 ]
