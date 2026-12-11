@@ -286,5 +286,17 @@
   "bullet": "대시",
   "skin": "clean",
   "cards": "크라프트"
+ },
+ {
+  "slug": "youth-jeonse-loan-2026",
+  "at": "2026-12-11T11:36",
+  "layout": "사례로 풀기",
+  "head": "삼각형",
+  "color": "먹색",
+  "sep": "점",
+  "quote": "막대",
+  "bullet": "동그라미 번호",
+  "skin": "editorial",
+  "cards": "모눈 파랑"
  }
 ]
