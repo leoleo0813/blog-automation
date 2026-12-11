@@ -352,5 +352,10 @@
     "at": "2026-12-11T11:24",
     "machine": "HK-QC-1-PC",
     "public_at": "2026-12-11 11:25"
+  },
+  "health-insurance-voluntary-continuation-2026": {
+    "mode": "private",
+    "at": "2026-12-11T11:35",
+    "machine": "HK-QC-1-PC"
   }
 }
