@@ -388,5 +388,10 @@
     "at": "2026-12-11T13:25",
     "machine": "HK-QC-1-PC",
     "public_at": "2026-12-11 13:26"
+  },
+  "sickness-benefit-pilot-2026": {
+    "mode": "private",
+    "at": "2026-12-11T13:37",
+    "machine": "HK-QC-1-PC"
   }
 }
