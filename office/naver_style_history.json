@@ -250,5 +250,29 @@
   "bullet": "동그라미 번호",
   "skin": "editorial",
   "cards": "모눈 파랑"
+ },
+ {
+  "slug": "year-end-tax-amended-claim-2026",
+  "at": "2026-12-11T11:00",
+  "layout": "이야기형",
+  "head": "없음",
+  "color": "초록",
+  "sep": "없음",
+  "quote": "굵은 줄",
+  "bullet": "화살표",
+  "skin": "blueprint",
+  "cards": "공책"
+ },
+ {
+  "slug": "year-end-tax-amended-claim-2026",
+  "at": "2026-12-11T11:03",
+  "layout": "묻고 답하기",
+  "head": "체크",
+  "color": "보라",
+  "sep": "선",
+  "quote": "따옴표",
+  "bullet": "점",
+  "skin": "notebook",
+  "cards": "칠판"
  }
 ]

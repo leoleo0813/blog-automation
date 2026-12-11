@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760">
+<rect width="1200" height="760" fill="#fbefea"/>
+<rect x="40" y="36" width="1120" height="130" rx="40" fill="#ffffff"/>
+<text x="600" y="104" font-family="Jua" font-size="50" font-weight="400" fill="#4e2310" text-anchor="middle" >연 환급액별 5년 합계</text>
+<text x="600" y="146" font-family="Jua" font-size="28" font-weight="400" fill="#863d1c" text-anchor="middle" >가정 예시, 실제와 다를 수 있어요</text>
+<rect x="40" y="210" width="357" height="450" rx="32" fill="#ffffff"/>
+<text x="74" y="268" font-family="Jua" font-size="32" font-weight="400" fill="#863d1c" text-anchor="start" >연 12만원</text>
+<text x="74" y="478" font-family="Jua" font-size="72" font-weight="400" fill="#4e2310" text-anchor="start" >60만원</text>
+<rect x="74" y="616" width="289" height="14" rx="7" fill="#f5d1c0"/>
+<rect x="74" y="616" width="69" height="14" rx="7" fill="#e0662f"/>
+<text x="363" y="268" font-family="Jua" font-size="24" font-weight="400" fill="#863d1c" text-anchor="end" >60만원</text>
+<rect x="421" y="210" width="357" height="450" rx="32" fill="#ffffff"/>
+<text x="455" y="268" font-family="Jua" font-size="32" font-weight="400" fill="#863d1c" text-anchor="start" >연 30만원</text>
+<text x="455" y="478" font-family="Jua" font-size="72" font-weight="400" fill="#4e2310" text-anchor="start" >150만원</text>
+<rect x="455" y="616" width="289" height="14" rx="7" fill="#f5d1c0"/>
+<rect x="455" y="616" width="174" height="14" rx="7" fill="#e0662f"/>
+<text x="745" y="268" font-family="Jua" font-size="24" font-weight="400" fill="#863d1c" text-anchor="end" >150만원</text>
+<rect x="803" y="210" width="357" height="450" rx="32" fill="#ffffff"/>
+<text x="837" y="268" font-family="Jua" font-size="32" font-weight="400" fill="#863d1c" text-anchor="start" >연 50만원</text>
+<text x="837" y="478" font-family="Jua" font-size="72" font-weight="400" fill="#4e2310" text-anchor="start" >250만원</text>
+<rect x="837" y="616" width="289" height="14" rx="7" fill="#f5d1c0"/>
+<rect x="837" y="616" width="289" height="14" rx="7" fill="#e0662f"/>
+<text x="1126" y="268" font-family="Jua" font-size="24" font-weight="400" fill="#863d1c" text-anchor="end" >250만원</text>
+<text x="64" y="732" font-family="Jua" font-size="21" font-weight="400" fill="#863d1c" text-anchor="start" >자료: 산수 계산 예시(가정)</text>
+<text x="1136" y="732" font-family="Jua" font-size="21" font-weight="500" fill="#863d1c" text-anchor="end" >나도!지식 한입만</text>
+</svg>

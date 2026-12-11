@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900">
+<rect width="1200" height="900" fill="#fbefea"/>
+<circle cx="1050" cy="150" r="220" fill="#f2c1ab"/>
+<circle cx="160" cy="820" r="160" fill="#f5d1c0"/>
+<rect x="90" y="190" width="1020" height="520" rx="60" fill="#ffffff"/>
+<text x="600" y="340" font-family="Jua" font-size="104" font-weight="400" fill="#4e2310" text-anchor="middle" >연말정산</text>
+<text x="600" y="484" font-family="Jua" font-size="104" font-weight="400" fill="#e0662f" text-anchor="middle" >경정청구</text>
+<rect x="423" y="610" width="354" height="64" rx="32" fill="#e0662f"/>
+<text x="600" y="655" font-family="Jua" font-size="38" font-weight="400" fill="#ffffff" text-anchor="middle" >5년 안이면 가능</text>
+<text x="600" y="830" font-family="Jua" font-size="30" font-weight="400" fill="#863d1c" text-anchor="middle" >나도!지식 한입만</text>
+</svg>
