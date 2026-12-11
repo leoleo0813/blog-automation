@@ -4932,6 +4932,19 @@
    "draft_path": "stock_drafts/spac-merger-listing-2026.md",
    "style": "리포트형·숫자형 도입·단계 따라가기·다정한 해요체·plum·clean 스킨·Q&A 3개",
    "title": "스팩 뜻과 합병 구조 2026"
+  },
+  {
+   "id": 267,
+   "track": "life",
+   "keyword": "연말정산 퇴직연금",
+   "slug": "dc-pension-year-end-tax-2026",
+   "status": "drafted",
+   "gate_pass": true,
+   "made_at": "2026-12-11",
+   "monthly_search_volume": "200 (PC 120 / 모바일 80)",
+   "draft_path": "stock_drafts/dc-pension-year-end-tax-2026.md",
+   "style": "가이드북형·대화형 도입·결론 먼저·담백한 설명체·charcoal·editorial 스킨·Q&A 4개",
+   "title": "연말정산 퇴직연금 900만 원, 내가 넣은 돈만 공제"
   }
  ],
  "backlog": {

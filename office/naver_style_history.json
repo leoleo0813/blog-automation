@@ -298,5 +298,17 @@
   "bullet": "동그라미 번호",
   "skin": "editorial",
   "cards": "모눈 파랑"
+ },
+ {
+  "slug": "dc-pension-year-end-tax-2026",
+  "at": "2026-12-11T11:46",
+  "layout": "이야기형",
+  "head": "없음",
+  "color": "초록",
+  "sep": "없음",
+  "quote": "인용",
+  "bullet": "체크",
+  "skin": "card",
+  "cards": "분홍 메모"
  }
 ]
