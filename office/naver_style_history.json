@@ -334,5 +334,17 @@
   "bullet": "대시",
   "skin": "blueprint",
   "cards": "크라프트"
+ },
+ {
+  "slug": "sickness-benefit-pilot-2026",
+  "at": "2026-12-11T13:35",
+  "layout": "단계 따라가기",
+  "head": "삼각형",
+  "color": "파랑",
+  "sep": "점",
+  "quote": "따옴표",
+  "bullet": "점",
+  "skin": "editorial",
+  "cards": "공책"
  }
 ]
