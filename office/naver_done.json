@@ -158,5 +158,9 @@
   "birth-credit-pension-2026": {
     "at": "2026-12-09T11:08:04+09:00",
     "machine": "HK-QC-1-PC"
+  },
+  "nhis-premium-refund-2026": {
+    "at": "2026-12-11T10:59:23+09:00",
+    "machine": "HK-QC-1-PC"
   }
 }
