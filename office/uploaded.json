@@ -396,8 +396,9 @@
     "public_at": "2026-12-11 13:38"
   },
   "jeonse-guarantee-fee-support-2026": {
-    "mode": "private",
+    "mode": "public",
     "at": "2026-12-11T13:50",
-    "machine": "HK-QC-1-PC"
+    "machine": "HK-QC-1-PC",
+    "public_at": "2026-12-11 13:50"
   }
 }
