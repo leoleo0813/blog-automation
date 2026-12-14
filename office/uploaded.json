@@ -420,8 +420,9 @@
     "public_at": "2026-12-14 09:59"
   },
   "foreign-net-buying-meaning-krx": {
-    "mode": "private",
+    "mode": "public",
     "at": "2026-12-14T10:05",
-    "machine": "HK-QC-1-PC"
+    "machine": "HK-QC-1-PC",
+    "public_at": "2026-12-14 10:06"
   }
 }
