@@ -1,17 +1,5 @@
 [
  {
-  "slug": "special-copay-exemption-2026",
-  "at": "2026-12-02T15:17",
-  "layout": "단계 따라가기",
-  "head": "괄호",
-  "color": "빨강",
-  "sep": "마름모",
-  "quote": "막대",
-  "bullet": "화살표",
-  "skin": "clean",
-  "cards": "모눈 파랑"
- },
- {
   "slug": "long-term-care-grade-2026",
   "at": "2026-12-03T13:01",
   "layout": "표 먼저",
@@ -358,5 +346,17 @@
   "bullet": "화살표",
   "skin": "notebook",
   "cards": "칠판"
+ },
+ {
+  "slug": "silson24-claim-guide-2026",
+  "at": "2026-12-14T11:30",
+  "layout": "표 먼저",
+  "head": "네모",
+  "color": "파랑",
+  "sep": "마름모",
+  "quote": "따옴표",
+  "bullet": "점",
+  "skin": "editorial",
+  "cards": "크라프트"
  }
 ]
