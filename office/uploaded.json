@@ -412,5 +412,10 @@
     "at": "2026-12-14T09:20",
     "machine": "HK-QC-1-PC",
     "public_at": "2026-12-14 09:20"
+  },
+  "newborn-special-loan-2026": {
+    "mode": "private",
+    "at": "2026-12-14T09:56",
+    "machine": "HK-QC-1-PC"
   }
 }
