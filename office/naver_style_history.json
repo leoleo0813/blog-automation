@@ -1,17 +1,5 @@
 [
  {
-  "slug": "national-pension-voluntary-enrollment-2026",
-  "at": "2026-12-03T13:12",
-  "layout": "묻고 답하기",
-  "head": "삼각형",
-  "color": "주황",
-  "sep": "없음",
-  "quote": "따옴표",
-  "bullet": "점",
-  "skin": "blueprint",
-  "cards": "분홍 메모"
- },
- {
   "slug": "youth-tomorrow-savings-account-2026",
   "at": "2026-12-03T13:50",
   "layout": "체크리스트형",
@@ -358,5 +346,17 @@
   "bullet": "대시",
   "skin": "blueprint",
   "cards": "공책"
+ },
+ {
+  "slug": "youth-culture-pass-2027",
+  "at": "2026-12-15T16:17",
+  "layout": "단계 따라가기",
+  "head": "Q",
+  "color": "주황",
+  "sep": "없음",
+  "quote": "막대",
+  "bullet": "동그라미 번호",
+  "skin": "clean",
+  "cards": "분홍 메모"
  }
 ]

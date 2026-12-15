@@ -5086,6 +5086,19 @@
       "monthly_search_volume": "630 (PC 180 / 모바일 450)",
       "draft_path": "stock_drafts/stock-lending-balance-meaning-2026.md",
       "style": "리포트형·숫자형 도입·editorial 스킨·숲 팔레트·charcoal 테마·그림 3장(steps/bars/compare)"
+    },
+    {
+      "id": 279,
+      "track": "life",
+      "keyword": "청년 문화패스",
+      "slug": "youth-culture-pass-2027",
+      "status": "drafted",
+      "gate_pass": true,
+      "made_at": "2026-12-15",
+      "monthly_search_volume": "45620 (PC 4920 / 모바일 40700)",
+      "draft_path": "stock_drafts/youth-culture-pass-2027.md",
+      "style": "대화형·사례형 도입·사례 3개·먹색 팔레트·본명조·blueprint 스킨·navy 테마·그림 2장(bars/steps)",
+      "title": "청년 문화패스 2027, 19~34세 수도권 10만·비수도권 15만 원"
     }
   ],
   "backlog": {
