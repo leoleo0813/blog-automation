@@ -1,17 +1,5 @@
 [
  {
-  "slug": "long-term-care-grade-2026",
-  "at": "2026-12-03T13:01",
-  "layout": "표 먼저",
-  "head": "네모",
-  "color": "초록",
-  "sep": "점",
-  "quote": "인용",
-  "bullet": "대시",
-  "skin": "card",
-  "cards": "칠판"
- },
- {
   "slug": "national-pension-voluntary-enrollment-2026",
   "at": "2026-12-03T13:12",
   "layout": "묻고 답하기",
@@ -358,5 +346,17 @@
   "bullet": "점",
   "skin": "editorial",
   "cards": "크라프트"
+ },
+ {
+  "slug": "youth-housing-dream-account-2026",
+  "at": "2026-12-15T14:52",
+  "layout": "요약 먼저",
+  "head": "없음",
+  "color": "보라",
+  "sep": "점",
+  "quote": "인용",
+  "bullet": "대시",
+  "skin": "blueprint",
+  "cards": "공책"
  }
 ]
