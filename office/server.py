@@ -317,7 +317,7 @@ def naver_packs():
         return out
     try:   # AI 오피스가 만든 글(made_at 있음)만 — 예전 묶음은 이미 직접 올렸다
         items = json.loads((ROOT / 'stock_beginner_series.json').read_text(encoding='utf-8'))['items']
-        order = {i['slug']: int(i.get('id') or 0) for i in items if i.get('made_at')}
+        order = {i['slug']: int(i.get('id') or 0) for i in items if i.get('made_at') and i.get('slug')}
     except Exception:
         order = {}
     for d in PACKS.iterdir():
@@ -422,7 +422,9 @@ def board():
     for i in items:
         if not i.get('made_at'):
             continue
-        s_ = i['slug']
+        s_ = i.get('slug')
+        if not s_:   # 작성 중(slug 아직 없음)
+            continue
         if s_ in sch:
             at = sch[s_].get('at', '')
             tis = ('공개됨', at) if at <= t_now else ('예약', at)
@@ -450,7 +452,7 @@ def status_payload():
                   'quiet_sec': int(time.time() - last_line['at']) if job['phase'] != 'idle' else 0}
     st['board'] = board()
     packs = naver_packs()
-    st['naver'] = [{'slug': x['slug'], 'title': x['title']} for x in packs]
+    st['naver'] = [{'slug': x['slug'], 'title': x.get('title', x['slug'])} for x in packs]
     nd = naver_done()
     if packs:
         st['members']['naver'] = {'state': 'working', 'task': f'네이버에 올릴 글 {len(packs)}편 준비됨 — 주인님 붙여넣기 대기',

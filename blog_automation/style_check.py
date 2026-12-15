@@ -74,7 +74,7 @@ def main():
         fails.append(f'설계서의 레이아웃 부품({want})이 본문에 없음 — 설계서의 부품 HTML을 그대로 넣을 것')
     # 2) 직전 3편과 비교
     items = json.loads((ROOT / 'stock_beginner_series.json').read_text(encoding='utf-8'))['items']
-    prev = [i['slug'] for i in items if i.get('made_at') and i['slug'] != slug][-3:]
+    prev = [i['slug'] for i in items if i.get('made_at') and i.get('slug') and i['slug'] != slug][-3:]
     me = features(html)
     for ps in prev:
         p = draft_path(ps)

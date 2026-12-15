@@ -45,20 +45,21 @@ def save(st):
 
 def counts():
     d = json.loads(SERIES.read_text(encoding='utf-8'))
-    items = d['items']
+    # slug·title이 아직 없는 '작성 중' 항목(기획이 키워드만 적어 둔 상태)은 현황에서 건너뛴다
+    items = [i for i in d['items'] if isinstance(i, dict) and i.get('slug')]
     pub = [i for i in items if i.get('status') == 'published']
     today = datetime.now(KST).strftime('%Y-%m-%d')
     made_today = sum(1 for i in items if str(i.get('made_at', '')).startswith(today))   # 모든 PC 공통(저장소 기록)
-    new = [i for i in items if isinstance(i['id'], int) and i['id'] >= 194]
+    new = [i for i in items if str(i.get('id', '')).isdigit() and int(i['id']) >= 194]
     waiting = [i for i in new if i.get('status') != 'published']
     last = items[-1]
     recent = [i.get('track') for i in items[-2:]]
     nxt = 'chart' if recent == ['life', 'life'] else 'life'   # 생활정보:차트 = 2:1
     return {
         'published': len(pub), 'total': len(items), 'made_today': made_today, 'waiting_upload': len(waiting),
-        'last': {'id': last['id'], 'title': last['title'], 'track': last.get('track')},
+        'last': {'id': last.get('id'), 'title': last.get('title', last.get('slug', '')), 'track': last.get('track')},
         'next_track': nxt,
-        'recent': [{'id': i['id'], 'title': i['title'], 'track': i.get('track'), 'status': i.get('status')}
+        'recent': [{'id': i.get('id'), 'title': i.get('title', i.get('slug', '')), 'track': i.get('track'), 'status': i.get('status')}
                    for i in reversed(items[-6:])],
     }
 
