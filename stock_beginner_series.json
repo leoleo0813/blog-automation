@@ -5075,6 +5075,17 @@
       "draft_path": "stock_drafts/youth-housing-dream-account-2026.md",
       "style": "매거진형·숫자형 도입·질문 소제목 8개·해요체·navy 테마·clean 스킨·Q&A 6개 접기",
       "title": "청년주택드림 청약통장 2026, 소득 7천만 원 완화 발표와 최대 4.5% 금리"
+    },
+    {
+      "id": 278,
+      "track": "chart",
+      "keyword": "대차잔고",
+      "status": "drafted",
+      "gate_pass": true,
+      "made_at": "2026-12-15",
+      "monthly_search_volume": "630 (PC 180 / 모바일 450)",
+      "draft_path": "stock_drafts/stock-lending-balance-meaning-2026.md",
+      "style": "리포트형·숫자형 도입·editorial 스킨·숲 팔레트·charcoal 테마·그림 3장(steps/bars/compare)"
     }
   ],
   "backlog": {
