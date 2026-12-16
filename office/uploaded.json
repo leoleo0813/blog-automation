@@ -443,8 +443,9 @@
     "machine": "HK-QC-1-PC"
   },
   "senior-job-2027-application": {
-    "mode": "private",
+    "mode": "public",
     "at": "2026-12-16T09:29",
-    "machine": "HK-QC-1-PC"
+    "machine": "HK-QC-1-PC",
+    "public_at": "2026-12-16 09:30"
   }
 }
