@@ -5112,6 +5112,19 @@
       "draft_path": "stock_drafts/senior-job-2027-application.md",
       "style": "매거진형·질문형 도입·사례 3개(가상)·노을 팔레트·나눔명조·clean 스킨·forest 테마·그림 3장(bars/compare/steps)·네이버 사례로 풀기/notebook",
       "title": "노인 일자리 신청 2027, 12월 24일 마감 · 공익활동 월 29만 원"
+    },
+    {
+      "id": 281,
+      "track": "chart",
+      "keyword": "인버스 ETF",
+      "slug": "inverse-etf-daily-reset",
+      "status": "drafted",
+      "gate_pass": true,
+      "made_at": "2026-12-16",
+      "monthly_search_volume": "590 (PC 210 / 모바일 380)",
+      "draft_path": "stock_drafts/inverse-etf-daily-reset.md",
+      "style": "가이드북형·대화형 도입·STEP 카드 4개·보라 팔레트·본고딕·card 스킨·plum 테마·그림 3장(compare/steps/bars)",
+      "title": "인버스 ETF 뜻, 지수 제자리인데 왜 손해일까"
     }
   ],
   "backlog": {
