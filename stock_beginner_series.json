@@ -5099,6 +5099,19 @@
       "draft_path": "stock_drafts/youth-culture-pass-2027.md",
       "style": "대화형·사례형 도입·사례 3개·먹색 팔레트·본명조·blueprint 스킨·navy 테마·그림 2장(bars/steps)",
       "title": "청년 문화패스 2027, 19~34세 수도권 10만·비수도권 15만 원"
+    },
+    {
+      "id": 280,
+      "track": "life",
+      "keyword": "노인 일자리 신청",
+      "slug": "senior-job-2027-application",
+      "status": "drafted",
+      "gate_pass": true,
+      "made_at": "2026-12-16",
+      "monthly_search_volume": "5630 (PC 910 / 모바일 4720)",
+      "draft_path": "stock_drafts/senior-job-2027-application.md",
+      "style": "매거진형·질문형 도입·사례 3개(가상)·노을 팔레트·나눔명조·clean 스킨·forest 테마·그림 3장(bars/compare/steps)·네이버 사례로 풀기/notebook",
+      "title": "노인 일자리 신청 2027, 12월 24일 마감 · 공익활동 월 29만 원"
     }
   ],
   "backlog": {
