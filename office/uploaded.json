@@ -448,5 +448,10 @@
     "at": "2026-12-16T09:29",
     "machine": "HK-QC-1-PC",
     "public_at": "2026-12-16 09:30"
+  },
+  "inverse-etf-daily-reset": {
+    "mode": "private",
+    "at": "2026-12-16T09:50",
+    "machine": "HK-QC-1-PC"
   }
 }
