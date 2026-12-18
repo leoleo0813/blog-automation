@@ -466,5 +466,10 @@
     "at": "2026-12-18T10:04",
     "machine": "HK-QC-1-PC",
     "public_at": "2026-12-18 10:08"
+  },
+  "worker-vacation-support-points-2026": {
+    "mode": "private",
+    "at": "2026-12-18T10:20",
+    "machine": "HK-QC-1-PC"
   }
 }
