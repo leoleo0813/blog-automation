@@ -450,8 +450,15 @@
     "public_at": "2026-12-16 09:30"
   },
   "inverse-etf-daily-reset": {
-    "mode": "private",
+    "mode": "public",
     "at": "2026-12-16T09:50",
-    "machine": "HK-QC-1-PC"
+    "machine": "HK-QC-1-PC",
+    "public_at": "2026-12-18 09:41"
+  },
+  "electricity-welfare-discount-2026": {
+    "mode": "public",
+    "at": "2026-12-18T09:41",
+    "machine": "HK-QC-1-PC",
+    "public_at": "2026-12-18 09:41"
   }
 }
