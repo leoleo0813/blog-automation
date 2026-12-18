@@ -478,5 +478,10 @@
     "at": "2026-12-18T15:18",
     "machine": "HK-QC-1-PC",
     "public_at": "2026-12-18 15:19"
+  },
+  "car-tax-prepay-discount-2027": {
+    "mode": "private",
+    "at": "2026-12-18T16:08",
+    "machine": "HK-QC-1-PC"
   }
 }
