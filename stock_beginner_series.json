@@ -5138,6 +5138,19 @@
       "draft_path": "stock_drafts/electricity-welfare-discount-2026.md",
       "style": "한눈요약형·실수형 도입·질문 사다리·옆자리 선배·바다 팔레트·editorial 스킨·charcoal 테마·그림 2장(compare/bars)",
       "title": "전기요금 복지할인 대상과 신청 방법 2026, 월 16,000원 한도"
+    },
+    {
+      "id": 283,
+      "track": "life",
+      "keyword": "청년 월세 지원",
+      "slug": "youth-monthly-rent-support-2026",
+      "status": "drafted",
+      "gate_pass": true,
+      "made_at": "2026-12-18",
+      "monthly_search_volume": "58800 (PC 10000 / 모바일 48800)",
+      "draft_path": "stock_drafts/youth-monthly-rent-support-2026.md",
+      "style": "리포트형·숫자형 도입·결론 먼저·담백한 설명체·숲 팔레트·blueprint 스킨·navy 테마·그림 3장(steps/bars/compare)",
+      "title": "청년 월세 지원 2026, 월 20만 원·24개월 조건과 2027 확대 계획"
     }
   ],
   "backlog": {

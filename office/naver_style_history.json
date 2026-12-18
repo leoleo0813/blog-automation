@@ -1,17 +1,5 @@
 [
  {
-  "slug": "housing-benefit-rent-2026",
-  "at": "2026-12-04T10:21",
-  "layout": "표 먼저",
-  "head": "없음",
-  "color": "파랑",
-  "sep": "점",
-  "quote": "막대",
-  "bullet": "대시",
-  "skin": "clean",
-  "cards": "공책"
- },
- {
   "slug": "youth-leap-account-ended-2026",
   "at": "2026-12-04T10:38",
   "layout": "사례로 풀기",
@@ -358,5 +346,17 @@
   "bullet": "점",
   "skin": "card",
   "cards": "칠판"
+ },
+ {
+  "slug": "youth-monthly-rent-support-2026",
+  "at": "2026-12-18T10:01",
+  "layout": "묻고 답하기",
+  "head": "네모",
+  "color": "보라",
+  "sep": "마름모",
+  "quote": "따옴표",
+  "bullet": "체크",
+  "skin": "editorial",
+  "cards": "공책"
  }
 ]
