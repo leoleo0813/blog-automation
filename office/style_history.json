@@ -1,24 +1,5 @@
 [
  {
-  "slug": "reduced-work-hours-childcare-pay-2026",
-  "at": "2026-12-09T09:53",
-  "layout": "가이드북형",
-  "skin": "card",
-  "toc": "목차 있음",
-  "related": "목록형",
-  "intro": "실수형",
-  "flow": "결론 먼저",
-  "heading": "번호+질문",
-  "box": "점선 메모",
-  "palette": "노을",
-  "font": "본명조",
-  "list_style": "표 위주",
-  "ending": "체크리스트",
-  "qa": 5,
-  "figures": "막대+비교+단계",
-  "tone": "담백한 설명체"
- },
- {
   "slug": "bonus-issue-free-shares-ex-rights",
   "at": "2026-12-10T13:27",
   "layout": "리포트형",
@@ -568,5 +549,24 @@
   "qa": 3,
   "figures": "비교+단계+막대",
   "tone": "다정한 해요체"
+ },
+ {
+  "slug": "electricity-welfare-discount-2026",
+  "at": "2026-12-18T09:35",
+  "layout": "한눈요약형",
+  "skin": "editorial",
+  "toc": "목차 있음",
+  "related": "문장형",
+  "intro": "실수형",
+  "flow": "질문 사다리",
+  "heading": "키워드+질문",
+  "box": "왼쪽 줄 상자",
+  "palette": "바다",
+  "font": "기본(스킨 글꼴)",
+  "list_style": "표 위주",
+  "ending": "요약표",
+  "qa": 4,
+  "figures": "비교+막대",
+  "tone": "옆자리 선배"
  }
 ]
