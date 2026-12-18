@@ -1,17 +1,5 @@
 [
  {
-  "slug": "youth-leap-account-ended-2026",
-  "at": "2026-12-04T10:38",
-  "layout": "묻고 답하기",
-  "head": "삼각형",
-  "color": "초록",
-  "sep": "선",
-  "quote": "굵은 줄",
-  "bullet": "점",
-  "skin": "notebook",
-  "cards": "크라프트"
- },
- {
   "slug": "comprehensive-real-estate-tax-payment-2026",
   "at": "2026-12-04T10:55",
   "layout": "이야기형",
@@ -358,5 +346,17 @@
   "bullet": "동그라미 번호",
   "skin": "blueprint",
   "cards": "크라프트"
+ },
+ {
+  "slug": "car-tax-prepay-discount-2027",
+  "at": "2026-12-18T15:25",
+  "layout": "사례로 풀기",
+  "head": "삼각형",
+  "color": "빨강",
+  "sep": "선",
+  "quote": "전구",
+  "bullet": "화살표",
+  "skin": "clean",
+  "cards": "분홍 메모"
  }
 ]

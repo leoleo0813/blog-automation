@@ -5177,6 +5177,19 @@
       "draft_path": "stock_drafts/santa-rally-kospi-odds-2026.md",
       "style": "대화형·대화 도입·단계 따라가기·질문 위주·다정한 해요체·노을 팔레트·card 스킨·plum 테마·그림 2장(bars/steps)",
       "title": "산타랠리 코스피 확률, 26번 중 14번"
+    },
+    {
+      "id": 286,
+      "track": "life",
+      "keyword": "자동차세 연납 할인율",
+      "status": "drafted",
+      "gate_pass": true,
+      "made_at": "2026-12-18",
+      "monthly_search_volume": "820 (PC 330 / 모바일 490)",
+      "draft_path": "stock_drafts/car-tax-prepay-discount-2027.md",
+      "style": "스토리형·editorial·보라(navy 테마)·사례 3개·옆자리 선배·요약표·Q&A 4",
+      "slug": "car-tax-prepay-discount-2027",
+      "title": "자동차세 연납 할인율 2027, 1월에 내면 얼마 아낄까 (1598cc 10,254원)"
     }
   ],
   "backlog": {
