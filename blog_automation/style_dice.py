@@ -14,6 +14,11 @@ import sys
 from datetime import datetime
 from pathlib import Path
 
+try:
+    from blog_automation.scene_art import SCENES as _SCENES
+except Exception:   # 그림 부품을 못 읽어도 설계서는 만든다
+    _SCENES = {}
+
 ROOT = Path(__file__).resolve().parent.parent
 HIST = ROOT / 'office' / 'style_history.json'
 OUT = ROOT / 'office' / 'work'
@@ -85,6 +90,8 @@ DICE = {
     'skin': [('clean', '흰 바탕·가로 막대'), ('card', '파스텔 카드·큰 숫자 타일'), ('editorial', '종이·명조·롤리팝 차트'),
              ('blueprint', '어두운 모눈·빗금 막대')],   # pop(예전 모양)은 '늘 같은 그림' 원인이라 뺀다
     'toc': [('목차 있음', 'toc'), ('목차 없음', '')],
+    # 2026-12-18 사용자 요청 "일러스트 적용된 썸네일로 반영" — 효과 비교를 위해 일러스트/글자 썸네일을 번갈아(roll에서 직전 글과 반대로)
+    'thumb': [('일러스트', '오른쪽에 주제 장면 그림(사람·건물·배경) + 왼쪽 제목'), ('글자', '큰 제목 + 형광 밑줄 + 메모 배지(그림 없음)')],
     'related': [('카드형', '관련 글 2~3개를 테두리 카드로'), ('목록형', '관련 글을 짧은 목록으로'), ('문장형', '본문 끝 문단 속에 자연스러운 링크로')],
     'intro': [
         ('질문형', '독자가 지금 궁금해할 질문 2개로 시작하고, 3줄 안에 답(핵심 숫자)을 준다.'),
@@ -170,6 +177,8 @@ def roll(slug, seed=None):
         names = [o[0] if isinstance(o, tuple) else o for o in opts]
         fresh = [o for o, n in zip(opts, names) if n not in used] or opts   # 직전 3편과 다른 것
         pick[k] = rnd.choice(fresh)
+    last = (recent[-1].get('thumb') if recent else None) or '글자'   # 예전 글(기록 없음)은 글자 썸네일
+    pick['thumb'] = DICE['thumb'][0] if last == '글자' else DICE['thumb'][1]
     return pick
 
 
@@ -179,6 +188,10 @@ def brief(slug, pick):
     font = pick['font'][1]
     fstyle = f'font-family:{font};' if font else ''
     lay = LAYOUTS[pick['layout'][0]]
+    is_art = pick.get('thumb', ('글자',))[0] == '일러스트'
+    art = ", art=True" if is_art else ''
+    art_note = ("- 썸네일 일러스트: `art=True`면 제목 글자로 장면을 고른다. 더 맞는 장면이 있으면 이름으로 준다 — "
+                + ', '.join(_SCENES) + " (예: `art='pension'`).\n") if is_art else "- 이번 썸네일은 글자형(art 없이). 제목 2줄, 둘째 줄이 형광 밑줄.\n"
     parts = '\n'.join(f'- `{p.format(**pal)}`' for p in lay['parts'])
     return f"""# {slug} 이번 글 설계서 (스타일 주사위)
 
@@ -199,6 +212,7 @@ def brief(slug, pick):
 | 글꼴 | {pick['font'][0]} | 소제목·상자 제목에만 적용 |
 | 그림 | {pick['figures'][0]} | 그림 수 = {len(pick['figures'][1])}장, 순서 {', '.join(pick['figures'][1])} |
 | **그림 스킨** | **{pick['skin'][0]}** | {pick['skin'][1]} — 썸네일·본문 그림 모두 이 스킨 |
+| **썸네일** | **{pick['thumb'][0]}** | {pick['thumb'][1]} |
 | 목차 | {pick['toc'][0]} | |
 | 관련 글 | {pick['related'][0]} | {pick['related'][1]} |
 | FAQ 위치 | {LAYOUTS[pick['layout'][0]]['faq']} | |
@@ -210,10 +224,11 @@ def brief(slug, pick):
 ```python
 from blog_automation import fig_skins as fs
 sk = fs.skin('{pick['skin'][0]}', accent='{pal['c1']}', theme='<테마>')
-sk.thumbnail('<slug>', ['첫 줄', '둘째 줄'], '<life|chart>', '메모')   # assets/thumbnails/<slug>.png
+sk.thumbnail('<slug>', ['첫 줄', '둘째 줄'], '<life|chart>', '메모'{art})   # assets/thumbnails/<slug>.png
 sk.bars('<slug>-1', '제목', '부제', [(이름, 값, 작은글), ...], '자료: …', unit='원')     # compare / steps 도 같은 방식
 ```
 
+{art_note}
 ## 그대로 붙여 쓰는 코드
 - 소제목: `<h2 style="color:{pal['h2']};{fstyle}">…</h2>`
 - 강조: `<span style="background-color:{pal['mark']};padding:0 2px;">…</span>`

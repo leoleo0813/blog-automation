@@ -405,10 +405,14 @@ KEYWORDS = [   # 키워드에 이 글자가 있으면 그 장면
 
 
 def topic_scene(text):
+    """제목에서 가장 먼저 나오는 키워드의 장면(예: 'K패스 환급' → transport, '연말정산 환급' → tax)."""
+    text = text or ''
+    best = None
     for words, name in KEYWORDS:
-        if any(w in (text or '') for w in words):
-            return name
-    return 'city'
+        idx = [text.find(w) for w in words if w in text]
+        if idx and (best is None or min(idx) < best[0]):
+            best = (min(idx), name)
+    return best[1] if best else 'city'
 
 
 def scene(name, x=0, y=0, s=1.0, pen='flat', accent='#1f6feb', backdrop_on=True, seed=None):

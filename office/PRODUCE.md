@@ -57,7 +57,9 @@ python -m blog_automation.office --set writer blocked "출처 2곳 확인 실패
   그다음 `--set writer done "N자, lint·스타일 OK"`.
 - **디자이너**: 설계서의 **그림 스킨**(clean·card·editorial·blueprint)으로 썸네일과 본문 그림을 모두 만든다 — `blog_automation.fig_skins`
   (설계서의 '그림·썸네일 만드는 법' 코드 그대로, accent는 설계서 주색). 그림 종류·순서·장 수는 설계서 '그림' 칸대로(assets/figures/<slug>-N.png, svg 지움).
-  썸네일은 sk.thumbnail로 assets/thumbnails/<slug>.png를 만든다(pop_style·ensure_thumbnail로 만들지 않는다). front matter에 skin: <스킨>, theme: 다음 색(navy→forest→plum→charcoal).
+  썸네일은 sk.thumbnail로 assets/thumbnails/<slug>.png를 만든다(pop_style·ensure_thumbnail로 만들지 않는다).
+  설계서 **썸네일** 칸이 '일러스트'면 `art=True`(또는 더 맞는 장면 이름), '글자'면 art 없이 — 글마다 번갈아 효과를 비교한다.
+  썸네일을 Read로 열어 제목이 그림과 겹치거나 잘리지 않았는지 본다. front matter에 skin: <스킨>, theme: 다음 색(navy→forest→plum→charcoal).
   threads_carousel.make_carousel 6장(쓰레드용).
   생활정보면 네이버 묶음: 먼저 `python -m blog_automation.naver_dice <slug>`(같은 글 티스토리 설계서 다음에) →
   office/work/<slug>-naver-style.md의 **네이버 레이아웃 순서**대로 블록을 짜서
