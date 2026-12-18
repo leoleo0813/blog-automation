@@ -462,8 +462,9 @@
     "public_at": "2026-12-18 09:41"
   },
   "youth-monthly-rent-support-2026": {
-    "mode": "private",
+    "mode": "public",
     "at": "2026-12-18T10:04",
-    "machine": "HK-QC-1-PC"
+    "machine": "HK-QC-1-PC",
+    "public_at": "2026-12-18 10:08"
   }
 }
