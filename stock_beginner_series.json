@@ -5151,6 +5151,19 @@
       "draft_path": "stock_drafts/youth-monthly-rent-support-2026.md",
       "style": "리포트형·숫자형 도입·결론 먼저·담백한 설명체·숲 팔레트·blueprint 스킨·navy 테마·그림 3장(steps/bars/compare)",
       "title": "청년 월세 지원 2026, 월 20만 원·24개월 조건과 2027 확대 계획"
+    },
+    {
+      "id": 284,
+      "track": "life",
+      "keyword": "근로자 휴가지원",
+      "slug": "worker-vacation-support-points-2026",
+      "status": "drafted",
+      "gate_pass": true,
+      "made_at": "2026-12-18",
+      "monthly_search_volume": "510 (PC 210 / 모바일 300)",
+      "draft_path": "stock_drafts/worker-vacation-support-points-2026.md",
+      "style": "매거진형·질문형 도입·비교 중심·다정한 해요체·먹색 팔레트·clean 스킨·forest 테마·그림 3장(bars/compare/steps)",
+      "title": "근로자 휴가지원 포인트 사용기한 2026"
     }
   ],
   "backlog": {

@@ -2,18 +2,6 @@
  {
   "slug": "youth-leap-account-ended-2026",
   "at": "2026-12-04T10:38",
-  "layout": "사례로 풀기",
-  "head": "괄호",
-  "color": "청록",
-  "sep": "없음",
-  "quote": "인용",
-  "bullet": "화살표",
-  "skin": "card",
-  "cards": "분홍 메모"
- },
- {
-  "slug": "youth-leap-account-ended-2026",
-  "at": "2026-12-04T10:38",
   "layout": "묻고 답하기",
   "head": "삼각형",
   "color": "초록",
@@ -358,5 +346,17 @@
   "bullet": "체크",
   "skin": "editorial",
   "cards": "공책"
+ },
+ {
+  "slug": "worker-vacation-support-points-2026",
+  "at": "2026-12-18T10:13",
+  "layout": "체크리스트형",
+  "head": "Q",
+  "color": "주황",
+  "sep": "없음",
+  "quote": "막대",
+  "bullet": "동그라미 번호",
+  "skin": "blueprint",
+  "cards": "크라프트"
  }
 ]
