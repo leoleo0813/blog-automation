@@ -472,5 +472,10 @@
     "at": "2026-12-18T10:20",
     "machine": "HK-QC-1-PC",
     "public_at": "2026-12-18 11:08"
+  },
+  "santa-rally-kospi-odds-2026": {
+    "mode": "private",
+    "at": "2026-12-18T15:18",
+    "machine": "HK-QC-1-PC"
   }
 }
