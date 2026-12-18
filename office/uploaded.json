@@ -453,5 +453,10 @@
     "mode": "private",
     "at": "2026-12-16T09:50",
     "machine": "HK-QC-1-PC"
+  },
+  "electricity-welfare-discount-2026": {
+    "mode": "private",
+    "at": "2026-12-18T09:41",
+    "machine": "HK-QC-1-PC"
   }
 }
