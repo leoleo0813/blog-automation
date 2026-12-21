@@ -5229,6 +5229,19 @@
    "draft_path": "stock_drafts/jeonse-wolse-conversion-rate-2026.md",
    "style": "스토리형·editorial·숲(charcoal 테마)·사례 2개·옆자리 선배·표 위주·Q&A 4(h3)",
    "title": "전월세 전환율 계산, 월세 상한 5.25%"
+  },
+  {
+   "id": 290,
+   "track": "life",
+   "keyword": "장기요양보험료",
+   "slug": "long-term-care-premium-2027",
+   "status": "drafted",
+   "gate_pass": true,
+   "made_at": "2026-12-21",
+   "monthly_search_volume": "4200 (PC 1740 / 모바일 2460)",
+   "draft_path": "stock_drafts/long-term-care-premium-2027.md",
+   "style": "매거진형·clean·먹색(navy 테마)·숫자형 도입·목록 위주·Q&A 6(details)·옆자리 해요체",
+   "title": "장기요양보험료 2027 인상, 월급별 얼마나 늘까"
   }
  ],
  "backlog": {
