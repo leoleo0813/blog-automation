@@ -5216,6 +5216,19 @@
    "draft_path": "stock_drafts/treasury-stock-cancellation-eps-calc.md",
    "style": "카드뉴스형·실수형 도입·비교 중심·card 스킨·plum 테마·체크리스트 마무리·Q&A 3",
    "title": "자사주 소각 EPS 계산, 내 몫은 언제 늘까"
+  },
+  {
+   "id": 289,
+   "track": "life",
+   "keyword": "전월세 전환율",
+   "slug": "jeonse-wolse-conversion-rate-2026",
+   "status": "drafted",
+   "gate_pass": true,
+   "made_at": "2026-12-21",
+   "monthly_search_volume": "4490 (PC 1560 / 모바일 2930)",
+   "draft_path": "stock_drafts/jeonse-wolse-conversion-rate-2026.md",
+   "style": "스토리형·editorial·숲(charcoal 테마)·사례 2개·옆자리 선배·표 위주·Q&A 4(h3)",
+   "title": "전월세 전환율 계산, 월세 상한 5.25%"
   }
  ],
  "backlog": {

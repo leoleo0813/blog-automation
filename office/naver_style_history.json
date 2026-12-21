@@ -1,17 +1,5 @@
 [
  {
-  "slug": "national-happiness-card-guide-2026",
-  "at": "2026-12-07T10:57",
-  "layout": "단계 따라가기",
-  "head": "체크",
-  "color": "빨강",
-  "sep": "마름모",
-  "quote": "막대",
-  "bullet": "동그라미 번호",
-  "skin": "blueprint",
-  "cards": "공책"
- },
- {
   "slug": "climate-companion-pass-2026",
   "at": "2026-12-07T11:18",
   "layout": "체크리스트형",
@@ -358,5 +346,17 @@
   "bullet": "대시",
   "skin": "card",
   "cards": "모눈 파랑"
+ },
+ {
+  "slug": "jeonse-wolse-conversion-rate-2026",
+  "at": "2026-12-21T10:25",
+  "layout": "요약 먼저",
+  "head": "체크",
+  "color": "청록",
+  "sep": "마름모",
+  "quote": "인용",
+  "bullet": "점",
+  "skin": "notebook",
+  "cards": "칠판"
  }
 ]
