@@ -259,7 +259,7 @@ def produce(topic):
     lines.clear()
     ok = False
     try:
-        say(f'시작 ({MACHINE}) · 주제: {topic or "기획이 고름"}')
+        say(f'시작 ({MACHINE}) · 주제: {topic or "기획이 고름"} · 서버판 2026-12-21b')
         r = git('pull', '--rebase', '--autostash')
         say('git pull: ' + (r.stdout.strip().splitlines() or ['완료'])[-1][:120])
         if not set_lock(True):
@@ -305,17 +305,20 @@ def produce(topic):
             say('멈춤으로 이번 편은 중단했어요. 다시 시작하면 처음부터 만들어요.')
         elif not made:
             say('⚠ 글이 만들어지지 않았어요(office/result.json 없음). 위 진행 글과 사용자_할일.md를 확인해 주세요.')
-            push_run_diag(p.returncode, final)
         record_run(ok, json.loads(RESULT.read_text(encoding='utf-8')).get('title', '') if made else '제작 실패/보류')
         if ok and cfg().get('auto_upload'):
             run_upload()
         elif ok:
             say('자동 업로드가 꺼져 있어요(office/local.json). [업로드만 다시]로 올려 주세요.')
-    except FileNotFoundError:
-        say('⚠ Claude Code(claude)를 찾지 못했어요. 설치 안내(office/SETUP.md)를 따라 설치해 주세요.')
+    except FileNotFoundError as e:
+        say(f'⚠ Claude Code(claude)를 찾지 못했어요({e}). 설치 안내(office/SETUP.md)를 따라 설치해 주세요.')
     except Exception as e:
-        say(f'⚠ 오류: {e}')
+        import traceback
+        say(f'⚠ 오류: {e!r}')
+        say(traceback.format_exc()[-900:].replace('\n', ' | '))
     finally:
+        if not ok and not job.get('stopped'):
+            push_run_diag(locals().get('p').returncode if locals().get('p') else None, locals().get('final', ''))
         st = office.load()
         for r_ in ('planner', 'writer', 'designer', 'reviewer', 'auditor'):   # 끝났는데 '일하는 중'으로 남은 층 정리
             if st['members'].get(r_, {}).get('state') == 'working':
