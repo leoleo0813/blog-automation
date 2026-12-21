@@ -1,17 +1,5 @@
 [
  {
-  "slug": "comprehensive-real-estate-tax-payment-2026",
-  "at": "2026-12-04T10:55",
-  "layout": "이야기형",
-  "head": "번호",
-  "color": "먹색",
-  "sep": "긴 줄",
-  "quote": "전구",
-  "bullet": "체크",
-  "skin": "editorial",
-  "cards": "칠판"
- },
- {
   "slug": "national-happiness-card-guide-2026",
   "at": "2026-12-07T10:57",
   "layout": "단계 따라가기",
@@ -358,5 +346,17 @@
   "bullet": "화살표",
   "skin": "clean",
   "cards": "분홍 메모"
+ },
+ {
+  "slug": "national-pension-premium-increase-2027",
+  "at": "2026-12-21T09:37",
+  "layout": "표 먼저",
+  "head": "괄호",
+  "color": "파랑",
+  "sep": "긴 줄",
+  "quote": "굵은 줄",
+  "bullet": "대시",
+  "skin": "card",
+  "cards": "모눈 파랑"
  }
 ]
