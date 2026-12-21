@@ -230,5 +230,9 @@
   "car-tax-prepay-discount-2027": {
     "at": "2026-12-18T16:24:22+09:00",
     "machine": "HK-QC-1-PC"
+  },
+  "national-pension-premium-increase-2027": {
+    "at": "2026-12-21T09:46:23+09:00",
+    "machine": "HK-QC-1-PC"
   }
 }
