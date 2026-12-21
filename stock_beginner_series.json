@@ -5242,6 +5242,19 @@
    "draft_path": "stock_drafts/long-term-care-premium-2027.md",
    "style": "매거진형·clean·먹색(navy 테마)·숫자형 도입·목록 위주·Q&A 6(details)·옆자리 해요체",
    "title": "장기요양보험료 2027 인상, 월급별 얼마나 늘까"
+  },
+  {
+   "id": 291,
+   "track": "chart",
+   "keyword": "프리마켓",
+   "slug": "premarket-nextrade-order-2026",
+   "status": "drafted",
+   "gate_pass": true,
+   "made_at": "2026-12-21",
+   "monthly_search_volume": "5740 (PC 980 / 모바일 4760)",
+   "draft_path": "stock_drafts/premarket-nextrade-order-2026.md",
+   "style": "한눈요약형·blueprint·노을(forest 테마)·질문형 도입·표 위주·Q&A 4(details)·담백한 설명체",
+   "title": "프리마켓 주문 방법 2026, 시장가는 안 되고 지정가만"
   }
  ],
  "backlog": {
