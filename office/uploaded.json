@@ -485,8 +485,9 @@
     "machine": "HK-QC-1-PC"
   },
   "national-pension-premium-increase-2027": {
-    "mode": "private",
+    "mode": "public",
     "at": "2026-12-21T09:45",
-    "machine": "HK-QC-1-PC"
+    "machine": "HK-QC-1-PC",
+    "public_at": "2026-12-21 09:45"
   }
 }
