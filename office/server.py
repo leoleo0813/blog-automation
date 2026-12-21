@@ -299,8 +299,9 @@ def produce(topic):
                         if st_['members'].get(r_, {}).get('state') == 'working'), 'planner')
             office_set(who, 'blocked', f'Claude 사용량 한도에 걸렸어요 — {final.strip()[:80]}. 풀린 뒤 다시 시작해 주세요(업로드는 지금도 돼요)')
             say('⚠ Claude Pro 사용량 한도예요. 표시된 시각 이후에 다시 시작해 주세요. 업로드는 사용량과 상관없어서 지금도 돼요.')
-        if 'login' in low or 'api key' in low:
-            say('⚠ Claude Code 로그인이 필요해요: 검은 창에서 claude → /login → "Claude account with subscription"(Pro) 선택')
+        if 'login' in low or 'api key' in low or 'authenticate' in low:
+            office_set('planner', 'blocked', 'Claude 로그인이 만료됐어요 — 새 명령 창에서 claude auth login 후 다시 시작')
+            say('⚠ Claude Code 로그인이 만료됐어요. 새 명령 창(cmd)에서 claude auth login 을 입력하고, 브라우저에서 Pro 계정으로 승인한 뒤 다시 시작해 주세요.')
         if job.get('stopped'):
             say('멈춤으로 이번 편은 중단했어요. 다시 시작하면 처음부터 만들어요.')
         elif not made:
