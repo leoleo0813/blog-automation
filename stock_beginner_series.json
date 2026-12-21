@@ -5203,6 +5203,19 @@
    "style": "한눈요약형·clean·숲(forest 테마)·번호+질문·한 줄 정리·Q&A 5",
    "slug": "national-pension-premium-increase-2027",
    "title": "국민연금 보험료 인상 2027 월급별 금액"
+  },
+  {
+   "id": 288,
+   "track": "chart",
+   "keyword": "자사주 소각",
+   "slug": "treasury-stock-cancellation-eps-calc",
+   "status": "drafted",
+   "gate_pass": true,
+   "made_at": "2026-12-21",
+   "monthly_search_volume": "4500 (PC 950 / 모바일 3550)",
+   "draft_path": "stock_drafts/treasury-stock-cancellation-eps-calc.md",
+   "style": "카드뉴스형·실수형 도입·비교 중심·card 스킨·plum 테마·체크리스트 마무리·Q&A 3",
+   "title": "자사주 소각 EPS 계산, 내 몫은 언제 늘까"
   }
  ],
  "backlog": {
