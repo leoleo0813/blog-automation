@@ -179,6 +179,8 @@ def stream(proc):
                     say(f'🔧 {c.get("name")}: {str(what)[:160]}')
         elif ev.get('type') == 'result':
             final = ev.get('result') or ''
+            if ev.get('is_error') or ev.get('subtype', 'success') != 'success':
+                say(f'⚠ Claude Code 오류: {ev.get("subtype", "")} {final[:300]}')
             say(f'결과: {"성공" if not ev.get("is_error") else "오류"} · {ev.get("num_turns", "?")}단계 · {round((ev.get("duration_ms") or 0) / 60000, 1)}분')
     return final
 
@@ -224,6 +226,30 @@ def office_set(role, state, task):
     st['log'] = st['log'][:80]
     office.save(st)
     office.build()
+
+
+def push_run_diag(code, final):
+    """제작이 글 없이 끝나면 진행 글 끝부분을 office/diag/runs/에 올린다(원인을 원격에서 보기 위해).
+    진행 글에는 비밀번호·쿠키가 없다. 메일 주소처럼 보이는 글자는 지운다."""
+    try:
+        import re as _re
+        d = ROOT / 'office' / 'diag' / 'runs'
+        d.mkdir(parents=True, exist_ok=True)
+        f = d / f'{now():%Y%m%d-%H%M%S}-{MACHINE}.txt'
+        body = '\n'.join([f'machine={MACHINE} code={code} claude={bool(claude_bin())} model={cfg().get("model")}',
+                          'final=' + (final or '')[:1500], '---'] + lines[-60:])
+        f.write_text(_re.sub(r'[\w.+-]+@[\w-]+\.[\w.]+', '<메일>', body), encoding='utf-8')
+        for old in sorted(d.glob('*.txt'))[:-10]:   # 최근 10개만
+            old.unlink()
+        git('add', '-A', str(d))
+        git('commit', '-q', '-m', f'제작 실패 기록 ({MACHINE})')
+        r = git('push', '-q')
+        if r.returncode != 0:
+            git('pull', '--rebase', '--autostash', '-q')
+            git('push', '-q')
+        say('실패 기록을 저장소(office/diag/runs)에 올렸어요 — 원격에서 원인을 볼 수 있어요.')
+    except Exception as e:
+        say(f'(실패 기록 올리기 실패: {e})')
 
 
 def produce(topic):
@@ -279,6 +305,7 @@ def produce(topic):
             say('멈춤으로 이번 편은 중단했어요. 다시 시작하면 처음부터 만들어요.')
         elif not made:
             say('⚠ 글이 만들어지지 않았어요(office/result.json 없음). 위 진행 글과 사용자_할일.md를 확인해 주세요.')
+            push_run_diag(p.returncode, final)
         record_run(ok, json.loads(RESULT.read_text(encoding='utf-8')).get('title', '') if made else '제작 실패/보류')
         if ok and cfg().get('auto_upload'):
             run_upload()
