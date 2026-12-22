@@ -539,8 +539,9 @@
     "machine": "HK-QC-1-PC"
   },
   "spouse-childbirth-leave-2026": {
-    "mode": "private",
+    "mode": "public",
     "at": "2026-12-22T16:43",
-    "machine": "HK-QC-1-PC"
+    "machine": "HK-QC-1-PC",
+    "public_at": "2026-12-22 16:43"
   }
 }
