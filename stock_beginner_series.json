@@ -5307,6 +5307,19 @@
    "draft_path": "stock_drafts/krx-gold-spot-trading-2026.md",
    "style": "스토리형·blueprint·먹색(navy 테마)·질문형 도입·결론 먼저·표 위주·요약표 마무리·FAQ 4(끝)·담백한 해요체",
    "title": "금현물 수수료와 세금 계산 방법"
+  },
+  {
+   "id": 296,
+   "track": "life",
+   "keyword": "배우자 출산휴가",
+   "slug": "spouse-childbirth-leave-2026",
+   "status": "drafted",
+   "gate_pass": true,
+   "made_at": "2026-12-22",
+   "monthly_search_volume": "7570 (PC 4810 / 모바일 2760)",
+   "draft_path": "stock_drafts/spouse-childbirth-leave-2026.md",
+   "style": "대화형·실수형 도입·비교 중심·다정한 해요체·숲(forest) 점선 메모·한 줄 정리·Q&A 5(대화 속)·card 스킨 그림 3장(막대+비교+단계)·글자 썸네일",
+   "title": "배우자 출산휴가 20일, 출산 전에도 쓰나요"
   }
  ],
  "backlog": {
