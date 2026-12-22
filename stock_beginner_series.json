@@ -5281,6 +5281,19 @@
    "draft_path": "stock_drafts/dismissal-notice-pay-2026.md",
    "style": "가이드북형·editorial·숲(charcoal 테마)·사례형 도입·질문 사다리·목록 위주·FAQ 3(끝)·옆자리 선배 해요체",
    "title": "해고예고수당 30일분 계산 방법"
+  },
+  {
+   "id": 294,
+   "track": "chart",
+   "keyword": "미수거래",
+   "slug": "unsettled-trading-risk-2026",
+   "status": "drafted",
+   "gate_pass": true,
+   "made_at": "2026-12-22",
+   "monthly_search_volume": "500 (PC 100 / 모바일 400)",
+   "draft_path": "stock_drafts/unsettled-trading-risk-2026.md",
+   "style": "카드뉴스형·clean·바다(navy 테마)·대화형 도입·사례 3개·목록 위주·FAQ 6(끝)·옆자리 선배 해요체",
+   "title": "미수거래 뜻과 위험, 반대매매 시점"
   }
  ],
  "backlog": {
