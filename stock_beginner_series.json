@@ -5268,6 +5268,19 @@
    "draft_path": "stock_drafts/social-insurance-rates-2027.md",
    "style": "대화형·card·보라(plum 테마)·실수형 도입·비교 중심·Q&A 3(대화 속)·다정한 해요체",
    "title": "4대보험 요율 2027, 월급에서 얼마나 더 빠지나"
+  },
+  {
+   "id": 293,
+   "track": "life",
+   "keyword": "해고예고수당",
+   "slug": "dismissal-notice-pay-2026",
+   "status": "drafted",
+   "gate_pass": true,
+   "made_at": "2026-12-22",
+   "monthly_search_volume": "5350 (PC 1630 / 모바일 3720)",
+   "draft_path": "stock_drafts/dismissal-notice-pay-2026.md",
+   "style": "가이드북형·editorial·숲(charcoal 테마)·사례형 도입·질문 사다리·목록 위주·FAQ 3(끝)·옆자리 선배 해요체",
+   "title": "해고예고수당 30일분 계산 방법"
   }
  ],
  "backlog": {
