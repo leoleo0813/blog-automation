@@ -5294,6 +5294,19 @@
    "draft_path": "stock_drafts/unsettled-trading-risk-2026.md",
    "style": "카드뉴스형·clean·바다(navy 테마)·대화형 도입·사례 3개·목록 위주·FAQ 6(끝)·옆자리 선배 해요체",
    "title": "미수거래 뜻과 위험, 반대매매 시점"
+  },
+  {
+   "id": 295,
+   "track": "chart",
+   "keyword": "금현물",
+   "slug": "krx-gold-spot-trading-2026",
+   "status": "drafted",
+   "gate_pass": true,
+   "made_at": "2026-12-22",
+   "monthly_search_volume": "18660 (PC 6960 / 모바일 11700)",
+   "draft_path": "stock_drafts/krx-gold-spot-trading-2026.md",
+   "style": "스토리형·blueprint·먹색(navy 테마)·질문형 도입·결론 먼저·표 위주·요약표 마무리·FAQ 4(끝)·담백한 해요체",
+   "title": "금현물 수수료와 세금 계산 방법"
   }
  ],
  "backlog": {
