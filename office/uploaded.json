@@ -579,5 +579,10 @@
     "at": "2026-12-28T14:25",
     "machine": "HK-QC-1-PC",
     "public_at": "2026-12-28 14:25"
+  },
+  "severance-interim-settlement-2026": {
+    "mode": "private",
+    "at": "2026-12-28T14:26",
+    "machine": "HK-QC-1-PC"
   }
 }
