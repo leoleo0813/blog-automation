@@ -1,29 +1,5 @@
 [
  {
-  "slug": "year-end-tax-amended-claim-2026",
-  "at": "2026-12-11T11:03",
-  "layout": "묻고 답하기",
-  "head": "체크",
-  "color": "보라",
-  "sep": "선",
-  "quote": "따옴표",
-  "bullet": "점",
-  "skin": "notebook",
-  "cards": "칠판"
- },
- {
-  "slug": "health-insurance-voluntary-continuation-2026",
-  "at": "2026-12-11T11:28",
-  "layout": "체크리스트형",
-  "head": "Q",
-  "color": "청록",
-  "sep": "긴 줄",
-  "quote": "전구",
-  "bullet": "대시",
-  "skin": "clean",
-  "cards": "크라프트"
- },
- {
   "slug": "youth-jeonse-loan-2026",
   "at": "2026-12-11T11:36",
   "layout": "사례로 풀기",
@@ -370,5 +346,17 @@
   "bullet": "점",
   "skin": "editorial",
   "cards": "공책"
+ },
+ {
+  "slug": "severance-interim-settlement-2026",
+  "at": "2026-12-28T13:37",
+  "layout": "표 먼저",
+  "head": "번호",
+  "color": "빨강",
+  "sep": "긴 줄",
+  "quote": "굵은 줄",
+  "bullet": "대시",
+  "skin": "blueprint",
+  "cards": "칠판"
  }
 ]
