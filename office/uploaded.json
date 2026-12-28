@@ -545,8 +545,9 @@
     "public_at": "2026-12-22 16:43"
   },
   "work-break-time-rules-2026": {
-    "mode": "private",
+    "mode": "public",
     "at": "2026-12-28T09:29",
-    "machine": "HK-QC-1-PC"
+    "machine": "HK-QC-1-PC",
+    "public_at": "2026-12-28 09:30"
   }
 }
