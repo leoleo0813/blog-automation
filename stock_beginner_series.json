@@ -5383,6 +5383,18 @@
    "monthly_search_volume": "124600 (PC 23700 / 모바일 100900)",
    "draft_path": "stock_drafts/unemployment-benefit-eligibility-2026.md",
    "style": "리포트형·단계 따라가기·blueprint 그림·일러스트 썸네일·노을색·navy·Q&A 4"
+  },
+  {
+    "id": 303,
+    "track": "life",
+    "keyword": "임금체불 신고",
+    "status": "drafted",
+    "gate_pass": true,
+    "made_at": "2026-12-28",
+    "monthly_search_volume": "4310 (PC 1260 / 모바일 3050)",
+    "draft_path": "stock_drafts/wage-arrears-complaint-2026.md",
+    "style": "스토리형·editorial 그림·글자 썸네일·먹색(forest 테마)·숫자형 도입·질문 소제목·문단 위주·다음 단계 마무리·Q&A 4·그림 2장(비교+막대)",
+    "title": "임금체불 신고 방법 2026, 진정 25일 처리와 간이대지급금 1,000만원"
   }
  ],
  "backlog": {
@@ -9323,18 +9335,6 @@
     "monthly_search_volume": "9150 (PC 2450 / 모바일 6700)",
     "draft_path": "stock_drafts/severance-interim-settlement-2026.md",
     "style": "카드뉴스형·비교 중심·card 그림·일러스트 썸네일·바다색·forest·Q&A 3"
-  },
-  {
-    "id": 302,
-    "track": "life",
-    "keyword": "임금체불 신고",
-    "status": "drafted",
-    "gate_pass": true,
-    "made_at": "2026-12-28",
-    "monthly_search_volume": "4310 (PC 1260 / 모바일 3050)",
-    "draft_path": "stock_drafts/wage-arrears-complaint-2026.md",
-    "style": "스토리형·editorial 그림·글자 썸네일·먹색(forest 테마)·숫자형 도입·질문 소제목·문단 위주·다음 단계 마무리·Q&A 4·그림 2장(비교+막대)",
-    "title": "임금체불 신고 방법 2026, 진정 25일 처리와 간이대지급금 1,000만원"
   }
  ]
 }
