@@ -567,5 +567,10 @@
     "at": "2026-12-28T10:07",
     "machine": "HK-QC-1-PC",
     "public_at": "2026-12-28 10:21"
+  },
+  "stock-lending-balance-meaning-2026": {
+    "mode": "private",
+    "at": "2026-12-28T14:23",
+    "machine": "HK-QC-1-PC"
   }
 }
