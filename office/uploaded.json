@@ -549,5 +549,10 @@
     "at": "2026-12-28T09:29",
     "machine": "HK-QC-1-PC",
     "public_at": "2026-12-28 09:30"
+  },
+  "ordinary-wage-definition-2026": {
+    "mode": "private",
+    "at": "2026-12-28T09:40",
+    "machine": "HK-QC-1-PC"
   }
 }
