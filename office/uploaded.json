@@ -555,5 +555,10 @@
     "at": "2026-12-28T09:40",
     "machine": "HK-QC-1-PC",
     "public_at": "2026-12-28 09:42"
+  },
+  "substitute-holidays-2027": {
+    "mode": "private",
+    "at": "2026-12-28T09:56",
+    "machine": "HK-QC-1-PC"
   }
 }
