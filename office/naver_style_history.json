@@ -1,18 +1,6 @@
 [
  {
   "slug": "year-end-tax-amended-claim-2026",
-  "at": "2026-12-11T11:00",
-  "layout": "이야기형",
-  "head": "없음",
-  "color": "초록",
-  "sep": "없음",
-  "quote": "굵은 줄",
-  "bullet": "화살표",
-  "skin": "blueprint",
-  "cards": "공책"
- },
- {
-  "slug": "year-end-tax-amended-claim-2026",
   "at": "2026-12-11T11:03",
   "layout": "묻고 답하기",
   "head": "체크",
@@ -358,5 +346,17 @@
   "bullet": "체크",
   "skin": "clean",
   "cards": "크라프트"
+ },
+ {
+  "slug": "vat-filing-period-2027",
+  "at": "2026-12-28T10:26",
+  "layout": "단계 따라가기",
+  "head": "없음",
+  "color": "초록",
+  "sep": "마름모",
+  "quote": "전구",
+  "bullet": "동그라미 번호",
+  "skin": "card",
+  "cards": "분홍 메모"
  }
 ]
