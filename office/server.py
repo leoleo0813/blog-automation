@@ -199,6 +199,19 @@ def run_upload():
     office_set('uploader', 'working', '티스토리 예약 발행 중(다음 빈 시간)' if mode == 'schedule' else '티스토리 비공개 발행 중')
     at = cfg().get('schedule_at') if mode == 'schedule' else ''
     extra = ['--at', at] if at else []
+    try:   # 시리즈 JSON에 새 글이 잘못 들어가 있으면(slug 빠짐 등) 업로더가 못 찾으므로 먼저 바로잡는다
+        r = subprocess.run([sys.executable, '-m', 'blog_automation.series_fix'], cwd=str(ROOT), capture_output=True,
+                           text=True, encoding='utf-8', errors='replace', env=CHILD_ENV)
+        fixed = r.stdout.strip()
+        if r.returncode == 0 and fixed and fixed != '고칠 것 없음':
+            say('🧹 시리즈 목록 정리: ' + fixed.replace('\n', ' / ')[:300])
+            git('add', 'stock_beginner_series.json')
+            git('commit', '-q', '-m', f'시리즈 목록 자동 정리 ({MACHINE})')
+            if git('push', '-q').returncode != 0:
+                git('pull', '--rebase', '--autostash', '-q')
+                git('push', '-q')
+    except Exception as e:
+        say(f'(시리즈 목록 정리 건너뜀: {e})')
     say(f'업로드 시작: pc_uploader/tistory_upload.py --mode {mode}' + (f' --at {at}' if at else ''))
     p = subprocess.Popen([sys.executable, str(ROOT / 'pc_uploader' / 'tistory_upload.py'), '--mode', mode, *extra],
                          cwd=str(ROOT / 'pc_uploader'), stdout=subprocess.PIPE, stderr=subprocess.STDOUT,
@@ -259,7 +272,7 @@ def produce(topic):
     lines.clear()
     ok = False
     try:
-        say(f'시작 ({MACHINE}) · 주제: {topic or "기획이 고름"} · 서버판 2026-12-21b')
+        say(f'시작 ({MACHINE}) · 주제: {topic or "기획이 고름"} · 서버판 2026-12-28')
         r = git('pull', '--rebase', '--autostash')
         say('git pull: ' + (r.stdout.strip().splitlines() or ['완료'])[-1][:120])
         if not set_lock(True):

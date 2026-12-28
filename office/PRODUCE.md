@@ -71,7 +71,7 @@ python -m blog_automation.office --set writer blocked "출처 2곳 확인 실패
 
 ## ③ 검수·배포 (reviewer, 목표 3분)
 - lint·style_check 한 번 더(둘 다 OK), 본문 숫자 3개를 리서치 노트와 대조, 금지 표현 확인. 썸네일이 설계서 스킨인지 Read로 한 번 본다.
-- 시리즈 JSON에 다음 id(status drafted, gate_pass true, made_at 오늘, track, keyword, monthly_search_volume, draft_path, style: 설계서 요약 한 줄).
+- 시리즈 JSON의 **"items" 목록 맨 끝에** 다음 id(숫자, 가장 큰 id + 1)로 넣는다: **slug**, **title**, status drafted, gate_pass true(참/거짓 값), made_at 오늘, track, keyword, monthly_search_volume, draft_path, style(설계서 요약 한 줄). slug·title이 빠지거나 다른 목록(backlog·pending_corrections)에 넣으면 업로드가 안 된다. 넣은 뒤 `python -m blog_automation.series_fix` 로 확인(고칠 것 없음이 나와야 함).
 - threads/<slug>.txt([본문] + [첫 댓글] https://sensitiveboss3.tistory.com/entry/<slug>), office/result.json(`{"slug","title","threads","naver","at"}`), office/style_history.json.
 - 한 번에 커밋·푸시(거절되면 `git pull --rebase` 후 다시). 커밋 끝 "Co-Authored-By: Claude <noreply@anthropic.com>", 모델 이름 금지. office/work/는 커밋 안 함.
 - `--set reviewer done "푸시 완료 — 업로드실로"`.

@@ -95,7 +95,9 @@ def pick_post(st, slug=None):
     series = json.loads((REPO / 'stock_beginner_series.json').read_text(encoding='utf-8'))
     min_id = int(CFG.get('min_id', 194))
     for p in sorted(series['items'], key=lambda x: int(x.get('order', x.get('id', 0)) or 0)):
-        s = p.get('slug')
+        s = p.get('slug') or (Path(p['draft_path']).stem if p.get('draft_path') else None)   # slug 칸이 빠진 항목도 원고 파일 이름으로
+        if not s:
+            continue
         if slug and s != slug:
             continue
         if not slug and (int(p.get('id') or 0) < min_id or s in st['done'] or p.get('status') != 'drafted' or not p.get('gate_pass')):

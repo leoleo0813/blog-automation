@@ -5085,7 +5085,9 @@
    "made_at": "2026-12-15",
    "monthly_search_volume": "630 (PC 180 / 모바일 450)",
    "draft_path": "stock_drafts/stock-lending-balance-meaning-2026.md",
-   "style": "리포트형·숫자형 도입·editorial 스킨·숲 팔레트·charcoal 테마·그림 3장(steps/bars/compare)"
+   "style": "리포트형·숫자형 도입·editorial 스킨·숲 팔레트·charcoal 테마·그림 3장(steps/bars/compare)",
+   "slug": "stock-lending-balance-meaning-2026",
+   "title": "대차잔고 뜻, 늘면 공매도도 늘까"
   },
   {
    "id": 279,
@@ -5382,19 +5384,48 @@
    "made_at": "2026-12-28",
    "monthly_search_volume": "124600 (PC 23700 / 모바일 100900)",
    "draft_path": "stock_drafts/unemployment-benefit-eligibility-2026.md",
-   "style": "리포트형·단계 따라가기·blueprint 그림·일러스트 썸네일·노을색·navy·Q&A 4"
+   "style": "리포트형·단계 따라가기·blueprint 그림·일러스트 썸네일·노을색·navy·Q&A 4",
+   "slug": "unemployment-benefit-eligibility-2026",
+   "title": "실업급여 조건 2026, 18개월 중 180일이면 받을 수 있나요? 자진퇴사와 신청 순서"
   },
   {
-    "id": 303,
-    "track": "life",
-    "keyword": "임금체불 신고",
-    "status": "drafted",
-    "gate_pass": true,
-    "made_at": "2026-12-28",
-    "monthly_search_volume": "4310 (PC 1260 / 모바일 3050)",
-    "draft_path": "stock_drafts/wage-arrears-complaint-2026.md",
-    "style": "스토리형·editorial 그림·글자 썸네일·먹색(forest 테마)·숫자형 도입·질문 소제목·문단 위주·다음 단계 마무리·Q&A 4·그림 2장(비교+막대)",
-    "title": "임금체불 신고 방법 2026, 진정 25일 처리와 간이대지급금 1,000만원"
+   "id": 303,
+   "track": "life",
+   "keyword": "임금체불 신고",
+   "status": "drafted",
+   "gate_pass": true,
+   "made_at": "2026-12-28",
+   "monthly_search_volume": "4310 (PC 1260 / 모바일 3050)",
+   "draft_path": "stock_drafts/wage-arrears-complaint-2026.md",
+   "style": "스토리형·editorial 그림·글자 썸네일·먹색(forest 테마)·숫자형 도입·질문 소제목·문단 위주·다음 단계 마무리·Q&A 4·그림 2장(비교+막대)",
+   "title": "임금체불 신고 방법 2026, 진정 25일 처리와 간이대지급금 1,000만원",
+   "slug": "wage-arrears-complaint-2026"
+  },
+  {
+   "id": 304,
+   "track": "life",
+   "keyword": "부가세 신고기간",
+   "slug": "vat-filing-period-2027",
+   "status": "drafted",
+   "gate_pass": true,
+   "made_at": "2026-12-28",
+   "monthly_search_volume": "22570 (PC 3970 / 모바일 18600)",
+   "draft_path": "stock_drafts/vat-filing-period-2027.md",
+   "style": "가이드북형·clean·보라(navy 테마)·실수형 도입·질문 사다리·목록 위주·다음 단계 마무리·Q&A 3·그림 2장(막대+단계)·글자 썸네일",
+   "title": "부가세 신고기간 2027, 1월 25일까지 대상과 계산"
+  },
+  {
+   "id": 302,
+   "track": "life",
+   "keyword": "퇴직금 중간정산",
+   "status": "drafted",
+   "gate_pass": true,
+   "made_at": "2026-12-28",
+   "monthly_search_volume": "9150 (PC 2450 / 모바일 6700)",
+   "draft_path": "stock_drafts/severance-interim-settlement-2026.md",
+   "style": "카드뉴스형·비교 중심·card 그림·일러스트 썸네일·바다색·forest·Q&A 3",
+   "slug": "severance-interim-settlement-2026",
+   "title": "퇴직금 중간정산 사유 2026"
   }
  ],
  "backlog": {
@@ -9311,30 +9342,6 @@
    "additional": "2026-01-01부터 증권거래세율이 인상(금투세 폐지로 인하분 환원)됐다는 점도 2편에 반영돼 있지 않을 수 있다. 2편 기준일은 2026-08이라 시점상으로는 인상 이후지만, 법제처 출처가 갱신되지 않았을 수 있어 함께 확인 필요.",
    "action": "9편 캡처(국세청 증권거래세 세율)로 정확한 합산 세율을 확정한 뒤, 2편 본문 세율표와 계산 예시를 정정한다. 2편은 이미 발행돼 있어 사람이 티스토리에서 본문을 고쳐야 한다.",
    "status": "대기 — 9편 캡처 필요"
-  },
-  {
-   "id": 301,
-   "track": "life",
-   "keyword": "부가세 신고기간",
-   "slug": "vat-filing-period-2027",
-   "status": "drafted",
-   "gate_pass": true,
-   "made_at": "2026-12-28",
-   "monthly_search_volume": "22570 (PC 3970 / 모바일 18600)",
-   "draft_path": "stock_drafts/vat-filing-period-2027.md",
-   "style": "가이드북형·clean·보라(navy 테마)·실수형 도입·질문 사다리·목록 위주·다음 단계 마무리·Q&A 3·그림 2장(막대+단계)·글자 썸네일",
-   "title": "부가세 신고기간 2027, 1월 25일까지 대상과 계산"
-  },
-  {
-    "id": 302,
-    "track": "life",
-    "keyword": "퇴직금 중간정산",
-    "status": "drafted",
-    "gate_pass": true,
-    "made_at": "2026-12-28",
-    "monthly_search_volume": "9150 (PC 2450 / 모바일 6700)",
-    "draft_path": "stock_drafts/severance-interim-settlement-2026.md",
-    "style": "카드뉴스형·비교 중심·card 그림·일러스트 썸네일·바다색·forest·Q&A 3"
   }
  ]
 }
