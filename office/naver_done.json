@@ -246,5 +246,9 @@
   "long-term-care-premium-2027": {
     "at": "2026-12-21T11:15:14+09:00",
     "machine": "HK-QC-1-PC"
+  },
+  "ordinary-wage-definition-2026": {
+    "at": "2026-12-28T09:42:38+09:00",
+    "machine": "HK-QC-1-PC"
   }
 }
