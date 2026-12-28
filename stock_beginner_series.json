@@ -5359,6 +5359,19 @@
    "draft_path": "stock_drafts/substitute-holidays-2027.md",
    "style": "매거진형·card·먹색(navy 테마)·질문형 도입·비교 중심·문단 위주·한 줄 정리 마무리·FAQ 5(details)·다정한 해요체·그림 2장(비교+타일)·글자 썸네일",
    "title": "2027 대체공휴일 7일 날짜표, 현충일은 왜 빠지나요"
+  },
+  {
+   "id": 300,
+   "track": "chart",
+   "keyword": "대주주 양도세",
+   "slug": "major-shareholder-capital-gains-tax-2026",
+   "status": "drafted",
+   "gate_pass": true,
+   "made_at": "2026-12-28",
+   "monthly_search_volume": "1490 (PC 360 / 모바일 1130)",
+   "draft_path": "stock_drafts/major-shareholder-capital-gains-tax-2026.md",
+   "style": "대화형·editorial·숲(charcoal 테마)·사례형 도입·사례 3개·질문 위주·표 위주·체크리스트 마무리·Q&A 3(대화)·그림 3장(막대+비교+단계)·일러스트 썸네일",
+   "title": "대주주 양도세 50억 기준, 12월 31일 보유분으로 판정해요"
   }
  ],
  "backlog": {
