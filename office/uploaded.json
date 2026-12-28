@@ -591,5 +591,10 @@
     "at": "2026-12-28T14:28",
     "machine": "HK-QC-1-PC",
     "public_at": "2026-12-28 14:28"
+  },
+  "vat-filing-period-2027": {
+    "mode": "private",
+    "at": "2026-12-28T14:29",
+    "machine": "HK-QC-1-PC"
   }
 }
