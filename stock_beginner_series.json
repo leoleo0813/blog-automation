@@ -5372,6 +5372,17 @@
    "draft_path": "stock_drafts/major-shareholder-capital-gains-tax-2026.md",
    "style": "대화형·editorial·숲(charcoal 테마)·사례형 도입·사례 3개·질문 위주·표 위주·체크리스트 마무리·Q&A 3(대화)·그림 3장(막대+비교+단계)·일러스트 썸네일",
    "title": "대주주 양도세 50억 기준, 12월 31일 보유분으로 판정해요"
+  },
+  {
+   "id": 301,
+   "track": "life",
+   "keyword": "실업급여 조건",
+   "status": "drafted",
+   "gate_pass": true,
+   "made_at": "2026-12-28",
+   "monthly_search_volume": "124600 (PC 23700 / 모바일 100900)",
+   "draft_path": "stock_drafts/unemployment-benefit-eligibility-2026.md",
+   "style": "리포트형·단계 따라가기·blueprint 그림·일러스트 썸네일·노을색·navy·Q&A 4"
   }
  ],
  "backlog": {
@@ -9290,17 +9301,17 @@
    "status": "대기 — 9편 캡처 필요"
   },
   {
-    "id": 301,
-    "track": "life",
-    "keyword": "부가세 신고기간",
-    "slug": "vat-filing-period-2027",
-    "status": "drafted",
-    "gate_pass": true,
-    "made_at": "2026-12-28",
-    "monthly_search_volume": "22570 (PC 3970 / 모바일 18600)",
-    "draft_path": "stock_drafts/vat-filing-period-2027.md",
-    "style": "가이드북형·clean·보라(navy 테마)·실수형 도입·질문 사다리·목록 위주·다음 단계 마무리·Q&A 3·그림 2장(막대+단계)·글자 썸네일",
-    "title": "부가세 신고기간 2027, 1월 25일까지 대상과 계산"
+   "id": 301,
+   "track": "life",
+   "keyword": "부가세 신고기간",
+   "slug": "vat-filing-period-2027",
+   "status": "drafted",
+   "gate_pass": true,
+   "made_at": "2026-12-28",
+   "monthly_search_volume": "22570 (PC 3970 / 모바일 18600)",
+   "draft_path": "stock_drafts/vat-filing-period-2027.md",
+   "style": "가이드북형·clean·보라(navy 테마)·실수형 도입·질문 사다리·목록 위주·다음 단계 마무리·Q&A 3·그림 2장(막대+단계)·글자 썸네일",
+   "title": "부가세 신고기간 2027, 1월 25일까지 대상과 계산"
   }
  ]
 }

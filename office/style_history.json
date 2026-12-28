@@ -592,5 +592,24 @@
   "qa": 4,
   "figures": "단계+막대+비교",
   "tone": "담백한 설명체"
+ },
+ {
+  "slug": "unemployment-benefit-eligibility-2026",
+  "at": "2026-12-28T10:29",
+  "layout": "리포트형",
+  "skin": "blueprint",
+  "toc": "목차 있음",
+  "related": "카드형",
+  "intro": "대화형",
+  "flow": "단계 따라가기",
+  "heading": "키워드+질문",
+  "box": "점선 메모",
+  "palette": "노을",
+  "font": "본고딕",
+  "list_style": "목록 위주",
+  "ending": "요약표",
+  "qa": 4,
+  "figures": "단계+막대+비교",
+  "tone": "담백한 설명체"
  }
 ]

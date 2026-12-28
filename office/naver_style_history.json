@@ -358,5 +358,17 @@
   "bullet": "동그라미 번호",
   "skin": "card",
   "cards": "분홍 메모"
+ },
+ {
+  "slug": "unemployment-benefit-eligibility-2026",
+  "at": "2026-12-28T10:28",
+  "layout": "이야기형",
+  "head": "괄호",
+  "color": "청록",
+  "sep": "점",
+  "quote": "막대",
+  "bullet": "점",
+  "skin": "editorial",
+  "cards": "공책"
  }
 ]
