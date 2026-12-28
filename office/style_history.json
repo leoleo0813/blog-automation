@@ -1,24 +1,5 @@
 [
  {
-  "slug": "inverse-etf-daily-reset",
-  "at": "2026-12-16T09:36",
-  "layout": "가이드북형",
-  "skin": "card",
-  "toc": "목차 없음",
-  "related": "목록형",
-  "intro": "대화형",
-  "flow": "단계 따라가기",
-  "heading": "키워드+질문",
-  "box": "그림자 카드",
-  "palette": "보라",
-  "font": "본고딕",
-  "list_style": "문단 위주",
-  "ending": "다음 단계",
-  "qa": 3,
-  "figures": "비교+단계+막대",
-  "tone": "다정한 해요체"
- },
- {
   "slug": "electricity-welfare-discount-2026",
   "at": "2026-12-18T09:35",
   "layout": "한눈요약형",
@@ -593,5 +574,25 @@
   "qa": 3,
   "figures": "비교+단계+막대",
   "tone": "다정한 해요체"
+ },
+ {
+  "slug": "wage-arrears-complaint-2026",
+  "at": "2026-12-28T14:05",
+  "layout": "스토리형",
+  "skin": "editorial",
+  "toc": "목차 없음",
+  "thumb": "글자",
+  "related": "문장형",
+  "intro": "숫자형",
+  "flow": "결론 먼저",
+  "heading": "질문 위주",
+  "box": "왼쪽 줄 상자",
+  "palette": "먹색",
+  "font": "나눔명조",
+  "list_style": "문단 위주",
+  "ending": "다음 단계",
+  "qa": 6,
+  "figures": "비교+막대",
+  "tone": "옆자리 선배"
  }
 ]

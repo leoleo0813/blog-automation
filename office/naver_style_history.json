@@ -1,17 +1,5 @@
 [
  {
-  "slug": "youth-jeonse-loan-2026",
-  "at": "2026-12-11T11:36",
-  "layout": "사례로 풀기",
-  "head": "삼각형",
-  "color": "먹색",
-  "sep": "점",
-  "quote": "막대",
-  "bullet": "동그라미 번호",
-  "skin": "editorial",
-  "cards": "모눈 파랑"
- },
- {
   "slug": "dc-pension-year-end-tax-2026",
   "at": "2026-12-11T11:46",
   "layout": "이야기형",
@@ -358,5 +346,17 @@
   "bullet": "대시",
   "skin": "blueprint",
   "cards": "칠판"
+ },
+ {
+  "slug": "wage-arrears-complaint-2026",
+  "at": "2026-12-28T14:07",
+  "layout": "묻고 답하기",
+  "head": "Q",
+  "color": "파랑",
+  "sep": "선",
+  "quote": "따옴표",
+  "bullet": "체크",
+  "skin": "notebook",
+  "cards": "모눈 파랑"
  }
 ]

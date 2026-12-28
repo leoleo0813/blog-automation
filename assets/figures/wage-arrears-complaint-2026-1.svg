@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760">
+<defs><filter id="sh" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="6" stdDeviation="9" flood-color="#000" flood-opacity=".10"/></filter><linearGradient id="bar" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#7f848d"/><stop offset="1" stop-color="#3b4250"/></linearGradient><linearGradient id="barv" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#7f848d"/><stop offset="1" stop-color="#3b4250"/></linearGradient></defs>
+<rect width="1200" height="760" fill="#faf7f0"/>
+<rect x="64" y="40" width="1072" height="6" fill="#1b1b1b"/><rect x="64" y="50" width="1072" height="1.5" fill="#1b1b1b"/>
+<text x="64" y="118" font-family="Noto Serif CJK KR" font-size="50" font-weight="900" fill="#1b1b1b" text-anchor="start" >진정·고소·청구, 기한이 서로 달라요</text>
+<text x="66" y="162" font-family="Noto Sans CJK KR" font-size="26" font-weight="400" fill="#5c5c5c" text-anchor="start" font-style="italic">기준일 2026-12-28</text>
+<rect x="64" y="184" width="1072" height="2" fill="#1b1b1b"/>
+<text x="72" y="325" font-family="Noto Serif CJK KR" font-size="76" font-weight="900" fill="#3b4250" text-anchor="start" >25일</text>
+<text x="72" y="381" font-family="Noto Serif CJK KR" font-size="32" font-weight="700" fill="#1b1b1b" text-anchor="start" >진정 처리</text>
+<rect x="72" y="401.0" width="60" height="4" fill="#3b4250"/>
+<text x="72" y="451" font-family="Noto Sans CJK KR" font-size="26" font-weight="400" fill="#5c5c5c" text-anchor="start" >접수일부터 25일 이내</text>
+<text x="72" y="495" font-family="Noto Sans CJK KR" font-size="26" font-weight="400" fill="#5c5c5c" text-anchor="start" >25일 범위 1회 연장</text>
+<text x="72" y="539" font-family="Noto Sans CJK KR" font-size="26" font-weight="400" fill="#5c5c5c" text-anchor="start" >온라인·방문 접수</text>
+<line x1="421" y1="235.0" x2="421" y2="637" stroke="#1b1b1b" stroke-width="1.5"/>
+<text x="457" y="325" font-family="Noto Serif CJK KR" font-size="76" font-weight="900" fill="#1b1b1b" text-anchor="start" >2개월</text>
+<text x="457" y="381" font-family="Noto Serif CJK KR" font-size="32" font-weight="700" fill="#1b1b1b" text-anchor="start" >고소 수사</text>
+<rect x="457" y="401.0" width="60" height="4" fill="#1b1b1b"/>
+<text x="457" y="451" font-family="Noto Sans CJK KR" font-size="26" font-weight="400" fill="#5c5c5c" text-anchor="start" >접수일부터 2개월 이내</text>
+<text x="457" y="495" font-family="Noto Sans CJK KR" font-size="26" font-weight="400" fill="#5c5c5c" text-anchor="start" >수사 후 검찰 송치</text>
+<text x="457" y="539" font-family="Noto Sans CJK KR" font-size="26" font-weight="400" fill="#5c5c5c" text-anchor="start" >처벌을 요구하는 절차</text>
+<line x1="779" y1="235.0" x2="779" y2="637" stroke="#1b1b1b" stroke-width="1.5"/>
+<text x="815" y="325" font-family="Noto Serif CJK KR" font-size="76" font-weight="900" fill="#1b1b1b" text-anchor="start" >6개월</text>
+<text x="815" y="381" font-family="Noto Serif CJK KR" font-size="32" font-weight="700" fill="#1b1b1b" text-anchor="start" >체불확인서 청구</text>
+<rect x="815" y="401.0" width="60" height="4" fill="#1b1b1b"/>
+<text x="815" y="451" font-family="Noto Sans CJK KR" font-size="26" font-weight="400" fill="#5c5c5c" text-anchor="start" >최초 발급일부터 6개월</text>
+<text x="815" y="495" font-family="Noto Sans CJK KR" font-size="26" font-weight="400" fill="#5c5c5c" text-anchor="start" >퇴직자 간이대지급금</text>
+<text x="815" y="539" font-family="Noto Sans CJK KR" font-size="26" font-weight="400" fill="#5c5c5c" text-anchor="start" >근로복지공단에 청구</text>
+<rect x="64" y="694" width="1072" height="1.5" fill="#1b1b1b"/>
+<text x="64" y="730" font-family="Noto Sans CJK KR" font-size="21" font-weight="400" fill="#5c5c5c" text-anchor="start" >자료: 찾기쉬운 생활법령정보, 고용노동부 FAQ</text>
+<text x="1136" y="730" font-family="Noto Serif CJK KR" font-size="21" font-weight="700" fill="#5c5c5c" text-anchor="end" >나도!지식 한입만</text>
+</svg>
