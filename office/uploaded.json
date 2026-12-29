@@ -633,5 +633,10 @@
     "at": "2026-12-29T14:59",
     "machine": "HK-QC-1-PC",
     "public_at": "2026-12-29 15:00"
+  },
+  "median-income-2027-benefit-thresholds": {
+    "mode": "private",
+    "at": "2026-12-29T15:08",
+    "machine": "HK-QC-1-PC"
   }
 }
