@@ -5426,6 +5426,19 @@
    "style": "카드뉴스형·비교 중심·card 그림·일러스트 썸네일·바다색·forest·Q&A 3",
    "slug": "severance-interim-settlement-2026",
    "title": "퇴직금 중간정산 사유 2026"
+  },
+  {
+   "id": 305,
+   "track": "chart",
+   "keyword": "주주명부 폐쇄",
+   "status": "drafted",
+   "gate_pass": true,
+   "made_at": "2026-12-29",
+   "monthly_search_volume": "1260 (PC 180 / 모바일 1080)",
+   "draft_path": "stock_drafts/shareholder-register-closure-2026.md",
+   "style": "매거진형·사례 3개·clean 그림·일러스트 썸네일·보라·plum·담백한 설명체·체크리스트",
+   "slug": "shareholder-register-closure-2026",
+   "title": "주주명부 폐쇄 기간과 기준일, 12월 31일 명부로 정해요"
   }
  ],
  "backlog": {
