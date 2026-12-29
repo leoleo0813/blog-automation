@@ -262,5 +262,9 @@
   "median-income-2027-benefit-thresholds": {
     "at": "2026-12-29T15:13:39+09:00",
     "machine": "HK-QC-1-PC"
+  },
+  "business-suspension-allowance-2026": {
+    "at": "2026-12-29T15:14:25+09:00",
+    "machine": "HK-QC-1-PC"
   }
 }
