@@ -258,5 +258,9 @@
   "first-home-acquisition-tax-reduction-2026": {
     "at": "2026-12-29T15:12:33+09:00",
     "machine": "HK-QC-1-PC"
+  },
+  "median-income-2027-benefit-thresholds": {
+    "at": "2026-12-29T15:13:39+09:00",
+    "machine": "HK-QC-1-PC"
   }
 }
