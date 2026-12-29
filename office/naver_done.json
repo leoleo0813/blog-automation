@@ -270,5 +270,9 @@
   "gift-tax-exemption-limit-2027": {
     "at": "2026-12-29T15:16:11+09:00",
     "machine": "HK-QC-1-PC"
+  },
+  "severance-interim-settlement-2026": {
+    "at": "2026-12-29T15:19:01+09:00",
+    "machine": "HK-QC-1-PC"
   }
 }
