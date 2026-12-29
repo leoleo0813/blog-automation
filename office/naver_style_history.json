@@ -1,17 +1,5 @@
 [
  {
-  "slug": "dc-pension-year-end-tax-2026",
-  "at": "2026-12-11T11:46",
-  "layout": "이야기형",
-  "head": "없음",
-  "color": "초록",
-  "sep": "없음",
-  "quote": "인용",
-  "bullet": "체크",
-  "skin": "card",
-  "cards": "분홍 메모"
- },
- {
   "slug": "early-reemployment-allowance-2026",
   "at": "2026-12-11T11:52",
   "layout": "묻고 답하기",
@@ -358,5 +346,17 @@
   "bullet": "체크",
   "skin": "notebook",
   "cards": "모눈 파랑"
+ },
+ {
+  "slug": "gift-tax-exemption-limit-2027",
+  "at": "2026-12-29T13:21",
+  "layout": "체크리스트형",
+  "head": "체크",
+  "color": "먹색",
+  "sep": "없음",
+  "quote": "인용",
+  "bullet": "동그라미 번호",
+  "skin": "card",
+  "cards": "분홍 메모"
  }
 ]
