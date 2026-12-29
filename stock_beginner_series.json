@@ -5452,6 +5452,19 @@
       "style": "리포트형·단계+막대+비교 그림 3장·blueprint·글자 썸네일·숲·charcoal·옆자리 선배·요약표",
       "slug": "gift-tax-exemption-limit-2027",
       "title": "증여세 공제 한도 2027, 자녀 5천만원은 10년 합산이에요"
+    },
+    {
+      "id": 307,
+      "slug": "company-childbirth-support-tax-free-2026",
+      "title": "회사 출산지원금 비과세 2026, 출생 후 2년·2회까지 전액 세금 0원",
+      "status": "drafted",
+      "gate_pass": true,
+      "made_at": "2026-12-29",
+      "track": "life",
+      "keyword": "출산지원금",
+      "monthly_search_volume": "9160 (PC 2550 / 모바일 6610)",
+      "draft_path": "stock_drafts/company-childbirth-support-tax-free-2026.md",
+      "style": "대화형·card 스킨·노을·본명조·일러스트 썸네일·비교+단계+막대·한 줄 정리"
     }
   ],
   "backlog": {

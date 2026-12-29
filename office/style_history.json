@@ -1,25 +1,5 @@
 [
  {
-  "slug": "worker-vacation-support-points-2026",
-  "at": "2026-12-18T10:12",
-  "layout": "매거진형",
-  "skin": "clean",
-  "toc": "목차 없음",
-  "thumb": "글자",
-  "related": "카드형",
-  "intro": "질문형",
-  "flow": "비교 중심",
-  "heading": "번호+질문",
-  "box": "점선 메모",
-  "palette": "먹색",
-  "font": "본명조",
-  "list_style": "문단 위주",
-  "ending": "체크리스트",
-  "qa": 6,
-  "figures": "막대+비교+단계",
-  "tone": "다정한 해요체"
- },
- {
   "slug": "santa-rally-kospi-odds-2026",
   "at": "2026-12-18T15:14",
   "layout": "대화형",
@@ -595,5 +575,25 @@
   "qa": 4,
   "figures": "단계+막대+비교",
   "tone": "옆자리 선배"
+ },
+ {
+  "slug": "company-childbirth-support-tax-free-2026",
+  "at": "2026-12-29T13:33",
+  "layout": "대화형",
+  "skin": "card",
+  "toc": "목차 없음",
+  "thumb": "일러스트",
+  "related": "목록형",
+  "intro": "질문형",
+  "flow": "비교 중심",
+  "heading": "번호+질문",
+  "box": "그림자 카드",
+  "palette": "노을",
+  "font": "본명조",
+  "list_style": "목록 위주",
+  "ending": "한 줄 정리",
+  "qa": 3,
+  "figures": "비교+단계+막대",
+  "tone": "다정한 해요체"
  }
 ]
