@@ -254,5 +254,9 @@
   "substitute-holidays-2027": {
     "at": "2026-12-28T09:57:55+09:00",
     "machine": "HK-QC-1-PC"
+  },
+  "first-home-acquisition-tax-reduction-2026": {
+    "at": "2026-12-29T15:12:33+09:00",
+    "machine": "HK-QC-1-PC"
   }
 }
