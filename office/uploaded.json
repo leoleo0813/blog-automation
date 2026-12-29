@@ -627,5 +627,10 @@
     "at": "2026-12-29T14:45",
     "machine": "HK-QC-1-PC",
     "public_at": "2026-12-29 14:51"
+  },
+  "business-suspension-allowance-2026": {
+    "mode": "private",
+    "at": "2026-12-29T14:59",
+    "machine": "HK-QC-1-PC"
   }
 }
