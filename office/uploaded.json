@@ -597,5 +597,10 @@
     "at": "2026-12-28T14:29",
     "machine": "HK-QC-1-PC",
     "public_at": "2026-12-28 14:29"
+  },
+  "shareholder-register-closure-2026": {
+    "mode": "private",
+    "at": "2026-12-29T13:13",
+    "machine": "HK-QC-1-PC"
   }
 }
