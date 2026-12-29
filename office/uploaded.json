@@ -603,5 +603,10 @@
     "at": "2026-12-29T13:13",
     "machine": "HK-QC-1-PC",
     "public_at": "2026-12-29 13:15"
+  },
+  "gift-tax-exemption-limit-2027": {
+    "mode": "private",
+    "at": "2026-12-29T13:28",
+    "machine": "HK-QC-1-PC"
   }
 }
