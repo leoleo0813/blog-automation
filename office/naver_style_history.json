@@ -1,41 +1,5 @@
 [
  {
-  "slug": "sickness-benefit-pilot-2026",
-  "at": "2026-12-11T13:35",
-  "layout": "단계 따라가기",
-  "head": "삼각형",
-  "color": "파랑",
-  "sep": "점",
-  "quote": "따옴표",
-  "bullet": "점",
-  "skin": "editorial",
-  "cards": "공책"
- },
- {
-  "slug": "jeonse-guarantee-fee-support-2026",
-  "at": "2026-12-11T13:42",
-  "layout": "요약 먼저",
-  "head": "없음",
-  "color": "청록",
-  "sep": "없음",
-  "quote": "인용",
-  "bullet": "체크",
-  "skin": "clean",
-  "cards": "모눈 파랑"
- },
- {
-  "slug": "national-health-checkup-cost-2026",
-  "at": "2026-12-14T09:11",
-  "layout": "묻고 답하기",
-  "head": "Q",
-  "color": "주황",
-  "sep": "긴 줄",
-  "quote": "막대",
-  "bullet": "동그라미 번호",
-  "skin": "card",
-  "cards": "분홍 메모"
- },
- {
   "slug": "newborn-special-loan-2026",
   "at": "2026-12-14T09:50",
   "layout": "이야기형",
@@ -358,5 +322,41 @@
   "bullet": "대시",
   "skin": "editorial",
   "cards": "공책"
+ },
+ {
+  "slug": "median-income-2027-benefit-thresholds",
+  "at": "2026-12-29T15:00",
+  "layout": "묻고 답하기",
+  "head": "삼각형",
+  "color": "파랑",
+  "sep": "점",
+  "quote": "따옴표",
+  "bullet": "체크",
+  "skin": "blueprint",
+  "cards": "칠판"
+ },
+ {
+  "slug": "first-home-acquisition-tax-reduction-2026",
+  "at": "2026-12-29T15:02",
+  "layout": "사례로 풀기",
+  "head": "체크",
+  "color": "빨강",
+  "sep": "선",
+  "quote": "굵은 줄",
+  "bullet": "점",
+  "skin": "card",
+  "cards": "분홍 메모"
+ },
+ {
+  "slug": "first-home-acquisition-tax-reduction-2027",
+  "at": "2026-12-29T15:03",
+  "layout": "체크리스트형",
+  "head": "번호",
+  "color": "청록",
+  "sep": "마름모",
+  "quote": "인용",
+  "bullet": "화살표",
+  "skin": "notebook",
+  "cards": "크라프트"
  }
 ]

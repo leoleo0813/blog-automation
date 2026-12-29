@@ -5504,6 +5504,19 @@
       "monthly_search_volume": "1360 (PC 620 / 모바일 740)",
       "draft_path": "stock_drafts/business-suspension-allowance-2026.md",
       "style": "리포트형·blueprint·보라·기본 글꼴·사례형 도입·사례 3개·Q&A 4·그림 막대+비교+단계"
+    },
+    {
+      "id": 311,
+      "slug": "median-income-2027-benefit-thresholds",
+      "title": "기준중위소득 2027 4인 가구 얼마",
+      "status": "drafted",
+      "gate_pass": true,
+      "made_at": "2026-12-29",
+      "track": "life",
+      "keyword": "기준중위소득",
+      "monthly_search_volume": "3100 (PC 1100 / 모바일 2000)",
+      "draft_path": "stock_drafts/median-income-2027-benefit-thresholds.md",
+      "style": "한눈요약형·editorial·바다·나눔명조·실수형 도입·Q&A 6·그림 비교+막대"
     }
   ],
   "backlog": {
