@@ -5465,6 +5465,19 @@
       "monthly_search_volume": "9160 (PC 2550 / 모바일 6610)",
       "draft_path": "stock_drafts/company-childbirth-support-tax-free-2026.md",
       "style": "대화형·card 스킨·노을·본명조·일러스트 썸네일·비교+단계+막대·한 줄 정리"
+    },
+    {
+      "id": 308,
+      "slug": "home-childcare-allowance-2026",
+      "title": "가정양육수당 월 10만원 대상과 신청 2026",
+      "status": "drafted",
+      "gate_pass": true,
+      "made_at": "2026-12-29",
+      "track": "life",
+      "keyword": "양육수당",
+      "monthly_search_volume": "4180 (PC 790 / 모바일 3390)",
+      "draft_path": "stock_drafts/home-childcare-allowance-2026.md",
+      "style": "한눈요약형·editorial·바다·나눔명조·숫자형 도입·질문 사다리·Q&A 6·그림 비교+막대"
     }
   ],
   "backlog": {
