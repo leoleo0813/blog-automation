@@ -272,7 +272,7 @@ def produce(topic):
     lines.clear()
     ok = False
     try:
-        say(f'시작 ({MACHINE}) · 주제: {topic or "기획이 고름"} · 서버판 2026-12-28')
+        say(f'시작 ({MACHINE}) · 주제: {topic or "기획이 고름"} · 서버판 2026-12-29')
         r = git('pull', '--rebase', '--autostash')
         say('git pull: ' + (r.stdout.strip().splitlines() or ['완료'])[-1][:120])
         if not set_lock(True):
@@ -507,10 +507,17 @@ def status_payload():
     else:
         st['members']['naver'] = {'state': 'idle', 'task': '네이버 묶음 기다리는 중', 'at': ''}
     if RESULT.exists():
-        res = json.loads(RESULT.read_text(encoding='utf-8'))
-        tp = ROOT / res.get('threads', '')
-        res['threads_text'] = tp.read_text(encoding='utf-8') if tp.is_file() else ''
-        st['result'] = res
+        try:   # result.json 칸 모양이 가끔 다르다(threads: true 등) — 화면이 멈추지 않게
+            res = json.loads(RESULT.read_text(encoding='utf-8'))
+            th = res.get('threads')
+            if not isinstance(th, str) or not th:
+                th = f"threads/{res.get('slug', '')}.txt"
+                res['threads'] = th
+            tp = ROOT / th
+            res['threads_text'] = tp.read_text(encoding='utf-8') if tp.is_file() else ''
+            st['result'] = res
+        except Exception as e:
+            print('result.json 읽기 건너뜀:', e, flush=True)
     return st
 
 
