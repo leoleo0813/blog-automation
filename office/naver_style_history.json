@@ -1,17 +1,5 @@
 [
  {
-  "slug": "maternity-leave-pay-2026",
-  "at": "2026-12-11T13:14",
-  "layout": "표 먼저",
-  "head": "괄호",
-  "color": "빨강",
-  "sep": "선",
-  "quote": "전구",
-  "bullet": "대시",
-  "skin": "blueprint",
-  "cards": "크라프트"
- },
- {
   "slug": "sickness-benefit-pilot-2026",
   "at": "2026-12-11T13:35",
   "layout": "단계 따라가기",
@@ -358,5 +346,17 @@
   "bullet": "화살표",
   "skin": "clean",
   "cards": "크라프트"
+ },
+ {
+  "slug": "business-suspension-allowance-2026",
+  "at": "2026-12-29T14:54",
+  "layout": "표 먼저",
+  "head": "네모",
+  "color": "보라",
+  "sep": "긴 줄",
+  "quote": "전구",
+  "bullet": "대시",
+  "skin": "editorial",
+  "cards": "공책"
  }
 ]
