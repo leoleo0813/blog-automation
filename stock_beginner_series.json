@@ -5491,6 +5491,19 @@
       "monthly_search_volume": "1260 (PC 240 / 모바일 1020)",
       "draft_path": "stock_drafts/reverse-stock-split-coin-stock-2026.md",
       "style": "매거진형·clean·먹색·나눔고딕·대화형 도입·결론 먼저·Q&A 5·그림 막대+단계"
+    },
+    {
+      "id": 310,
+      "slug": "business-suspension-allowance-2026",
+      "title": "휴업수당 계산 방법 2026, 평균임금 70%",
+      "status": "drafted",
+      "gate_pass": true,
+      "made_at": "2026-12-29",
+      "track": "life",
+      "keyword": "휴업수당",
+      "monthly_search_volume": "1360 (PC 620 / 모바일 740)",
+      "draft_path": "stock_drafts/business-suspension-allowance-2026.md",
+      "style": "리포트형·blueprint·보라·기본 글꼴·사례형 도입·사례 3개·Q&A 4·그림 막대+비교+단계"
     }
   ],
   "backlog": {
