@@ -5517,6 +5517,19 @@
       "monthly_search_volume": "3100 (PC 1100 / 모바일 2000)",
       "draft_path": "stock_drafts/median-income-2027-benefit-thresholds.md",
       "style": "한눈요약형·editorial·바다·나눔명조·실수형 도입·Q&A 6·그림 비교+막대"
+    },
+    {
+      "id": 312,
+      "slug": "first-home-acquisition-tax-reduction-2026",
+      "title": "생애최초 취득세 감면 조건과 한도 2026",
+      "status": "drafted",
+      "gate_pass": true,
+      "made_at": "2026-12-29",
+      "track": "life",
+      "keyword": "생애최초 취득세 감면",
+      "monthly_search_volume": "7750 (PC 2140 / 모바일 5610)",
+      "draft_path": "stock_drafts/first-home-acquisition-tax-reduction-2026.md",
+      "style": "가이드북형·blueprint·보라·기본 글꼴·사례형 도입·Q&A 3·그림 막대+단계"
     }
   ],
   "backlog": {
