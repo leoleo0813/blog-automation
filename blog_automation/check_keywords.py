@@ -13,7 +13,7 @@ import time
 from pathlib import Path
 
 from blog_automation import naver_keyword_tool
-from blog_automation.fill_search_volume import _threshold_for
+from blog_automation.fill_search_volume import _threshold_for, band
 
 QUEUE_PATH = Path('stock_beginner_series.json')
 
@@ -40,8 +40,8 @@ def main():
         print("네이버 검색광고 시크릿 미설정 - 조회할 수 없습니다.")
         return
 
-    print(f"{'키워드':<28} {'월간검색량':>10} {'PC':>7} {'모바일':>8} {'기준':>6} {'판정':>6}")
-    print('-' * 74)
+    print(f"{'키워드':<28} {'월간검색량':>10} {'PC':>7} {'모바일':>8} {'기준':>6} {'판정':>6} {'추천':>6}")
+    print('-' * 82)
 
     for keyword in keywords:
         threshold, topic_kind = _threshold_for(keyword)
@@ -59,7 +59,7 @@ def main():
         note = '' if result['matched'] else f"  ※유사어 '{result['keyword']}'"
         print(
             f"{keyword:<28} {result['total']:>10,} {result['pc']:>7,} "
-            f"{result['mobile']:>8,} {threshold:>6} {verdict:>6}{note}"
+            f"{result['mobile']:>8,} {threshold:>6} {verdict:>6} {band(result['total'], threshold):>6}{note}"
         )
         time.sleep(0.3)  # API 호출 간격을 살짝 둔다
 

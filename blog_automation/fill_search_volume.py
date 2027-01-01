@@ -6,8 +6,10 @@
 `확인필요` 상태가 그대로 남으므로 사람이 수동으로 확인하면 된다.
 
 임계값 (CLAUDE.md Section 7.2 게이트 1):
-    일반 주제        월 500 이상
+    일반 주제        월 300 이상
     세부·제도 주제   월 100 이상
+2026-12-29 사용자 요청: 큰 키워드(월 1만 이상)는 정부·언론·큰 블로그에 밀려 12페이지 밖이라
+'적정 구간'(기준~5,000)의 구체적인 질문형 키워드를 먼저 고른다 → band().
 제도·세금·한도성 키워드는 자동으로 세부 주제로 보고 100을 적용한다.
 
     python -m blog_automation.fill_search_volume stock_drafts/<slug>.md
@@ -22,7 +24,9 @@ from blog_automation import naver_keyword_tool
 QUEUE_PATH = Path('stock_beginner_series.json')
 DETAIL_TOPIC_HINTS = ('세금', '세율', '소득세', '양도소득', '공제', '한도', 'isa', '연금', '신고', '과세')
 
-GENERAL_THRESHOLD = 500
+GENERAL_THRESHOLD = 300
+SWEET_MAX = 5000      # 이 아래가 새 블로그가 1페이지를 노릴 수 있는 구간
+HARD_MIN = 10000      # 이 위는 경쟁이 너무 커서 주 키워드로 쓰지 않는다
 DETAIL_THRESHOLD = 100
 
 
@@ -31,6 +35,17 @@ def _threshold_for(keyword):
     if any(hint in lowered for hint in DETAIL_TOPIC_HINTS):
         return DETAIL_THRESHOLD, '세부·제도'
     return GENERAL_THRESHOLD, '일반'
+
+
+def band(total, threshold):
+    """검색량 구간 추천: ★적정 / 큰편 / 경쟁큼 / 부족"""
+    if total < threshold:
+        return '부족'
+    if total <= SWEET_MAX:
+        return '★적정'
+    if total < HARD_MIN:
+        return '큰편'
+    return '경쟁큼'
 
 
 def _read_field(text, key):

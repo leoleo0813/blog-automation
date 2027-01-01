@@ -36,11 +36,19 @@ python -m blog_automation.office --set writer blocked "출처 2곳 확인 실패
 ## ① 기획·리서치 (planner, 목표 6분)
 1. `git pull -q --rebase --autostash && python -m blog_automation.office --set planner working "차례 확인"`
 2. 주제를 받았으면 그 주제의 키워드 변형 5개. 비어 있으면 시리즈 JSON 마지막 2개 track: 생활정보 2편 뒤 차트 1편(마감 있는 지원금·세금은 생활정보 우선). 후보 8~10개.
+   **키워드 고르는 기준(2026-12-29 개편 — 큰 키워드는 12페이지 밖이라 조회수가 안 나옴)**: 후보의 **절반 이상을 구체적인 질문·상황형**으로 만든다 —
+   큰 주제 + 상황 한 가지(자진퇴사·알바·기한·계산·취하·중복·거절·예외·필요서류·받는 중 등). 예: `실업급여 조건`(X) → `실업급여 자진퇴사 인정`, `실업급여 받는 중 알바`, `임금체불 진정 취하`.
+   `실업급여`, `연말정산`처럼 한두 단어짜리 큰 키워드만 후보로 내지 않는다.
 3. 겹침: `ls stock_drafts stock_drafts/발행완료 | grep -i "<영어 키워드>"` 한 번.
 4. keyword_requests/request.txt 커밋·푸시 → **바로** 유력 후보 1~2개 WebSearch 리서치 시작.
    20초마다 `git pull -q` 후 result.txt 첫 줄 '요청 커밋'이 내 것인지 확인. 30분 안의 같은 키워드 결과가 있으면 그걸 쓴다.
    실패 확인: `curl -s "https://api.github.com/repos/leoleo0813/blog-automation/actions/workflows/check-keywords-file.yml/runs?per_page=1"` → failure면 즉시 1번 재요청.
-5. 월 500 이상·겹침 없음 중 최고 → 숫자 2곳 확인을 마치고 office/work/<slug>-research.md(숫자 | 출처1 | 출처2, 그림용 숫자 묶음).
+5. **검색량이 가장 큰 것이 아니라** 결과표 '추천' 칸이 **★적정**(기준~월 5,000)이고 겹침 없는 후보 중, 가장 구체적인 질문형을 고른다.
+   ★적정이 없으면 '큰편'(5,000~1만) 중 가장 구체적인 것. **'경쟁큼'(1만 이상)은 주 키워드로 쓰지 않는다** — 그 주제를 쓰고 싶으면 세부 질문형으로 다시 측정한다.
+   WebSearch 한 번으로 그 키워드 1페이지가 정부·언론·큰 카페뿐이고 개인 블로그가 없으면 다음 후보로 넘어간다.
+   제목은 고른 세부 키워드(독자의 질문)를 **맨 앞**에 두고, 큰 키워드는 뒤에 한 번만(예: "실업급여 받는 중 알바하면? 신고 안 하면 생기는 일").
+   같은 큰 주제의 기존 글이 있으면 본문 '함께 보면 좋은 글'에 서로 이어지게 넣는다(주제 묶음).
+   고른 뒤 숫자 2곳 확인을 마치고 office/work/<slug>-research.md(숫자 | 출처1 | 출처2, 그림용 숫자 묶음).
 6. `python -m blog_automation.style_dice <slug>` → office/work/<slug>-style.md(이번 글의 구조·양식·글꼴·색·그림 종류).
 7. `--handoff planner writer "..."` 그리고 `--set designer working "설계서대로 그림 시작"`.
 
@@ -80,4 +88,4 @@ python -m blog_automation.office --set writer blocked "출처 2곳 확인 실패
 - 출처가 부족하면 다음 후보. 3개 후보 모두 안 되면 글은 만들지 말고 사용자_할일.md에 이유를 적어 푸시, planner blocked.
 
 ## 끝나면
-마지막 답변에 한국어로 짧게: 제목, 고른 이유(검색량), 확인한 출처, 이번 스타일(설계서 요약), 저장 위치.
+마지막 답변에 한국어로 짧게: 제목, 고른 이유(검색량·추천 구간·왜 이 세부 키워드인지), 확인한 출처, 이번 스타일(설계서 요약), 저장 위치.
