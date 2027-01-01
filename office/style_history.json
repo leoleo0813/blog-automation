@@ -1,25 +1,5 @@
 [
  {
-  "slug": "social-insurance-rates-2027",
-  "at": "2026-12-21T11:05",
-  "layout": "대화형",
-  "skin": "card",
-  "toc": "목차 있음",
-  "thumb": "글자",
-  "related": "목록형",
-  "intro": "실수형",
-  "flow": "비교 중심",
-  "heading": "질문 위주",
-  "box": "왼쪽 줄 상자",
-  "palette": "보라",
-  "font": "나눔명조",
-  "list_style": "문단 위주",
-  "ending": "체크리스트",
-  "qa": 3,
-  "figures": "비교+단계+막대",
-  "tone": "다정한 해요체"
- },
- {
   "slug": "dismissal-notice-pay-2026",
   "at": "2026-12-22T16:03",
   "layout": "가이드북형",
@@ -596,6 +576,26 @@
   "ending": "체크리스트",
   "qa": 5,
   "figures": "비교+단계+막대",
+  "tone": "담백한 설명체"
+ },
+ {
+  "slug": "silson-claim-period-3-years",
+  "at": "2027-01-01T13:49",
+  "layout": "카드뉴스형",
+  "skin": "card",
+  "toc": "목차 있음",
+  "thumb": "글자",
+  "related": "목록형",
+  "intro": "대화형",
+  "flow": "사례 3개",
+  "heading": "질문 위주",
+  "box": "그림자 카드",
+  "palette": "노을",
+  "font": "본명조",
+  "list_style": "표 위주",
+  "ending": "한 줄 정리",
+  "qa": 4,
+  "figures": "막대+비교+단계",
   "tone": "담백한 설명체"
  }
 ]

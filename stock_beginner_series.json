@@ -5543,6 +5543,19 @@
       "monthly_search_volume": "540 (PC 190 / 모바일 350)",
       "draft_path": "stock_drafts/year-end-tax-donation-receipt-2026.md",
       "style": "스토리형·clean·먹색·본고딕·질문형 도입·FAQ 4·그림 비교+단계+막대"
+    },
+    {
+      "id": 314,
+      "slug": "silson-claim-period-3-years",
+      "title": "실비보험 청구기간 3년, 지나면 못 받나요? 지난 병원비 몰아서 청구하는 순서와 서류",
+      "status": "drafted",
+      "gate_pass": true,
+      "made_at": "2027-01-01",
+      "track": "life",
+      "keyword": "실비보험 청구기간",
+      "monthly_search_volume": "3190 (자동 수집, 광고클릭 21.5)",
+      "draft_path": "stock_drafts/silson-claim-period-3-years.md",
+      "style": "카드뉴스형·card·노을·본명조·대화형 도입·FAQ 4·그림 막대+비교+단계"
     }
   ],
   "backlog": {

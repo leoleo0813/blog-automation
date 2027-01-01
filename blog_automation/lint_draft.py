@@ -98,6 +98,11 @@ def lint(path, series):
             if w in h and len(h) < 60:
                 fails.append(f"제목·소제목 금지 어휘 '{w}': {h.strip()[:30]}")
 
+    def _uploaded():
+        try:
+            return set(json.loads(Path('office/uploaded.json').read_text(encoding='utf-8')))
+        except Exception:
+            return set()
     targets = re.findall(re.escape(BLOG) + r'([^"#?]+)', html)
     usable = 0
     for t in set(targets):
@@ -110,7 +115,7 @@ def lint(path, series):
             fails.append(f"발행 보류(gate_pass:false) 글로 가는 내부 링크: {t}")
         else:
             usable += 1
-            if it.get('status') != 'published':
+            if it.get('status') != 'published' and t not in _uploaded():   # 오피스·폰으로 올린 글(office/uploaded.json)도 발행으로 본다
                 warns.append(f"아직 발행 전인 글로 가는 링크(그 글을 먼저 발행할 것): {t}")
     if usable < MIN_INTERNAL_LINKS:
         msg = f"블로그 내부 링크 {usable}개 (최소 {MIN_INTERNAL_LINKS}개)"
