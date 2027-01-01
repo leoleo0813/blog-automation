@@ -108,3 +108,29 @@ if __name__ == '__main__':
     import sys
     result = lookup(sys.argv[1])
     print(result)
+
+
+def related(hints):
+    """씨앗 키워드(최대 5개)로 연관 키워드 전체를 받는다 — 2027-01-01 키워드 자동 수집용.
+
+    반환: [{'keyword','pc','mobile','total','clicks','comp'}] — comp는 광고 경쟁 정도(낮음·중간·높음),
+    clicks는 월평균 광고 클릭 수(PC+모바일). 둘 다 '광고 단가·수익성' 신호이지 검색 순위 경쟁도는 아니다.
+    """
+    hint = ','.join(h.replace(' ', '') for h in hints[:5])
+    resp = requests.get(
+        BASE_URL + KEYWORD_URI,
+        params={'hintKeywords': hint, 'showDetail': '1'},
+        headers=_headers('GET', KEYWORD_URI),
+        timeout=30,
+    )
+    resp.raise_for_status()
+    out = []
+    for r in resp.json().get('keywordList', []):
+        pc, mo = _to_int(r.get('monthlyPcQcCnt')), _to_int(r.get('monthlyMobileQcCnt'))
+        try:
+            clicks = float(r.get('monthlyAvePcClkCnt') or 0) + float(r.get('monthlyAveMobileClkCnt') or 0)
+        except (TypeError, ValueError):
+            clicks = 0.0
+        out.append({'keyword': r.get('relKeyword', ''), 'pc': pc, 'mobile': mo, 'total': pc + mo,
+                    'clicks': round(clicks, 1), 'comp': r.get('compIdx', '')})
+    return out
