@@ -655,5 +655,10 @@
     "mode": "phone",
     "at": "2027-01-01T14:10",
     "machine": "phone-manual"
+  },
+  "severance-pay-tax-calculation-2027": {
+    "mode": "phone",
+    "at": "2027-01-01T14:10",
+    "machine": "phone-manual"
   }
 }
