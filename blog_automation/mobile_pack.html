@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>티스토리 폰 업로드 도우미</title>
-<meta name="claude:search" content="폰 브라우저에서 티스토리 글쓰기 HTML 모드에 붙여 넣을 제목, 본문 HTML, 태그, 글 주소를 버튼 하나로 복사하는 도우미 페이지. 순서대로 따라 하는 단계 카드와 썸네일 이미지 저장이 있다. 블로그 업로드 체크리스트.">
+<meta name="claude:search" content="폰 브라우저에서 티스토리 글쓰기 HTML 모드에 붙여 넣을 제목, 본문 HTML, 태그, 글 주소를 버튼 하나로 복사하는 도우미 페이지. 순서대로 따라 하는 단계 카드와 썸네일·본문 그림·카드 이미지 저장 갤러리가 있다. 블로그 업로드 체크리스트.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@500;800&family=Noto+Sans+KR:wght@400;700;800&display=swap" rel="stylesheet">
 <style>
@@ -34,7 +34,7 @@ h2{font:800 22px/1.25 'Noto Sans KR',sans-serif;margin:18px 0 4px}
 .copy:focus-visible,.tabs button:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
 .step.done .copy{background:var(--card);color:var(--ink);border:2px solid var(--em)}
 textarea.fb{position:fixed;left:-9999px;top:0}
-.thumb img{width:100%;border-radius:12px;border:1px solid var(--line);display:block}
+.gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}.gal figure{margin:0}.gal img{width:100%;border-radius:10px;border:1px solid var(--line);display:block;-webkit-touch-callout:default}.gal figcaption{font-size:13px;color:var(--soft);margin-top:4px;overflow-wrap:anywhere}.gal a{color:var(--em);font-weight:700}
 .toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:999px;font-weight:700;opacity:0;transition:opacity .2s;pointer-events:none}
 .toast.on{opacity:1}
 @media(prefers-reduced-motion:reduce){.toast{transition:none}}
@@ -93,7 +93,8 @@ function render() {
         <div><b>${s.t}</b><small>${esc(s.hint)}</small>
         <div class="val">${esc(s.short || s.v || '(없음)')}</div>
         <button type="button" class="copy" data-k="${s.k}">${d[s.k] ? '다시 복사' : s.t + ' 복사'}</button></div></div>`).join('')}
-    ${p.thumb ? `<div class="step"><div class="n">5</div><div><b>대표 이미지(선택)</b><small>대표 이미지가 안 잡히면 그림을 길게 눌러 저장한 뒤 발행 설정에서 올려 주세요</small><div class="thumb"><img src="${p.thumb}" alt="${esc(p.title)} 썸네일"></div></div></div>` : ''}
+    ${(p.images || []).length ? `<div class="step"><div class="n">5</div><div><b>그림 저장하기(${p.images.length}장)</b><small>본문에는 그림이 주소로 이미 들어가 있어요. 티스토리에 직접 올리고 싶으면 그림을 길게 눌러 저장하거나, 안 되면 [원본 열기]를 눌러 새 창에서 길게 눌러 저장해요. 대표 이미지는 발행 설정에서 올려요.</small>
+      <div class="gal">${p.images.map(im => `<figure><img src="${im.data}" alt="${esc(im.alt || im.label)}"><figcaption><b>${esc(im.label)}</b>${im.alt ? ' · ' + esc(im.alt) : ''}<br><a href="${esc(im.url)}" target="_blank" rel="noopener">원본 열기</a> · ${esc(im.name)}</figcaption></figure>`).join('')}</div></div></div>` : ''}
     <div class="step"><div class="n">6</div><div><b>다 올렸으면</b><small>채팅에 "폰으로 ${esc(p.slug)} 올렸어"라고 알려 주세요. 기록해 두지 않으면 PC 오피스가 같은 글을 또 올려요.</small></div></div>`;
 }
 

@@ -171,6 +171,8 @@ def lint(path, series):
     if fm.get('track') == 'life' and not re.search(r'\d', str(fm.get('title', ''))):
         warns.append("[지원금] 생활정보 제목에 숫자(연도·금액·마감일) 없음 — 대상+금액+마감+지역 공식")
 
+    if '최종 검토일' in text:
+        warns.append("[말투] '최종 검토일' 줄은 넣지 않는다(2027-01-01 사용자 요청)")
     # 2027-01-01 사용자 요청: '가상 인물 A씨' 식 예시는 AI 티가 난다 → '만약 ~라면' 상황 가정으로
     persona = re.findall(r'가상\s*(?:인물|사례|의)|[A-Z]씨', text)
     if persona:

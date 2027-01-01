@@ -21,11 +21,7 @@
   - **Title must reflect the H2 sections' actual topics** — write the H2 structure first, then compose a title that summarizes what those sections cover (not a generic hook or empathy line only). A reader should be able to guess most of the H2 topics from the title alone; this also keeps the title keyword-aligned with the body for SEO/GEO.
   - **Never write a wall of text.** No paragraph may run longer than 3 sentences. Anything enumerable (steps, causes, examples, tips) MUST be an `<ul>`/`<ol>` list, never comma-spliced prose or "첫째, 둘째, 셋째" run into a paragraph. This is a readability/SEO/GEO requirement, not a style preference — long undifferentiated paragraphs are the #1 complaint about past posts.
   - Structure (every element below is required, not optional decoration):
-    0. **Last-reviewed date line** — directly under the title, before the introduction, visible to readers (not just Blogger's own hidden `dateModified` metadata):
-       ```html
-       <p style="font-size:13px;color:#888;">최종 검토일: YYYY-MM-DD</p>
-       ```
-       Use today's actual generation date. This is an E-E-A-T signal — a reader (and a crawler) should see at a glance that the page was recently checked, not just when it was first published.
+    0. **No '최종 검토일' line** (2027-01-01 사용자 요청): do not put a visible last-reviewed date line in the body. Keep the 기준일 in front matter and write dates next to the numbers they belong to ("2026년 11월 국세청 안내 기준").
     1. **Introduction:** Empathy + core summary, 2-3 short sentences.
     2. **TL;DR box** — immediately after the intro, before any H2. 3 bullet points, the reader's key takeaways, in a highlighted box:
        ```html

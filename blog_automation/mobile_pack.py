@@ -48,7 +48,18 @@ def post(slug, practice=False):
     thumb = ROOT / 'assets' / 'thumbnails' / f'{slug}.png'
     if thumb.exists():
         body = f'<p style="text-align:center;"><img src="{RAW}assets/thumbnails/{slug}.png" alt="{html.escape(title)}" style="max-width:100%;"></p>\n' + body
-    return {'slug': slug, 'title': title, 'body': body, 'tags': fm.get('tags', ''),
+    body = re.sub(r'<p[^>]*>최종 검토일:[^<]*</p>\s*', '', body)   # 2027-01-01 사용자 요청: 최종 검토일 줄 빼기
+    imgs = []   # 폰에서 저장해 티스토리에 직접 올릴 그림: 썸네일 + 본문 그림 + 쓰레드 카드
+    if thumb.exists():
+        imgs.append(('대표 이미지(썸네일)', 'assets/thumbnails/' + thumb.name, ''))
+    for m in re.finditer(r'<img src="' + re.escape(RAW) + r'(assets/figures/[^"]+)"[^>]*alt="([^"]*)"', body):
+        imgs.append((f'본문 그림 {len(imgs) + (0 if thumb.exists() else 1)}', m.group(1), m.group(2)))
+    for c in sorted((ROOT / 'assets' / 'carousel').glob(f'{slug}-[0-9][0-9].png')):
+        imgs.append((f'카드 {c.stem[-2:]}', 'assets/carousel/' + c.name, '쓰레드·SNS용'))
+    images = [{'label': lb, 'url': RAW + rel, 'alt': alt, 'name': Path(rel).name,
+               'data': 'data:image/png;base64,' + base64.b64encode((ROOT / rel).read_bytes()).decode()}
+              for lb, rel, alt in imgs if (ROOT / rel).exists()]
+    return {'slug': slug, 'title': title, 'body': body, 'tags': fm.get('tags', ''), 'images': images,
             'thumb': ('data:image/png;base64,' + base64.b64encode(thumb.read_bytes()).decode()) if thumb.exists() else '',
             'chars': len(re.sub(r'<[^>]+>', '', body)), 'practice': practice}
 
