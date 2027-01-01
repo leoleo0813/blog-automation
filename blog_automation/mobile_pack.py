@@ -2,7 +2,7 @@
 
     python -m blog_automation.mobile_pack [slug ...] --out <파일.html>
 
-slug를 안 주면 아직 업로드 안 된 새 글(시리즈 items, drafted)을 모은다. 없으면 가장 최근 글 1편을 '연습용'으로 넣는다.
+slug를 안 주면 아직 업로드 안 된 새 글(시리즈 items, drafted)을 모은다. 없으면 빈 페이지.
 본문은 PC 업로더와 같게: 맨 위 썸네일(저장소 주소 그림) + 원고 본문. 그림은 저장소 주소라 폰에서 따로 올릴 필요 없다.
 폰에서 올린 뒤에는 office/uploaded.json에 기록해야 PC 오피스가 같은 글을 다시 올리지 않는다(채팅으로 알려 주면 Claude가 기록).
 """
@@ -67,9 +67,7 @@ def main():
     practice = False
     if args:
         slugs = args
-    elif not slugs:
-        slugs = [max(up.items(), key=lambda kv: kv[1].get('at', ''))[0]]
-        practice = True
+    # 새 글이 없으면 빈 페이지('올릴 글이 없어요'). 이미 발행한 글을 연습용으로 넣지 않는다(2027-01-01 중복 발행 사고).
     posts = [post(s, practice or s in up) for s in slugs]
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(build(posts), encoding='utf-8')
