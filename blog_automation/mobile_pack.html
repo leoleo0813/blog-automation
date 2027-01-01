@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>티스토리 폰 업로드 도우미</title>
+<meta name="claude:search" content="폰 브라우저에서 티스토리 글쓰기 HTML 모드에 붙여 넣을 제목, 본문 HTML, 태그, 글 주소를 버튼 하나로 복사하는 도우미 페이지. 순서대로 따라 하는 단계 카드와 썸네일 이미지 저장이 있다. 블로그 업로드 체크리스트.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@500;800&family=Noto+Sans+KR:wght@400;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#04140d);--ink:light-dark(#0b0f0d,#eaf5ef);--soft:light-dark(#4b5a53,#9db8aa);--em:#00a86b;--pink:light-dark(#ffd6e0,#4a2430);--card:light-dark(#f3f7f5,#0b2419);--line:light-dark(#d6e3dc,#1d3b2d)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 'Noto Sans KR','Schibsted Grotesk',system-ui,sans-serif;overflow-x:clip}
+header{background:var(--em);color:#04140d;padding:22px 16px 20px}
+header h1{font:800 32px/1.05 'Schibsted Grotesk','Noto Sans KR',sans-serif;margin:0 0 8px}
+header p{margin:0;font-size:15px;max-width:60ch}
+main{max-width:720px;margin:0 auto;padding:0 16px 48px}
+.how{background:var(--pink);margin:0 -16px;padding:16px;font-size:15px}
+.how ol{margin:6px 0 0;padding-left:20px}.how li{margin:3px 0}
+.tabs{display:flex;gap:8px;overflow-x:auto;padding:16px 0 4px}
+.tabs button{flex:none;border:2px solid var(--em);background:transparent;color:var(--ink);border-radius:999px;padding:8px 14px;font:700 14px 'Noto Sans KR',sans-serif;min-height:44px;cursor:pointer}
+.tabs button[aria-pressed=true]{background:var(--em);color:#04140d}
+h2{font:800 22px/1.25 'Noto Sans KR',sans-serif;margin:18px 0 4px}
+.meta{color:var(--soft);font-size:14px;margin:0 0 12px}
+.warn{background:#ffe3e3;color:#6b0000;border-radius:12px;padding:12px 14px;font-size:15px;margin:12px 0}
+.step{display:grid;grid-template-columns:40px minmax(0,1fr);gap:12px;align-items:start;border-top:1px solid var(--line);padding:14px 0}
+.n{width:40px;height:40px;border-radius:50%;background:var(--ink);color:var(--bg);display:grid;place-items:center;font:800 18px 'Schibsted Grotesk',sans-serif}
+.step.done .n{background:var(--em);color:#04140d}
+.step b{display:block;font-size:16px}
+.step small{display:block;color:var(--soft);font-size:14px;margin:2px 0 8px}
+.val{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:8px 10px;font-size:14px;overflow-wrap:anywhere;max-height:84px;overflow:hidden;margin-bottom:8px}
+.copy{width:100%;min-height:48px;border:0;border-radius:12px;background:var(--em);color:#04140d;font:800 16px 'Noto Sans KR',sans-serif;cursor:pointer}
+.copy:focus-visible,.tabs button:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+.step.done .copy{background:var(--card);color:var(--ink);border:2px solid var(--em)}
+textarea.fb{position:fixed;left:-9999px;top:0}
+.thumb img{width:100%;border-radius:12px;border:1px solid var(--line);display:block}
+.toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:999px;font-weight:700;opacity:0;transition:opacity .2s;pointer-events:none}
+.toast.on{opacity:1}
+@media(prefers-reduced-motion:reduce){.toast{transition:none}}
+</style>
+</head>
+<body>
+<header>
+  <h1>폰으로 티스토리 올리기</h1>
+  <p>버튼을 위에서부터 차례로 눌러 복사하고, 티스토리 글쓰기 화면에 붙여 넣으면 돼요.</p>
+</header>
+<main>
+  <section class="how">
+    <b>처음 한 번만</b>
+    <ol>
+      <li>크롬 메뉴 → <b>데스크톱 사이트</b> 켜기</li>
+      <li>티스토리 관리 → 글쓰기 → 오른쪽 위 <b>기본모드 → HTML</b></li>
+      <li>아래 버튼으로 하나씩 복사해서 붙여 넣기 → <b>비공개 저장</b> → 확인 후 공개</li>
+    </ol>
+  </section>
+  <nav class="tabs" id="tabs"></nav>
+  <div id="post"></div>
+</main>
+<textarea class="fb" id="fb" aria-hidden="true" tabindex="-1"></textarea>
+<div class="toast" id="toast" role="status"></div>
+<script>
+{
+const POSTS = /*DATA*/[];
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let cur = 0, done = {};
+try { done = JSON.parse(localStorage.getItem('mp-done') || '{}'); } catch (e) {}
+const save = () => { try { localStorage.setItem('mp-done', JSON.stringify(done)); } catch (e) {} };
+const toast = t => { const el = document.getElementById('toast'); el.textContent = t; el.classList.add('on'); clearTimeout(toast.h); toast.h = setTimeout(() => el.classList.remove('on'), 1600); };
+
+function steps(p) {
+  return [
+    {k: 'title', t: '제목', hint: '제목 칸에 붙여 넣기', v: p.title},
+    {k: 'body', t: '본문 HTML', hint: `HTML 모드 본문 칸을 길게 눌러 붙여 넣기 (글자 약 ${p.chars.toLocaleString()}자, 그림은 주소로 들어가 있어요)`, v: p.body, short: p.body.slice(0, 160) + ' …'},
+    {k: 'tags', t: '태그', hint: '아래 태그 칸에 붙여 넣기 (쉼표로 나뉘어 있어요)', v: p.tags},
+    {k: 'slug', t: '글 주소(URL)', hint: '발행 설정 → URL 칸에 붙여 넣기', v: p.slug},
+  ];
+}
+
+function render() {
+  const tabs = document.getElementById('tabs');
+  tabs.innerHTML = POSTS.length > 1 ? POSTS.map((p, i) => `<button type="button" data-i="${i}" aria-pressed="${i === cur}">${i + 1}. ${esc(p.title.slice(0, 14))}…</button>`).join('') : '';
+  const p = POSTS[cur];
+  if (!p) { document.getElementById('post').innerHTML = '<p>올릴 글이 없어요.</p>'; return; }
+  const d = done[p.slug] || {};
+  const st = steps(p);
+  document.getElementById('post').innerHTML = `
+    <h2>${esc(p.title)}</h2>
+    <p class="meta">글 주소 ${esc(p.slug)}</p>
+    ${p.practice ? '<div class="warn"><b>연습용이에요.</b> 이 글은 이미 발행됐어요. 올리면 같은 글이 두 번 생기니, 연습했다면 비공개 글을 지워 주세요.</div>' : ''}
+    ${st.map((s, i) => `<div class="step${d[s.k] ? ' done' : ''}">
+        <div class="n">${d[s.k] ? '✓' : i + 1}</div>
+        <div><b>${s.t}</b><small>${esc(s.hint)}</small>
+        <div class="val">${esc(s.short || s.v || '(없음)')}</div>
+        <button type="button" class="copy" data-k="${s.k}">${d[s.k] ? '다시 복사' : s.t + ' 복사'}</button></div></div>`).join('')}
+    ${p.thumb ? `<div class="step"><div class="n">5</div><div><b>대표 이미지(선택)</b><small>대표 이미지가 안 잡히면 그림을 길게 눌러 저장한 뒤 발행 설정에서 올려 주세요</small><div class="thumb"><img src="${p.thumb}" alt="${esc(p.title)} 썸네일"></div></div></div>` : ''}
+    <div class="step"><div class="n">6</div><div><b>다 올렸으면</b><small>채팅에 "폰으로 ${esc(p.slug)} 올렸어"라고 알려 주세요. 기록해 두지 않으면 PC 오피스가 같은 글을 또 올려요.</small></div></div>`;
+}
+
+async function copy(text) {
+  try { await navigator.clipboard.writeText(text); return true; } catch (e) {}
+  const fb = document.getElementById('fb');
+  fb.value = text; fb.focus(); fb.select(); fb.setSelectionRange(0, text.length);
+  let ok = false; try { ok = document.execCommand('copy'); } catch (e) {}
+  fb.blur(); return ok;
+}
+
+document.addEventListener('click', async e => {
+  const tab = e.target.closest('.tabs button');
+  if (tab) { cur = +tab.dataset.i; render(); window.scrollTo(0, 0); return; }
+  const b = e.target.closest('.copy');
+  if (!b) return;
+  const p = POSTS[cur], s = steps(p).find(x => x.k === b.dataset.k);
+  if (await copy(s.v || '')) {
+    (done[p.slug] = done[p.slug] || {})[s.k] = 1; save(); render();
+    toast(`${s.t} 복사했어요`);
+  } else toast('복사가 막혔어요. 위 글상자를 길게 눌러 복사해 주세요');
+});
+render();
+}
+</script>
+</body>
+</html>
