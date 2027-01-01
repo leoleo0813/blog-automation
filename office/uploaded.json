@@ -650,5 +650,10 @@
     "mode": "phone",
     "at": "2027-01-01T14:00",
     "machine": "phone-manual"
+  },
+  "silson-claim-period-3-years": {
+    "mode": "phone",
+    "at": "2027-01-01T14:10",
+    "machine": "phone-manual"
   }
 }
