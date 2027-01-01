@@ -6,7 +6,8 @@
   - 검색량: fill_search_volume.band()가 ★적정(기준~월 5,000)인 것만, 큰편(5,000~1만)은 뒤에 따로.
   - 수익성: 광고 클릭 수·광고 경쟁(높음>중간>낮음)이 높을수록 위로(광고 단가 신호).
   - 독자 나이: 40~70대(데이터랩 시크릿이 있으면 쏠림 지수를 재서 0.9 미만은 뺀다. 없으면 '미측정').
-  - 이미 쓴 글과 키워드가 같으면 뺀다.
+  - 이미 쓴 글과 키워드가 같으면 뺀다. 상품 추천·업체 이름 검색어(추천·순위·다이렉트·보험사 이름 등)는 뺀다.
+  - 조건·방법·계산·서류 같은 정보형 검색어는 점수 2배.
 결과: keyword_requests/collected.txt
 """
 import json
@@ -23,7 +24,14 @@ OUT = ROOT / 'keyword_requests' / 'collected.txt'
 COMP = {'높음': 2, '중간': 1, '낮음': 0}
 AGE_MIN = 0.9
 # 40~70대 독자와 거리가 먼 말(학생·20대·게임·연예)은 미리 뺀다
-YOUNG = ('청소년', '대학생', '수능', '알바몬', '게임', '아이돌', '20대', '대학교', '군인', '신입생')
+YOUNG = ('청소년', '대학생', '수능', '알바몬', '게임', '아이돌', '20대', '대학교', '군인', '신입생', '청년', '어린이', '태아')
+# 상품 고르기·가입 권유·업체 이름 검색은 뺀다(상품 추천·광고 클릭 유도 금지 규칙, 정보 글로 순위 잡기 어려움)
+COMMERCIAL = ('추천', '순위', '비교', '다이렉트', '가입', '이벤트', '상담', '설계', '견적', '가격', '업체', '법인', '사무소', '변호사', '세무사',
+              '삼성', '현대', '한화', 'db', 'kb', 'aig', '메리츠', '교보', '흥국', '롯데', '라이나', '동양', '미래에셋', '신한', '농협',
+              '하나', '우리', '처브', 'ing', 'abl', '푸본', '카카오', '토스', '라이프', '생명', '화재', '손해보험', '보험사', '앱', '사이트')
+# 정보를 찾는 검색어(조건·방법·계산 등)는 위로 올린다
+INFO = ('조건', '자격', '대상', '기준', '서류', '방법', '계산', '금액', '기간', '신청', '청구', '신고', '환급', '세금', '기한', '차이', '뜻',
+        '수령', '나이', '한도', '공제', '감면', '불이익', '거절', '중복', '해지', '갱신', '지급일', '인상', '조회')
 
 
 def _norm(s):
@@ -48,13 +56,17 @@ def collect(seeds):
     used = used_keywords()
     cands = []
     for k, r in rows.items():
-        if k in used or any(y in r['keyword'] for y in YOUNG):
+        low = r['keyword'].lower()
+        if k in used or any(y in low for y in YOUNG) or any(c in low for c in COMMERCIAL):
             continue
         th, _ = _threshold_for(r['keyword'])
         b = band(r['total'], th)
         if b in ('★적정', '큰편'):
             cands.append(dict(r, band=b))
-    cands.sort(key=lambda r: (r['band'] != '★적정', -(r['clicks'] + 5 * COMP.get(r['comp'], 0)), -r['total']))
+    def score(r):
+        info = 2.0 if any(w in r['keyword'] for w in INFO) else 1.0
+        return (r['clicks'] + 5 * COMP.get(r['comp'], 0)) * info * (r.get('age') or 1)
+    cands.sort(key=lambda r: (r['band'] != '★적정', -score(r), -r['total']))
     cands = cands[:60]
     measured = naver_datalab.has_credentials()
     if measured:
@@ -62,7 +74,7 @@ def collect(seeds):
         for r in cands:
             r['age'] = idx.get(r['keyword'])
         cands = [r for r in cands if r['age'] is None or r['age'] >= AGE_MIN]
-        cands.sort(key=lambda r: (r['band'] != '★적정', -((r['clicks'] + 5 * COMP.get(r['comp'], 0)) * (r['age'] or 1)), -r['total']))
+        cands.sort(key=lambda r: (r['band'] != '★적정', -score(r), -r['total']))
     return cands, len(rows), measured
 
 
