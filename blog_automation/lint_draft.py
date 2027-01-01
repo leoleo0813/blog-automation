@@ -171,6 +171,11 @@ def lint(path, series):
     if fm.get('track') == 'life' and not re.search(r'\d', str(fm.get('title', ''))):
         warns.append("[지원금] 생활정보 제목에 숫자(연도·금액·마감일) 없음 — 대상+금액+마감+지역 공식")
 
+    # 2027-01-01 사용자 요청: '가상 인물 A씨' 식 예시는 AI 티가 난다 → '만약 ~라면' 상황 가정으로
+    persona = re.findall(r'가상\s*(?:인물|사례|의)|[A-Z]씨', text)
+    if persona:
+        warns.append(f"[말투] '가상 인물·A씨' 식 예시 {len(persona)}곳 — '만약 ~라면' 상황 가정으로 바꿀 것")
+
     # 2026-11-10 수익 구조 점검: 글 끝 '함께 보면 좋은 글' 상자로 페이지뷰를 늘린다(RULES 「수익 구조 점검」).
     if '함께 보면 좋은 글' not in text:
         warns.append("[수익] '함께 보면 좋은 글' 상자 없음 (발행된 관련 글 2~3개 링크)")

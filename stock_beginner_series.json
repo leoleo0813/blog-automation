@@ -5530,6 +5530,19 @@
       "monthly_search_volume": "7750 (PC 2140 / 모바일 5610)",
       "draft_path": "stock_drafts/first-home-acquisition-tax-reduction-2026.md",
       "style": "가이드북형·blueprint·보라·기본 글꼴·사례형 도입·Q&A 3·그림 막대+단계"
+    },
+    {
+      "id": 313,
+      "slug": "year-end-tax-donation-receipt-2026",
+      "title": "연말정산 기부금 영수증, 간소화에 안 뜨면? 받는 곳·회사 제출·놓쳤을 때 5년 안에 넣는 법",
+      "status": "drafted",
+      "gate_pass": true,
+      "made_at": "2027-01-01",
+      "track": "life",
+      "keyword": "연말정산 기부금 영수증",
+      "monthly_search_volume": "540 (PC 190 / 모바일 350)",
+      "draft_path": "stock_drafts/year-end-tax-donation-receipt-2026.md",
+      "style": "스토리형·clean·먹색·본고딕·질문형 도입·FAQ 4·그림 비교+단계+막대"
     }
   ],
   "backlog": {
